@@ -1,0 +1,10 @@
+markets:
+  - name: "US election example"
+    url: "https://polymarket.com/event/example-market-slug"
+    side: "YES"
+    enabled: true
+
+  - name: "Crypto example"
+    url: "https://polymarket.com/event/another-example-slug"
+    side: "YES"
+    enabled: false

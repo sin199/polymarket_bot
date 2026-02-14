@@ -1,0 +1,26 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+.env.save
+.envnano
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime state / logs
+.bot.pid
+state.json
+rust_state.json
+bot.log
+rust_bot.log
+*.log
+
+# Rust build
+rust_bot/target/
+
+# OS
+.DS_Store
+

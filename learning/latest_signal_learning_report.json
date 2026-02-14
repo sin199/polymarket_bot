@@ -1,0 +1,93 @@
+{
+  "symbol": "BTCUSDT",
+  "interval": "15m",
+  "bars": 1000,
+  "holdout_pct": 0.2,
+  "current_lookback": 20,
+  "best_lookback": 10,
+  "score_gain": 0.009349299282382706,
+  "applied": true,
+  "results": [
+    {
+      "lookback": 10.0,
+      "samples_total": 989.0,
+      "samples_train": 791.0,
+      "samples_test": 198.0,
+      "train_acc": 0.4740834386852086,
+      "test_acc": 0.48484848484848486,
+      "score": 0.4837719802321573
+    },
+    {
+      "lookback": 12.0,
+      "samples_total": 987.0,
+      "samples_train": 789.0,
+      "samples_test": 198.0,
+      "train_acc": 0.4714828897338403,
+      "test_acc": 0.4797979797979798,
+      "score": 0.47896647079156585
+    },
+    {
+      "lookback": 24.0,
+      "samples_total": 975.0,
+      "samples_train": 780.0,
+      "samples_test": 195.0,
+      "train_acc": 0.46794871794871795,
+      "test_acc": 0.47692307692307695,
+      "score": 0.47602564102564104
+    },
+    {
+      "lookback": 20.0,
+      "samples_total": 979.0,
+      "samples_train": 783.0,
+      "samples_test": 196.0,
+      "train_acc": 0.47381864623243936,
+      "test_acc": 0.4744897959183674,
+      "score": 0.4744226809497746
+    },
+    {
+      "lookback": 36.0,
+      "samples_total": 963.0,
+      "samples_train": 770.0,
+      "samples_test": 193.0,
+      "train_acc": 0.4649350649350649,
+      "test_acc": 0.47150259067357514,
+      "score": 0.47084583809972413
+    },
+    {
+      "lookback": 30.0,
+      "samples_total": 969.0,
+      "samples_train": 775.0,
+      "samples_test": 194.0,
+      "train_acc": 0.4632258064516129,
+      "test_acc": 0.4690721649484536,
+      "score": 0.46848752909876956
+    },
+    {
+      "lookback": 8.0,
+      "samples_total": 991.0,
+      "samples_train": 792.0,
+      "samples_test": 199.0,
+      "train_acc": 0.4633838383838384,
+      "test_acc": 0.46733668341708545,
+      "score": 0.46694139891376074
+    },
+    {
+      "lookback": 48.0,
+      "samples_total": 951.0,
+      "samples_train": 760.0,
+      "samples_test": 191.0,
+      "train_acc": 0.4631578947368421,
+      "test_acc": 0.46596858638743455,
+      "score": 0.4656875172223753
+    },
+    {
+      "lookback": 15.0,
+      "samples_total": 984.0,
+      "samples_train": 787.0,
+      "samples_test": 197.0,
+      "train_acc": 0.4764930114358323,
+      "test_acc": 0.4619289340101523,
+      "score": 0.4633853417527203
+    }
+  ]
+}

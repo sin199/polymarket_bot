@@ -1,0 +1,4871 @@
+{
+  "snapshot_time_utc": "2026-02-14T01:41:39.152711+00:00",
+  "source": {
+    "website": "https://polymarket.com",
+    "gamma_api": "https://gamma-api.polymarket.com/events"
+  },
+  "summary": {
+    "active_events_scanned": 100,
+    "tradable_events": 100,
+    "tradable_markets": 811,
+    "top_markets": 20,
+    "tags_in_top_markets": 19
+  },
+  "top_markets": [
+    {
+      "market_slug": "will-trump-nominate-judy-shelton-as-the-next-fed-chair",
+      "question": "Will Trump nominate Judy Shelton as the next Fed chair?",
+      "event_slug": "who-will-trump-nominate-as-fed-chair",
+      "end_date": "2026-12-31T00:00:00Z",
+      "tag_slugs": [
+        "jerome-powell",
+        "politics",
+        "trump-presidency",
+        "trump",
+        "fed-rates",
+        "fed",
+        "parent-for-derivative"
+      ],
+      "volume24h": 4668498.259792,
+      "liquidity": 2934325.79812,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0285,
+        0.9715
+      ],
+      "clob_token_ids": [
+        "5031084282167950494806674428243037744881029417420880897305642929037077494331",
+        "20939351535690701474621316837957321939118947084394902825750156021315806001424"
+      ],
+      "score": 14.472441
+    },
+    {
+      "market_slug": "will-trump-nominate-no-one-before-2027",
+      "question": "Will Trump nominate no one before 2027?",
+      "event_slug": "who-will-trump-nominate-as-fed-chair",
+      "end_date": "2026-12-31T00:00:00Z",
+      "tag_slugs": [
+        "jerome-powell",
+        "politics",
+        "trump-presidency",
+        "trump",
+        "fed-rates",
+        "fed",
+        "parent-for-derivative"
+      ],
+      "volume24h": 1130393.475893,
+      "liquidity": 790389.04296,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0015,
+        0.9985
+      ],
+      "clob_token_ids": [
+        "75833359692657334554813009963085875753827558821734387462675433166604855152706",
+        "42270880784115820080612530632637898900663443736800772641647954339878799453518"
+      ],
+      "score": 13.151725
+    },
+    {
+      "market_slug": "will-trump-nominate-stephen-miran-as-the-next-fed-chair",
+      "question": "Will Trump nominate Stephen Miran as the next Fed chair?",
+      "event_slug": "who-will-trump-nominate-as-fed-chair",
+      "end_date": "2026-12-31T00:00:00Z",
+      "tag_slugs": [
+        "jerome-powell",
+        "politics",
+        "trump-presidency",
+        "trump",
+        "fed-rates",
+        "fed",
+        "parent-for-derivative"
+      ],
+      "volume24h": 1012611.645164,
+      "liquidity": 784412.55051,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0015,
+        0.9985
+      ],
+      "clob_token_ids": [
+        "109742736962312251829429505249844464481009469599654156786681123946719841287723",
+        "12517852287819593117096773184674818051503519306271068998598322320921621987078"
+      ],
+      "score": 13.072804
+    },
+    {
+      "market_slug": "will-trump-nominate-kevin-warsh-as-the-next-fed-chair",
+      "question": "Will Trump nominate Kevin Warsh as the next Fed chair?",
+      "event_slug": "who-will-trump-nominate-as-fed-chair",
+      "end_date": "2026-12-31T00:00:00Z",
+      "tag_slugs": [
+        "jerome-powell",
+        "politics",
+        "trump-presidency",
+        "trump",
+        "fed-rates",
+        "fed",
+        "parent-for-derivative"
+      ],
+      "volume24h": 967942.034201,
+      "liquidity": 594258.05378,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.958,
+        0.042
+      ],
+      "clob_token_ids": [
+        "51338236787729560681434534660841415073585974762690814047670810862722808070955",
+        "18289842382539867639079362738467334752951741961393928566628307174343542320349"
+      ],
+      "score": 12.971818
+    },
+    {
+      "market_slug": "will-kim-kardashian-win-the-2028-us-presidential-election",
+      "question": "Will Kim Kardashian win the 2028 US Presidential Election?",
+      "event_slug": "presidential-election-winner-2028",
+      "end_date": "2028-11-07T00:00:00Z",
+      "tag_slugs": [
+        "world-elections",
+        "global-elections",
+        "us-presidential-election",
+        "elections",
+        "politics",
+        "earn-4",
+        "president"
+      ],
+      "volume24h": 748080.218186,
+      "liquidity": 1145787.2553,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0085,
+        0.9915
+      ],
+      "clob_token_ids": [
+        "24863363384036117015867671383779186335047493791693657275104567365292353535818",
+        "44632793419668141561343859504077903947361590865219599333832862239708628173864"
+      ],
+      "score": 12.955588
+    },
+    {
+      "market_slug": "will-trump-nominate-jerome-powell-as-the-next-fed-chair",
+      "question": "Will Trump nominate Jerome Powell as the next Fed chair?",
+      "event_slug": "who-will-trump-nominate-as-fed-chair",
+      "end_date": "2026-12-31T00:00:00Z",
+      "tag_slugs": [
+        "jerome-powell",
+        "politics",
+        "trump-presidency",
+        "trump",
+        "fed-rates",
+        "fed",
+        "parent-for-derivative"
+      ],
+      "volume24h": 370773.896,
+      "liquidity": 6400295.16834,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0005,
+        0.9995
+      ],
+      "clob_token_ids": [
+        "75562986572078747541577175725857968095799345857741050112699871710798605147441",
+        "83835245338776946964312557572556765129893211997427807179516406386114613522003"
+      ],
+      "score": 12.894309
+    },
+    {
+      "market_slug": "will-trump-nominate-christopher-waller-as-the-next-fed-chair",
+      "question": "Will Trump nominate Christopher Waller as the next Fed chair?",
+      "event_slug": "who-will-trump-nominate-as-fed-chair",
+      "end_date": "2026-12-31T00:00:00Z",
+      "tag_slugs": [
+        "jerome-powell",
+        "politics",
+        "trump-presidency",
+        "trump",
+        "fed-rates",
+        "fed",
+        "parent-for-derivative"
+      ],
+      "volume24h": 909276.776815,
+      "liquidity": 490796.04886,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0015,
+        0.9985
+      ],
+      "clob_token_ids": [
+        "114421380098084026753773605667430150755820287180340356465450569515479471185603",
+        "31167532153450638526564509379216016814499874840833154348394853115050097836415"
+      ],
+      "score": 12.880231
+    },
+    {
+      "market_slug": "will-kim-kardashian-win-the-2028-democratic-presidential-nomination",
+      "question": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+      "event_slug": "democratic-presidential-nominee-2028",
+      "end_date": "2028-11-07T00:00:00Z",
+      "tag_slugs": [
+        "world-elections",
+        "global-elections",
+        "elections",
+        "politics",
+        "us-presidential-election",
+        "earn-4",
+        "primaries"
+      ],
+      "volume24h": 558463.554396,
+      "liquidity": 1902967.47812,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0085,
+        0.9915
+      ],
+      "clob_token_ids": [
+        "55087250670040717711131370018408221134109122974378698780636020561523521220754",
+        "108145967398435925971960442906832714254932011684365058146885679351681137451999"
+      ],
+      "score": 12.877794
+    },
+    {
+      "market_slug": "will-greg-abbott-win-the-2028-us-presidential-election",
+      "question": "Will Greg Abbott win the 2028 US Presidential Election?",
+      "event_slug": "presidential-election-winner-2028",
+      "end_date": "2028-11-07T00:00:00Z",
+      "tag_slugs": [
+        "world-elections",
+        "global-elections",
+        "us-presidential-election",
+        "elections",
+        "politics",
+        "earn-4",
+        "president"
+      ],
+      "volume24h": 770890.024684,
+      "liquidity": 767821.58361,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0095,
+        0.9905
+      ],
+      "clob_token_ids": [
+        "58585097107933138034126275600204468509993701936571284309823871593297754181479",
+        "104431860535489654020481219089291817898241901940037260095979653681449084465327"
+      ],
+      "score": 12.87654
+    },
+    {
+      "market_slug": "will-chelsea-clinton-win-the-2028-democratic-presidential-nomination",
+      "question": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
+      "event_slug": "democratic-presidential-nominee-2028",
+      "end_date": "2028-11-07T00:00:00Z",
+      "tag_slugs": [
+        "world-elections",
+        "global-elections",
+        "elections",
+        "politics",
+        "us-presidential-election",
+        "earn-4",
+        "primaries"
+      ],
+      "volume24h": 712307.943589,
+      "liquidity": 820762.80114,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0085,
+        0.9915
+      ],
+      "clob_token_ids": [
+        "46211769122513729244602558513001215391004042100934296321661285791281233261657",
+        "76057920052421891902791411567177996435483774677774664174053982044923692373687"
+      ],
+      "score": 12.837885
+    },
+    {
+      "market_slug": "will-lebron-james-win-the-2028-us-presidential-election",
+      "question": "Will LeBron James win the 2028 US Presidential Election?",
+      "event_slug": "presidential-election-winner-2028",
+      "end_date": "2028-11-07T00:00:00Z",
+      "tag_slugs": [
+        "world-elections",
+        "global-elections",
+        "us-presidential-election",
+        "elections",
+        "politics",
+        "earn-4",
+        "president"
+      ],
+      "volume24h": 588552.005417,
+      "liquidity": 1288931.15228,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0075,
+        0.9925
+      ],
+      "clob_token_ids": [
+        "39223330966352513418907732239455948906399882924787587183466504819170775983376",
+        "50862799703982327636174441241062907649998751737045006653560124656563256528691"
+      ],
+      "score": 12.817127
+    },
+    {
+      "market_slug": "will-liz-cheney-win-the-2028-democratic-presidential-nomination-551",
+      "question": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
+      "event_slug": "democratic-presidential-nominee-2028",
+      "end_date": "2028-11-07T00:00:00Z",
+      "tag_slugs": [
+        "world-elections",
+        "global-elections",
+        "elections",
+        "politics",
+        "us-presidential-election",
+        "earn-4",
+        "primaries"
+      ],
+      "volume24h": 602206.459267,
+      "liquidity": 1144140.26782,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0085,
+        0.9915
+      ],
+      "clob_token_ids": [
+        "41340056280794024415573839406074658402877379128871144681466050648033201160259",
+        "63802361760137863513735993346883582181207639895442036953936089060482564982249"
+      ],
+      "score": 12.803391
+    },
+    {
+      "market_slug": "will-trump-nominate-rick-rieder-as-the-next-fed-chair",
+      "question": "Will Trump nominate Rick Rieder as the next Fed chair?",
+      "event_slug": "who-will-trump-nominate-as-fed-chair",
+      "end_date": "2026-12-31T00:00:00Z",
+      "tag_slugs": [
+        "jerome-powell",
+        "politics",
+        "trump-presidency",
+        "trump",
+        "fed-rates",
+        "fed",
+        "parent-for-derivative"
+      ],
+      "volume24h": 501378.356831,
+      "liquidity": 1640445.6542,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0015,
+        0.9985
+      ],
+      "clob_token_ids": [
+        "16206267440377108972343351482425564384973031696941663558076310969498822538172",
+        "97278843093518170983116788293559302501059038797143772070255096806379425818363"
+      ],
+      "score": 12.765203
+    },
+    {
+      "market_slug": "will-trump-nominate-kevin-hassett-as-the-next-fed-chair",
+      "question": "Will Trump nominate Kevin Hassett as the next Fed chair?",
+      "event_slug": "who-will-trump-nominate-as-fed-chair",
+      "end_date": "2026-12-31T00:00:00Z",
+      "tag_slugs": [
+        "jerome-powell",
+        "politics",
+        "trump-presidency",
+        "trump",
+        "fed-rates",
+        "fed",
+        "parent-for-derivative"
+      ],
+      "volume24h": 543547.643328,
+      "liquidity": 979103.59633,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0015,
+        0.9985
+      ],
+      "clob_token_ids": [
+        "34551606549875928972193520396544368029176529083448203019529657908155427866742",
+        "22802130763821766047382314926654345322953005062130920361011056163048911488589"
+      ],
+      "score": 12.692711
+    },
+    {
+      "market_slug": "will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914",
+      "question": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+      "event_slug": "democratic-presidential-nominee-2028",
+      "end_date": "2028-11-07T00:00:00Z",
+      "tag_slugs": [
+        "world-elections",
+        "global-elections",
+        "elections",
+        "politics",
+        "us-presidential-election",
+        "earn-4",
+        "primaries"
+      ],
+      "volume24h": 524700.501507,
+      "liquidity": 925788.64945,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0085,
+        0.9915
+      ],
+      "clob_token_ids": [
+        "52310257194926233099477326083312959938983447523839326865869372741334281264830",
+        "88403451835230950222119400360490338078378790763472355557584611572247419676051"
+      ],
+      "score": 12.65401
+    },
+    {
+      "market_slug": "will-jalen-brunson-win-the-20252026-nba-mvp",
+      "question": "Will Jalen Brunson win the 2025\u20132026 NBA MVP?",
+      "event_slug": "nba-mvp-694",
+      "end_date": "2026-06-10T00:00:00Z",
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "mvp",
+        "awards",
+        "hide-from-new"
+      ],
+      "volume24h": 1175173.234584,
+      "liquidity": 85768.97771,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0005,
+        0.9995
+      ],
+      "clob_token_ids": [
+        "10551240476958456127678383810235284060911827428072452020915423608326929483609",
+        "97752185707588108897656274135716080958882466579462181395491402254325392508452"
+      ],
+      "score": 12.623705
+    },
+    {
+      "market_slug": "will-stephen-curry-win-the-20252026-nba-mvp",
+      "question": "Will Stephen Curry win the 2025\u20132026 NBA MVP?",
+      "event_slug": "nba-mvp-694",
+      "end_date": "2026-06-10T00:00:00Z",
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "mvp",
+        "awards",
+        "hide-from-new"
+      ],
+      "volume24h": 1175173.234584,
+      "liquidity": 73141.44685,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0005,
+        0.9995
+      ],
+      "clob_token_ids": [
+        "109261013108194241662895111134512910749567991941703212408386673929274785073992",
+        "54097460444768552387864439997267151054168497947975835479468673375780008192089"
+      ],
+      "score": 12.58389
+    },
+    {
+      "market_slug": "will-jasmine-crockett-win-the-2028-democratic-presidential-nomination",
+      "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
+      "event_slug": "democratic-presidential-nominee-2028",
+      "end_date": "2028-11-07T00:00:00Z",
+      "tag_slugs": [
+        "world-elections",
+        "global-elections",
+        "elections",
+        "politics",
+        "us-presidential-election",
+        "earn-4",
+        "primaries"
+      ],
+      "volume24h": 426063.080828,
+      "liquidity": 1234139.16529,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0075,
+        0.9925
+      ],
+      "clob_token_ids": [
+        "22103094389913052942362639589409218272323168761614999702665821259175535456835",
+        "10893367019711826592833821276710094799225035200719824531380610476790390190688"
+      ],
+      "score": 12.580113
+    },
+    {
+      "market_slug": "will-kevin-durant-win-the-20252026-nba-mvp",
+      "question": "Will Kevin Durant win the 2025\u20132026 NBA MVP?",
+      "event_slug": "nba-mvp-694",
+      "end_date": "2026-06-10T00:00:00Z",
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "mvp",
+        "awards",
+        "hide-from-new"
+      ],
+      "volume24h": 1175173.234584,
+      "liquidity": 66952.32993,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0005,
+        0.9995
+      ],
+      "clob_token_ids": [
+        "2147660263457192660132398739748503328733480407014661001671321286651996306795",
+        "113233159598514523082947372045085757605133191614758750839883612662140036761879"
+      ],
+      "score": 12.561787
+    },
+    {
+      "market_slug": "will-george-clooney-win-the-2028-democratic-presidential-nomination",
+      "question": "Will George Clooney win the 2028 Democratic presidential nomination?",
+      "event_slug": "democratic-presidential-nominee-2028",
+      "end_date": "2028-11-07T00:00:00Z",
+      "tag_slugs": [
+        "world-elections",
+        "global-elections",
+        "elections",
+        "politics",
+        "us-presidential-election",
+        "earn-4",
+        "primaries"
+      ],
+      "volume24h": 417689.816524,
+      "liquidity": 1128464.80676,
+      "open_interest": 0.0,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_prices": [
+        0.0085,
+        0.9915
+      ],
+      "clob_token_ids": [
+        "48218088132821386640274752564592889805082274744128282833036735027928992155024",
+        "5645396948464928632054207670692862818297222862819597089648758232622731040046"
+      ],
+      "score": 12.54384
+    }
+  ],
+  "top_markets_by_tag": {
+    "jerome-powell": [
+      {
+        "market_slug": "will-trump-nominate-judy-shelton-as-the-next-fed-chair",
+        "question": "Will Trump nominate Judy Shelton as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 4668498.259792,
+        "liquidity": 2934325.79812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0285,
+          0.9715
+        ],
+        "clob_token_ids": [
+          "5031084282167950494806674428243037744881029417420880897305642929037077494331",
+          "20939351535690701474621316837957321939118947084394902825750156021315806001424"
+        ],
+        "score": 14.472441
+      },
+      {
+        "market_slug": "will-trump-nominate-no-one-before-2027",
+        "question": "Will Trump nominate no one before 2027?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1130393.475893,
+        "liquidity": 790389.04296,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "75833359692657334554813009963085875753827558821734387462675433166604855152706",
+          "42270880784115820080612530632637898900663443736800772641647954339878799453518"
+        ],
+        "score": 13.151725
+      },
+      {
+        "market_slug": "will-trump-nominate-stephen-miran-as-the-next-fed-chair",
+        "question": "Will Trump nominate Stephen Miran as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1012611.645164,
+        "liquidity": 784412.55051,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "109742736962312251829429505249844464481009469599654156786681123946719841287723",
+          "12517852287819593117096773184674818051503519306271068998598322320921621987078"
+        ],
+        "score": 13.072804
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-warsh-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Warsh as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 967942.034201,
+        "liquidity": 594258.05378,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.958,
+          0.042
+        ],
+        "clob_token_ids": [
+          "51338236787729560681434534660841415073585974762690814047670810862722808070955",
+          "18289842382539867639079362738467334752951741961393928566628307174343542320349"
+        ],
+        "score": 12.971818
+      },
+      {
+        "market_slug": "will-trump-nominate-jerome-powell-as-the-next-fed-chair",
+        "question": "Will Trump nominate Jerome Powell as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 370773.896,
+        "liquidity": 6400295.16834,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "75562986572078747541577175725857968095799345857741050112699871710798605147441",
+          "83835245338776946964312557572556765129893211997427807179516406386114613522003"
+        ],
+        "score": 12.894309
+      },
+      {
+        "market_slug": "will-trump-nominate-christopher-waller-as-the-next-fed-chair",
+        "question": "Will Trump nominate Christopher Waller as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 909276.776815,
+        "liquidity": 490796.04886,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "114421380098084026753773605667430150755820287180340356465450569515479471185603",
+          "31167532153450638526564509379216016814499874840833154348394853115050097836415"
+        ],
+        "score": 12.880231
+      },
+      {
+        "market_slug": "will-trump-nominate-rick-rieder-as-the-next-fed-chair",
+        "question": "Will Trump nominate Rick Rieder as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 501378.356831,
+        "liquidity": 1640445.6542,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "16206267440377108972343351482425564384973031696941663558076310969498822538172",
+          "97278843093518170983116788293559302501059038797143772070255096806379425818363"
+        ],
+        "score": 12.765203
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-hassett-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Hassett as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 543547.643328,
+        "liquidity": 979103.59633,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "34551606549875928972193520396544368029176529083448203019529657908155427866742",
+          "22802130763821766047382314926654345322953005062130920361011056163048911488589"
+        ],
+        "score": 12.692711
+      }
+    ],
+    "politics": [
+      {
+        "market_slug": "will-trump-nominate-judy-shelton-as-the-next-fed-chair",
+        "question": "Will Trump nominate Judy Shelton as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 4668498.259792,
+        "liquidity": 2934325.79812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0285,
+          0.9715
+        ],
+        "clob_token_ids": [
+          "5031084282167950494806674428243037744881029417420880897305642929037077494331",
+          "20939351535690701474621316837957321939118947084394902825750156021315806001424"
+        ],
+        "score": 14.472441
+      },
+      {
+        "market_slug": "will-trump-nominate-no-one-before-2027",
+        "question": "Will Trump nominate no one before 2027?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1130393.475893,
+        "liquidity": 790389.04296,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "75833359692657334554813009963085875753827558821734387462675433166604855152706",
+          "42270880784115820080612530632637898900663443736800772641647954339878799453518"
+        ],
+        "score": 13.151725
+      },
+      {
+        "market_slug": "will-trump-nominate-stephen-miran-as-the-next-fed-chair",
+        "question": "Will Trump nominate Stephen Miran as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1012611.645164,
+        "liquidity": 784412.55051,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "109742736962312251829429505249844464481009469599654156786681123946719841287723",
+          "12517852287819593117096773184674818051503519306271068998598322320921621987078"
+        ],
+        "score": 13.072804
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-warsh-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Warsh as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 967942.034201,
+        "liquidity": 594258.05378,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.958,
+          0.042
+        ],
+        "clob_token_ids": [
+          "51338236787729560681434534660841415073585974762690814047670810862722808070955",
+          "18289842382539867639079362738467334752951741961393928566628307174343542320349"
+        ],
+        "score": 12.971818
+      },
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-us-presidential-election",
+        "question": "Will Kim Kardashian win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 748080.218186,
+        "liquidity": 1145787.2553,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "24863363384036117015867671383779186335047493791693657275104567365292353535818",
+          "44632793419668141561343859504077903947361590865219599333832862239708628173864"
+        ],
+        "score": 12.955588
+      },
+      {
+        "market_slug": "will-trump-nominate-jerome-powell-as-the-next-fed-chair",
+        "question": "Will Trump nominate Jerome Powell as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 370773.896,
+        "liquidity": 6400295.16834,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "75562986572078747541577175725857968095799345857741050112699871710798605147441",
+          "83835245338776946964312557572556765129893211997427807179516406386114613522003"
+        ],
+        "score": 12.894309
+      },
+      {
+        "market_slug": "will-trump-nominate-christopher-waller-as-the-next-fed-chair",
+        "question": "Will Trump nominate Christopher Waller as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 909276.776815,
+        "liquidity": 490796.04886,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "114421380098084026753773605667430150755820287180340356465450569515479471185603",
+          "31167532153450638526564509379216016814499874840833154348394853115050097836415"
+        ],
+        "score": 12.880231
+      },
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 558463.554396,
+        "liquidity": 1902967.47812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "55087250670040717711131370018408221134109122974378698780636020561523521220754",
+          "108145967398435925971960442906832714254932011684365058146885679351681137451999"
+        ],
+        "score": 12.877794
+      },
+      {
+        "market_slug": "will-greg-abbott-win-the-2028-us-presidential-election",
+        "question": "Will Greg Abbott win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 770890.024684,
+        "liquidity": 767821.58361,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0095,
+          0.9905
+        ],
+        "clob_token_ids": [
+          "58585097107933138034126275600204468509993701936571284309823871593297754181479",
+          "104431860535489654020481219089291817898241901940037260095979653681449084465327"
+        ],
+        "score": 12.87654
+      },
+      {
+        "market_slug": "will-chelsea-clinton-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 712307.943589,
+        "liquidity": 820762.80114,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "46211769122513729244602558513001215391004042100934296321661285791281233261657",
+          "76057920052421891902791411567177996435483774677774664174053982044923692373687"
+        ],
+        "score": 12.837885
+      }
+    ],
+    "trump-presidency": [
+      {
+        "market_slug": "will-trump-nominate-judy-shelton-as-the-next-fed-chair",
+        "question": "Will Trump nominate Judy Shelton as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 4668498.259792,
+        "liquidity": 2934325.79812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0285,
+          0.9715
+        ],
+        "clob_token_ids": [
+          "5031084282167950494806674428243037744881029417420880897305642929037077494331",
+          "20939351535690701474621316837957321939118947084394902825750156021315806001424"
+        ],
+        "score": 14.472441
+      },
+      {
+        "market_slug": "will-trump-nominate-no-one-before-2027",
+        "question": "Will Trump nominate no one before 2027?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1130393.475893,
+        "liquidity": 790389.04296,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "75833359692657334554813009963085875753827558821734387462675433166604855152706",
+          "42270880784115820080612530632637898900663443736800772641647954339878799453518"
+        ],
+        "score": 13.151725
+      },
+      {
+        "market_slug": "will-trump-nominate-stephen-miran-as-the-next-fed-chair",
+        "question": "Will Trump nominate Stephen Miran as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1012611.645164,
+        "liquidity": 784412.55051,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "109742736962312251829429505249844464481009469599654156786681123946719841287723",
+          "12517852287819593117096773184674818051503519306271068998598322320921621987078"
+        ],
+        "score": 13.072804
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-warsh-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Warsh as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 967942.034201,
+        "liquidity": 594258.05378,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.958,
+          0.042
+        ],
+        "clob_token_ids": [
+          "51338236787729560681434534660841415073585974762690814047670810862722808070955",
+          "18289842382539867639079362738467334752951741961393928566628307174343542320349"
+        ],
+        "score": 12.971818
+      },
+      {
+        "market_slug": "will-trump-nominate-jerome-powell-as-the-next-fed-chair",
+        "question": "Will Trump nominate Jerome Powell as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 370773.896,
+        "liquidity": 6400295.16834,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "75562986572078747541577175725857968095799345857741050112699871710798605147441",
+          "83835245338776946964312557572556765129893211997427807179516406386114613522003"
+        ],
+        "score": 12.894309
+      },
+      {
+        "market_slug": "will-trump-nominate-christopher-waller-as-the-next-fed-chair",
+        "question": "Will Trump nominate Christopher Waller as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 909276.776815,
+        "liquidity": 490796.04886,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "114421380098084026753773605667430150755820287180340356465450569515479471185603",
+          "31167532153450638526564509379216016814499874840833154348394853115050097836415"
+        ],
+        "score": 12.880231
+      },
+      {
+        "market_slug": "will-trump-nominate-rick-rieder-as-the-next-fed-chair",
+        "question": "Will Trump nominate Rick Rieder as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 501378.356831,
+        "liquidity": 1640445.6542,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "16206267440377108972343351482425564384973031696941663558076310969498822538172",
+          "97278843093518170983116788293559302501059038797143772070255096806379425818363"
+        ],
+        "score": 12.765203
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-hassett-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Hassett as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 543547.643328,
+        "liquidity": 979103.59633,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "34551606549875928972193520396544368029176529083448203019529657908155427866742",
+          "22802130763821766047382314926654345322953005062130920361011056163048911488589"
+        ],
+        "score": 12.692711
+      }
+    ],
+    "trump": [
+      {
+        "market_slug": "will-trump-nominate-judy-shelton-as-the-next-fed-chair",
+        "question": "Will Trump nominate Judy Shelton as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 4668498.259792,
+        "liquidity": 2934325.79812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0285,
+          0.9715
+        ],
+        "clob_token_ids": [
+          "5031084282167950494806674428243037744881029417420880897305642929037077494331",
+          "20939351535690701474621316837957321939118947084394902825750156021315806001424"
+        ],
+        "score": 14.472441
+      },
+      {
+        "market_slug": "will-trump-nominate-no-one-before-2027",
+        "question": "Will Trump nominate no one before 2027?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1130393.475893,
+        "liquidity": 790389.04296,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "75833359692657334554813009963085875753827558821734387462675433166604855152706",
+          "42270880784115820080612530632637898900663443736800772641647954339878799453518"
+        ],
+        "score": 13.151725
+      },
+      {
+        "market_slug": "will-trump-nominate-stephen-miran-as-the-next-fed-chair",
+        "question": "Will Trump nominate Stephen Miran as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1012611.645164,
+        "liquidity": 784412.55051,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "109742736962312251829429505249844464481009469599654156786681123946719841287723",
+          "12517852287819593117096773184674818051503519306271068998598322320921621987078"
+        ],
+        "score": 13.072804
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-warsh-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Warsh as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 967942.034201,
+        "liquidity": 594258.05378,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.958,
+          0.042
+        ],
+        "clob_token_ids": [
+          "51338236787729560681434534660841415073585974762690814047670810862722808070955",
+          "18289842382539867639079362738467334752951741961393928566628307174343542320349"
+        ],
+        "score": 12.971818
+      },
+      {
+        "market_slug": "will-trump-nominate-jerome-powell-as-the-next-fed-chair",
+        "question": "Will Trump nominate Jerome Powell as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 370773.896,
+        "liquidity": 6400295.16834,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "75562986572078747541577175725857968095799345857741050112699871710798605147441",
+          "83835245338776946964312557572556765129893211997427807179516406386114613522003"
+        ],
+        "score": 12.894309
+      },
+      {
+        "market_slug": "will-trump-nominate-christopher-waller-as-the-next-fed-chair",
+        "question": "Will Trump nominate Christopher Waller as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 909276.776815,
+        "liquidity": 490796.04886,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "114421380098084026753773605667430150755820287180340356465450569515479471185603",
+          "31167532153450638526564509379216016814499874840833154348394853115050097836415"
+        ],
+        "score": 12.880231
+      },
+      {
+        "market_slug": "will-trump-nominate-rick-rieder-as-the-next-fed-chair",
+        "question": "Will Trump nominate Rick Rieder as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 501378.356831,
+        "liquidity": 1640445.6542,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "16206267440377108972343351482425564384973031696941663558076310969498822538172",
+          "97278843093518170983116788293559302501059038797143772070255096806379425818363"
+        ],
+        "score": 12.765203
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-hassett-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Hassett as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 543547.643328,
+        "liquidity": 979103.59633,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "34551606549875928972193520396544368029176529083448203019529657908155427866742",
+          "22802130763821766047382314926654345322953005062130920361011056163048911488589"
+        ],
+        "score": 12.692711
+      }
+    ],
+    "fed-rates": [
+      {
+        "market_slug": "will-trump-nominate-judy-shelton-as-the-next-fed-chair",
+        "question": "Will Trump nominate Judy Shelton as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 4668498.259792,
+        "liquidity": 2934325.79812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0285,
+          0.9715
+        ],
+        "clob_token_ids": [
+          "5031084282167950494806674428243037744881029417420880897305642929037077494331",
+          "20939351535690701474621316837957321939118947084394902825750156021315806001424"
+        ],
+        "score": 14.472441
+      },
+      {
+        "market_slug": "will-trump-nominate-no-one-before-2027",
+        "question": "Will Trump nominate no one before 2027?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1130393.475893,
+        "liquidity": 790389.04296,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "75833359692657334554813009963085875753827558821734387462675433166604855152706",
+          "42270880784115820080612530632637898900663443736800772641647954339878799453518"
+        ],
+        "score": 13.151725
+      },
+      {
+        "market_slug": "will-trump-nominate-stephen-miran-as-the-next-fed-chair",
+        "question": "Will Trump nominate Stephen Miran as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1012611.645164,
+        "liquidity": 784412.55051,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "109742736962312251829429505249844464481009469599654156786681123946719841287723",
+          "12517852287819593117096773184674818051503519306271068998598322320921621987078"
+        ],
+        "score": 13.072804
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-warsh-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Warsh as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 967942.034201,
+        "liquidity": 594258.05378,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.958,
+          0.042
+        ],
+        "clob_token_ids": [
+          "51338236787729560681434534660841415073585974762690814047670810862722808070955",
+          "18289842382539867639079362738467334752951741961393928566628307174343542320349"
+        ],
+        "score": 12.971818
+      },
+      {
+        "market_slug": "will-trump-nominate-jerome-powell-as-the-next-fed-chair",
+        "question": "Will Trump nominate Jerome Powell as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 370773.896,
+        "liquidity": 6400295.16834,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "75562986572078747541577175725857968095799345857741050112699871710798605147441",
+          "83835245338776946964312557572556765129893211997427807179516406386114613522003"
+        ],
+        "score": 12.894309
+      },
+      {
+        "market_slug": "will-trump-nominate-christopher-waller-as-the-next-fed-chair",
+        "question": "Will Trump nominate Christopher Waller as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 909276.776815,
+        "liquidity": 490796.04886,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "114421380098084026753773605667430150755820287180340356465450569515479471185603",
+          "31167532153450638526564509379216016814499874840833154348394853115050097836415"
+        ],
+        "score": 12.880231
+      },
+      {
+        "market_slug": "will-trump-nominate-rick-rieder-as-the-next-fed-chair",
+        "question": "Will Trump nominate Rick Rieder as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 501378.356831,
+        "liquidity": 1640445.6542,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "16206267440377108972343351482425564384973031696941663558076310969498822538172",
+          "97278843093518170983116788293559302501059038797143772070255096806379425818363"
+        ],
+        "score": 12.765203
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-hassett-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Hassett as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 543547.643328,
+        "liquidity": 979103.59633,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "34551606549875928972193520396544368029176529083448203019529657908155427866742",
+          "22802130763821766047382314926654345322953005062130920361011056163048911488589"
+        ],
+        "score": 12.692711
+      }
+    ],
+    "fed": [
+      {
+        "market_slug": "will-trump-nominate-judy-shelton-as-the-next-fed-chair",
+        "question": "Will Trump nominate Judy Shelton as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 4668498.259792,
+        "liquidity": 2934325.79812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0285,
+          0.9715
+        ],
+        "clob_token_ids": [
+          "5031084282167950494806674428243037744881029417420880897305642929037077494331",
+          "20939351535690701474621316837957321939118947084394902825750156021315806001424"
+        ],
+        "score": 14.472441
+      },
+      {
+        "market_slug": "will-trump-nominate-no-one-before-2027",
+        "question": "Will Trump nominate no one before 2027?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1130393.475893,
+        "liquidity": 790389.04296,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "75833359692657334554813009963085875753827558821734387462675433166604855152706",
+          "42270880784115820080612530632637898900663443736800772641647954339878799453518"
+        ],
+        "score": 13.151725
+      },
+      {
+        "market_slug": "will-trump-nominate-stephen-miran-as-the-next-fed-chair",
+        "question": "Will Trump nominate Stephen Miran as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1012611.645164,
+        "liquidity": 784412.55051,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "109742736962312251829429505249844464481009469599654156786681123946719841287723",
+          "12517852287819593117096773184674818051503519306271068998598322320921621987078"
+        ],
+        "score": 13.072804
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-warsh-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Warsh as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 967942.034201,
+        "liquidity": 594258.05378,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.958,
+          0.042
+        ],
+        "clob_token_ids": [
+          "51338236787729560681434534660841415073585974762690814047670810862722808070955",
+          "18289842382539867639079362738467334752951741961393928566628307174343542320349"
+        ],
+        "score": 12.971818
+      },
+      {
+        "market_slug": "will-trump-nominate-jerome-powell-as-the-next-fed-chair",
+        "question": "Will Trump nominate Jerome Powell as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 370773.896,
+        "liquidity": 6400295.16834,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "75562986572078747541577175725857968095799345857741050112699871710798605147441",
+          "83835245338776946964312557572556765129893211997427807179516406386114613522003"
+        ],
+        "score": 12.894309
+      },
+      {
+        "market_slug": "will-trump-nominate-christopher-waller-as-the-next-fed-chair",
+        "question": "Will Trump nominate Christopher Waller as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 909276.776815,
+        "liquidity": 490796.04886,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "114421380098084026753773605667430150755820287180340356465450569515479471185603",
+          "31167532153450638526564509379216016814499874840833154348394853115050097836415"
+        ],
+        "score": 12.880231
+      },
+      {
+        "market_slug": "will-trump-nominate-rick-rieder-as-the-next-fed-chair",
+        "question": "Will Trump nominate Rick Rieder as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 501378.356831,
+        "liquidity": 1640445.6542,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "16206267440377108972343351482425564384973031696941663558076310969498822538172",
+          "97278843093518170983116788293559302501059038797143772070255096806379425818363"
+        ],
+        "score": 12.765203
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-hassett-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Hassett as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 543547.643328,
+        "liquidity": 979103.59633,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "34551606549875928972193520396544368029176529083448203019529657908155427866742",
+          "22802130763821766047382314926654345322953005062130920361011056163048911488589"
+        ],
+        "score": 12.692711
+      }
+    ],
+    "parent-for-derivative": [
+      {
+        "market_slug": "will-trump-nominate-judy-shelton-as-the-next-fed-chair",
+        "question": "Will Trump nominate Judy Shelton as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 4668498.259792,
+        "liquidity": 2934325.79812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0285,
+          0.9715
+        ],
+        "clob_token_ids": [
+          "5031084282167950494806674428243037744881029417420880897305642929037077494331",
+          "20939351535690701474621316837957321939118947084394902825750156021315806001424"
+        ],
+        "score": 14.472441
+      },
+      {
+        "market_slug": "will-trump-nominate-no-one-before-2027",
+        "question": "Will Trump nominate no one before 2027?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1130393.475893,
+        "liquidity": 790389.04296,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "75833359692657334554813009963085875753827558821734387462675433166604855152706",
+          "42270880784115820080612530632637898900663443736800772641647954339878799453518"
+        ],
+        "score": 13.151725
+      },
+      {
+        "market_slug": "will-trump-nominate-stephen-miran-as-the-next-fed-chair",
+        "question": "Will Trump nominate Stephen Miran as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 1012611.645164,
+        "liquidity": 784412.55051,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "109742736962312251829429505249844464481009469599654156786681123946719841287723",
+          "12517852287819593117096773184674818051503519306271068998598322320921621987078"
+        ],
+        "score": 13.072804
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-warsh-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Warsh as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 967942.034201,
+        "liquidity": 594258.05378,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.958,
+          0.042
+        ],
+        "clob_token_ids": [
+          "51338236787729560681434534660841415073585974762690814047670810862722808070955",
+          "18289842382539867639079362738467334752951741961393928566628307174343542320349"
+        ],
+        "score": 12.971818
+      },
+      {
+        "market_slug": "will-trump-nominate-jerome-powell-as-the-next-fed-chair",
+        "question": "Will Trump nominate Jerome Powell as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 370773.896,
+        "liquidity": 6400295.16834,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "75562986572078747541577175725857968095799345857741050112699871710798605147441",
+          "83835245338776946964312557572556765129893211997427807179516406386114613522003"
+        ],
+        "score": 12.894309
+      },
+      {
+        "market_slug": "will-trump-nominate-christopher-waller-as-the-next-fed-chair",
+        "question": "Will Trump nominate Christopher Waller as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 909276.776815,
+        "liquidity": 490796.04886,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "114421380098084026753773605667430150755820287180340356465450569515479471185603",
+          "31167532153450638526564509379216016814499874840833154348394853115050097836415"
+        ],
+        "score": 12.880231
+      },
+      {
+        "market_slug": "will-trump-nominate-rick-rieder-as-the-next-fed-chair",
+        "question": "Will Trump nominate Rick Rieder as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 501378.356831,
+        "liquidity": 1640445.6542,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "16206267440377108972343351482425564384973031696941663558076310969498822538172",
+          "97278843093518170983116788293559302501059038797143772070255096806379425818363"
+        ],
+        "score": 12.765203
+      },
+      {
+        "market_slug": "will-trump-nominate-kevin-hassett-as-the-next-fed-chair",
+        "question": "Will Trump nominate Kevin Hassett as the next Fed chair?",
+        "event_slug": "who-will-trump-nominate-as-fed-chair",
+        "end_date": "2026-12-31T00:00:00Z",
+        "tag_slugs": [
+          "jerome-powell",
+          "politics",
+          "trump-presidency",
+          "trump",
+          "fed-rates",
+          "fed",
+          "parent-for-derivative"
+        ],
+        "volume24h": 543547.643328,
+        "liquidity": 979103.59633,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0015,
+          0.9985
+        ],
+        "clob_token_ids": [
+          "34551606549875928972193520396544368029176529083448203019529657908155427866742",
+          "22802130763821766047382314926654345322953005062130920361011056163048911488589"
+        ],
+        "score": 12.692711
+      }
+    ],
+    "world-elections": [
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-us-presidential-election",
+        "question": "Will Kim Kardashian win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 748080.218186,
+        "liquidity": 1145787.2553,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "24863363384036117015867671383779186335047493791693657275104567365292353535818",
+          "44632793419668141561343859504077903947361590865219599333832862239708628173864"
+        ],
+        "score": 12.955588
+      },
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 558463.554396,
+        "liquidity": 1902967.47812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "55087250670040717711131370018408221134109122974378698780636020561523521220754",
+          "108145967398435925971960442906832714254932011684365058146885679351681137451999"
+        ],
+        "score": 12.877794
+      },
+      {
+        "market_slug": "will-greg-abbott-win-the-2028-us-presidential-election",
+        "question": "Will Greg Abbott win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 770890.024684,
+        "liquidity": 767821.58361,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0095,
+          0.9905
+        ],
+        "clob_token_ids": [
+          "58585097107933138034126275600204468509993701936571284309823871593297754181479",
+          "104431860535489654020481219089291817898241901940037260095979653681449084465327"
+        ],
+        "score": 12.87654
+      },
+      {
+        "market_slug": "will-chelsea-clinton-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 712307.943589,
+        "liquidity": 820762.80114,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "46211769122513729244602558513001215391004042100934296321661285791281233261657",
+          "76057920052421891902791411567177996435483774677774664174053982044923692373687"
+        ],
+        "score": 12.837885
+      },
+      {
+        "market_slug": "will-lebron-james-win-the-2028-us-presidential-election",
+        "question": "Will LeBron James win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 588552.005417,
+        "liquidity": 1288931.15228,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0075,
+          0.9925
+        ],
+        "clob_token_ids": [
+          "39223330966352513418907732239455948906399882924787587183466504819170775983376",
+          "50862799703982327636174441241062907649998751737045006653560124656563256528691"
+        ],
+        "score": 12.817127
+      },
+      {
+        "market_slug": "will-liz-cheney-win-the-2028-democratic-presidential-nomination-551",
+        "question": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 602206.459267,
+        "liquidity": 1144140.26782,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "41340056280794024415573839406074658402877379128871144681466050648033201160259",
+          "63802361760137863513735993346883582181207639895442036953936089060482564982249"
+        ],
+        "score": 12.803391
+      },
+      {
+        "market_slug": "will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914",
+        "question": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 524700.501507,
+        "liquidity": 925788.64945,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "52310257194926233099477326083312959938983447523839326865869372741334281264830",
+          "88403451835230950222119400360490338078378790763472355557584611572247419676051"
+        ],
+        "score": 12.65401
+      },
+      {
+        "market_slug": "will-jasmine-crockett-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 426063.080828,
+        "liquidity": 1234139.16529,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0075,
+          0.9925
+        ],
+        "clob_token_ids": [
+          "22103094389913052942362639589409218272323168761614999702665821259175535456835",
+          "10893367019711826592833821276710094799225035200719824531380610476790390190688"
+        ],
+        "score": 12.580113
+      },
+      {
+        "market_slug": "will-george-clooney-win-the-2028-democratic-presidential-nomination",
+        "question": "Will George Clooney win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 417689.816524,
+        "liquidity": 1128464.80676,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "48218088132821386640274752564592889805082274744128282833036735027928992155024",
+          "5645396948464928632054207670692862818297222862819597089648758232622731040046"
+        ],
+        "score": 12.54384
+      }
+    ],
+    "global-elections": [
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-us-presidential-election",
+        "question": "Will Kim Kardashian win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 748080.218186,
+        "liquidity": 1145787.2553,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "24863363384036117015867671383779186335047493791693657275104567365292353535818",
+          "44632793419668141561343859504077903947361590865219599333832862239708628173864"
+        ],
+        "score": 12.955588
+      },
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 558463.554396,
+        "liquidity": 1902967.47812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "55087250670040717711131370018408221134109122974378698780636020561523521220754",
+          "108145967398435925971960442906832714254932011684365058146885679351681137451999"
+        ],
+        "score": 12.877794
+      },
+      {
+        "market_slug": "will-greg-abbott-win-the-2028-us-presidential-election",
+        "question": "Will Greg Abbott win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 770890.024684,
+        "liquidity": 767821.58361,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0095,
+          0.9905
+        ],
+        "clob_token_ids": [
+          "58585097107933138034126275600204468509993701936571284309823871593297754181479",
+          "104431860535489654020481219089291817898241901940037260095979653681449084465327"
+        ],
+        "score": 12.87654
+      },
+      {
+        "market_slug": "will-chelsea-clinton-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 712307.943589,
+        "liquidity": 820762.80114,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "46211769122513729244602558513001215391004042100934296321661285791281233261657",
+          "76057920052421891902791411567177996435483774677774664174053982044923692373687"
+        ],
+        "score": 12.837885
+      },
+      {
+        "market_slug": "will-lebron-james-win-the-2028-us-presidential-election",
+        "question": "Will LeBron James win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 588552.005417,
+        "liquidity": 1288931.15228,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0075,
+          0.9925
+        ],
+        "clob_token_ids": [
+          "39223330966352513418907732239455948906399882924787587183466504819170775983376",
+          "50862799703982327636174441241062907649998751737045006653560124656563256528691"
+        ],
+        "score": 12.817127
+      },
+      {
+        "market_slug": "will-liz-cheney-win-the-2028-democratic-presidential-nomination-551",
+        "question": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 602206.459267,
+        "liquidity": 1144140.26782,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "41340056280794024415573839406074658402877379128871144681466050648033201160259",
+          "63802361760137863513735993346883582181207639895442036953936089060482564982249"
+        ],
+        "score": 12.803391
+      },
+      {
+        "market_slug": "will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914",
+        "question": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 524700.501507,
+        "liquidity": 925788.64945,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "52310257194926233099477326083312959938983447523839326865869372741334281264830",
+          "88403451835230950222119400360490338078378790763472355557584611572247419676051"
+        ],
+        "score": 12.65401
+      },
+      {
+        "market_slug": "will-jasmine-crockett-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 426063.080828,
+        "liquidity": 1234139.16529,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0075,
+          0.9925
+        ],
+        "clob_token_ids": [
+          "22103094389913052942362639589409218272323168761614999702665821259175535456835",
+          "10893367019711826592833821276710094799225035200719824531380610476790390190688"
+        ],
+        "score": 12.580113
+      },
+      {
+        "market_slug": "will-george-clooney-win-the-2028-democratic-presidential-nomination",
+        "question": "Will George Clooney win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 417689.816524,
+        "liquidity": 1128464.80676,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "48218088132821386640274752564592889805082274744128282833036735027928992155024",
+          "5645396948464928632054207670692862818297222862819597089648758232622731040046"
+        ],
+        "score": 12.54384
+      }
+    ],
+    "us-presidential-election": [
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-us-presidential-election",
+        "question": "Will Kim Kardashian win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 748080.218186,
+        "liquidity": 1145787.2553,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "24863363384036117015867671383779186335047493791693657275104567365292353535818",
+          "44632793419668141561343859504077903947361590865219599333832862239708628173864"
+        ],
+        "score": 12.955588
+      },
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 558463.554396,
+        "liquidity": 1902967.47812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "55087250670040717711131370018408221134109122974378698780636020561523521220754",
+          "108145967398435925971960442906832714254932011684365058146885679351681137451999"
+        ],
+        "score": 12.877794
+      },
+      {
+        "market_slug": "will-greg-abbott-win-the-2028-us-presidential-election",
+        "question": "Will Greg Abbott win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 770890.024684,
+        "liquidity": 767821.58361,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0095,
+          0.9905
+        ],
+        "clob_token_ids": [
+          "58585097107933138034126275600204468509993701936571284309823871593297754181479",
+          "104431860535489654020481219089291817898241901940037260095979653681449084465327"
+        ],
+        "score": 12.87654
+      },
+      {
+        "market_slug": "will-chelsea-clinton-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 712307.943589,
+        "liquidity": 820762.80114,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "46211769122513729244602558513001215391004042100934296321661285791281233261657",
+          "76057920052421891902791411567177996435483774677774664174053982044923692373687"
+        ],
+        "score": 12.837885
+      },
+      {
+        "market_slug": "will-lebron-james-win-the-2028-us-presidential-election",
+        "question": "Will LeBron James win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 588552.005417,
+        "liquidity": 1288931.15228,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0075,
+          0.9925
+        ],
+        "clob_token_ids": [
+          "39223330966352513418907732239455948906399882924787587183466504819170775983376",
+          "50862799703982327636174441241062907649998751737045006653560124656563256528691"
+        ],
+        "score": 12.817127
+      },
+      {
+        "market_slug": "will-liz-cheney-win-the-2028-democratic-presidential-nomination-551",
+        "question": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 602206.459267,
+        "liquidity": 1144140.26782,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "41340056280794024415573839406074658402877379128871144681466050648033201160259",
+          "63802361760137863513735993346883582181207639895442036953936089060482564982249"
+        ],
+        "score": 12.803391
+      },
+      {
+        "market_slug": "will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914",
+        "question": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 524700.501507,
+        "liquidity": 925788.64945,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "52310257194926233099477326083312959938983447523839326865869372741334281264830",
+          "88403451835230950222119400360490338078378790763472355557584611572247419676051"
+        ],
+        "score": 12.65401
+      },
+      {
+        "market_slug": "will-jasmine-crockett-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 426063.080828,
+        "liquidity": 1234139.16529,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0075,
+          0.9925
+        ],
+        "clob_token_ids": [
+          "22103094389913052942362639589409218272323168761614999702665821259175535456835",
+          "10893367019711826592833821276710094799225035200719824531380610476790390190688"
+        ],
+        "score": 12.580113
+      },
+      {
+        "market_slug": "will-george-clooney-win-the-2028-democratic-presidential-nomination",
+        "question": "Will George Clooney win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 417689.816524,
+        "liquidity": 1128464.80676,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "48218088132821386640274752564592889805082274744128282833036735027928992155024",
+          "5645396948464928632054207670692862818297222862819597089648758232622731040046"
+        ],
+        "score": 12.54384
+      }
+    ],
+    "elections": [
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-us-presidential-election",
+        "question": "Will Kim Kardashian win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 748080.218186,
+        "liquidity": 1145787.2553,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "24863363384036117015867671383779186335047493791693657275104567365292353535818",
+          "44632793419668141561343859504077903947361590865219599333832862239708628173864"
+        ],
+        "score": 12.955588
+      },
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 558463.554396,
+        "liquidity": 1902967.47812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "55087250670040717711131370018408221134109122974378698780636020561523521220754",
+          "108145967398435925971960442906832714254932011684365058146885679351681137451999"
+        ],
+        "score": 12.877794
+      },
+      {
+        "market_slug": "will-greg-abbott-win-the-2028-us-presidential-election",
+        "question": "Will Greg Abbott win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 770890.024684,
+        "liquidity": 767821.58361,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0095,
+          0.9905
+        ],
+        "clob_token_ids": [
+          "58585097107933138034126275600204468509993701936571284309823871593297754181479",
+          "104431860535489654020481219089291817898241901940037260095979653681449084465327"
+        ],
+        "score": 12.87654
+      },
+      {
+        "market_slug": "will-chelsea-clinton-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 712307.943589,
+        "liquidity": 820762.80114,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "46211769122513729244602558513001215391004042100934296321661285791281233261657",
+          "76057920052421891902791411567177996435483774677774664174053982044923692373687"
+        ],
+        "score": 12.837885
+      },
+      {
+        "market_slug": "will-lebron-james-win-the-2028-us-presidential-election",
+        "question": "Will LeBron James win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 588552.005417,
+        "liquidity": 1288931.15228,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0075,
+          0.9925
+        ],
+        "clob_token_ids": [
+          "39223330966352513418907732239455948906399882924787587183466504819170775983376",
+          "50862799703982327636174441241062907649998751737045006653560124656563256528691"
+        ],
+        "score": 12.817127
+      },
+      {
+        "market_slug": "will-liz-cheney-win-the-2028-democratic-presidential-nomination-551",
+        "question": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 602206.459267,
+        "liquidity": 1144140.26782,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "41340056280794024415573839406074658402877379128871144681466050648033201160259",
+          "63802361760137863513735993346883582181207639895442036953936089060482564982249"
+        ],
+        "score": 12.803391
+      },
+      {
+        "market_slug": "will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914",
+        "question": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 524700.501507,
+        "liquidity": 925788.64945,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "52310257194926233099477326083312959938983447523839326865869372741334281264830",
+          "88403451835230950222119400360490338078378790763472355557584611572247419676051"
+        ],
+        "score": 12.65401
+      },
+      {
+        "market_slug": "will-jasmine-crockett-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 426063.080828,
+        "liquidity": 1234139.16529,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0075,
+          0.9925
+        ],
+        "clob_token_ids": [
+          "22103094389913052942362639589409218272323168761614999702665821259175535456835",
+          "10893367019711826592833821276710094799225035200719824531380610476790390190688"
+        ],
+        "score": 12.580113
+      },
+      {
+        "market_slug": "will-george-clooney-win-the-2028-democratic-presidential-nomination",
+        "question": "Will George Clooney win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 417689.816524,
+        "liquidity": 1128464.80676,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "48218088132821386640274752564592889805082274744128282833036735027928992155024",
+          "5645396948464928632054207670692862818297222862819597089648758232622731040046"
+        ],
+        "score": 12.54384
+      }
+    ],
+    "earn-4": [
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-us-presidential-election",
+        "question": "Will Kim Kardashian win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 748080.218186,
+        "liquidity": 1145787.2553,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "24863363384036117015867671383779186335047493791693657275104567365292353535818",
+          "44632793419668141561343859504077903947361590865219599333832862239708628173864"
+        ],
+        "score": 12.955588
+      },
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 558463.554396,
+        "liquidity": 1902967.47812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "55087250670040717711131370018408221134109122974378698780636020561523521220754",
+          "108145967398435925971960442906832714254932011684365058146885679351681137451999"
+        ],
+        "score": 12.877794
+      },
+      {
+        "market_slug": "will-greg-abbott-win-the-2028-us-presidential-election",
+        "question": "Will Greg Abbott win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 770890.024684,
+        "liquidity": 767821.58361,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0095,
+          0.9905
+        ],
+        "clob_token_ids": [
+          "58585097107933138034126275600204468509993701936571284309823871593297754181479",
+          "104431860535489654020481219089291817898241901940037260095979653681449084465327"
+        ],
+        "score": 12.87654
+      },
+      {
+        "market_slug": "will-chelsea-clinton-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 712307.943589,
+        "liquidity": 820762.80114,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "46211769122513729244602558513001215391004042100934296321661285791281233261657",
+          "76057920052421891902791411567177996435483774677774664174053982044923692373687"
+        ],
+        "score": 12.837885
+      },
+      {
+        "market_slug": "will-lebron-james-win-the-2028-us-presidential-election",
+        "question": "Will LeBron James win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 588552.005417,
+        "liquidity": 1288931.15228,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0075,
+          0.9925
+        ],
+        "clob_token_ids": [
+          "39223330966352513418907732239455948906399882924787587183466504819170775983376",
+          "50862799703982327636174441241062907649998751737045006653560124656563256528691"
+        ],
+        "score": 12.817127
+      },
+      {
+        "market_slug": "will-liz-cheney-win-the-2028-democratic-presidential-nomination-551",
+        "question": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 602206.459267,
+        "liquidity": 1144140.26782,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "41340056280794024415573839406074658402877379128871144681466050648033201160259",
+          "63802361760137863513735993346883582181207639895442036953936089060482564982249"
+        ],
+        "score": 12.803391
+      },
+      {
+        "market_slug": "will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914",
+        "question": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 524700.501507,
+        "liquidity": 925788.64945,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "52310257194926233099477326083312959938983447523839326865869372741334281264830",
+          "88403451835230950222119400360490338078378790763472355557584611572247419676051"
+        ],
+        "score": 12.65401
+      },
+      {
+        "market_slug": "will-jasmine-crockett-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 426063.080828,
+        "liquidity": 1234139.16529,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0075,
+          0.9925
+        ],
+        "clob_token_ids": [
+          "22103094389913052942362639589409218272323168761614999702665821259175535456835",
+          "10893367019711826592833821276710094799225035200719824531380610476790390190688"
+        ],
+        "score": 12.580113
+      },
+      {
+        "market_slug": "will-george-clooney-win-the-2028-democratic-presidential-nomination",
+        "question": "Will George Clooney win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 417689.816524,
+        "liquidity": 1128464.80676,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "48218088132821386640274752564592889805082274744128282833036735027928992155024",
+          "5645396948464928632054207670692862818297222862819597089648758232622731040046"
+        ],
+        "score": 12.54384
+      }
+    ],
+    "president": [
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-us-presidential-election",
+        "question": "Will Kim Kardashian win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 748080.218186,
+        "liquidity": 1145787.2553,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "24863363384036117015867671383779186335047493791693657275104567365292353535818",
+          "44632793419668141561343859504077903947361590865219599333832862239708628173864"
+        ],
+        "score": 12.955588
+      },
+      {
+        "market_slug": "will-greg-abbott-win-the-2028-us-presidential-election",
+        "question": "Will Greg Abbott win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 770890.024684,
+        "liquidity": 767821.58361,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0095,
+          0.9905
+        ],
+        "clob_token_ids": [
+          "58585097107933138034126275600204468509993701936571284309823871593297754181479",
+          "104431860535489654020481219089291817898241901940037260095979653681449084465327"
+        ],
+        "score": 12.87654
+      },
+      {
+        "market_slug": "will-lebron-james-win-the-2028-us-presidential-election",
+        "question": "Will LeBron James win the 2028 US Presidential Election?",
+        "event_slug": "presidential-election-winner-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "us-presidential-election",
+          "elections",
+          "politics",
+          "earn-4",
+          "president"
+        ],
+        "volume24h": 588552.005417,
+        "liquidity": 1288931.15228,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0075,
+          0.9925
+        ],
+        "clob_token_ids": [
+          "39223330966352513418907732239455948906399882924787587183466504819170775983376",
+          "50862799703982327636174441241062907649998751737045006653560124656563256528691"
+        ],
+        "score": 12.817127
+      }
+    ],
+    "primaries": [
+      {
+        "market_slug": "will-kim-kardashian-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 558463.554396,
+        "liquidity": 1902967.47812,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "55087250670040717711131370018408221134109122974378698780636020561523521220754",
+          "108145967398435925971960442906832714254932011684365058146885679351681137451999"
+        ],
+        "score": 12.877794
+      },
+      {
+        "market_slug": "will-chelsea-clinton-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 712307.943589,
+        "liquidity": 820762.80114,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "46211769122513729244602558513001215391004042100934296321661285791281233261657",
+          "76057920052421891902791411567177996435483774677774664174053982044923692373687"
+        ],
+        "score": 12.837885
+      },
+      {
+        "market_slug": "will-liz-cheney-win-the-2028-democratic-presidential-nomination-551",
+        "question": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 602206.459267,
+        "liquidity": 1144140.26782,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "41340056280794024415573839406074658402877379128871144681466050648033201160259",
+          "63802361760137863513735993346883582181207639895442036953936089060482564982249"
+        ],
+        "score": 12.803391
+      },
+      {
+        "market_slug": "will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914",
+        "question": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 524700.501507,
+        "liquidity": 925788.64945,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "52310257194926233099477326083312959938983447523839326865869372741334281264830",
+          "88403451835230950222119400360490338078378790763472355557584611572247419676051"
+        ],
+        "score": 12.65401
+      },
+      {
+        "market_slug": "will-jasmine-crockett-win-the-2028-democratic-presidential-nomination",
+        "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 426063.080828,
+        "liquidity": 1234139.16529,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0075,
+          0.9925
+        ],
+        "clob_token_ids": [
+          "22103094389913052942362639589409218272323168761614999702665821259175535456835",
+          "10893367019711826592833821276710094799225035200719824531380610476790390190688"
+        ],
+        "score": 12.580113
+      },
+      {
+        "market_slug": "will-george-clooney-win-the-2028-democratic-presidential-nomination",
+        "question": "Will George Clooney win the 2028 Democratic presidential nomination?",
+        "event_slug": "democratic-presidential-nominee-2028",
+        "end_date": "2028-11-07T00:00:00Z",
+        "tag_slugs": [
+          "world-elections",
+          "global-elections",
+          "elections",
+          "politics",
+          "us-presidential-election",
+          "earn-4",
+          "primaries"
+        ],
+        "volume24h": 417689.816524,
+        "liquidity": 1128464.80676,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0085,
+          0.9915
+        ],
+        "clob_token_ids": [
+          "48218088132821386640274752564592889805082274744128282833036735027928992155024",
+          "5645396948464928632054207670692862818297222862819597089648758232622731040046"
+        ],
+        "score": 12.54384
+      }
+    ],
+    "sports": [
+      {
+        "market_slug": "will-jalen-brunson-win-the-20252026-nba-mvp",
+        "question": "Will Jalen Brunson win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 85768.97771,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "10551240476958456127678383810235284060911827428072452020915423608326929483609",
+          "97752185707588108897656274135716080958882466579462181395491402254325392508452"
+        ],
+        "score": 12.623705
+      },
+      {
+        "market_slug": "will-stephen-curry-win-the-20252026-nba-mvp",
+        "question": "Will Stephen Curry win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 73141.44685,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "109261013108194241662895111134512910749567991941703212408386673929274785073992",
+          "54097460444768552387864439997267151054168497947975835479468673375780008192089"
+        ],
+        "score": 12.58389
+      },
+      {
+        "market_slug": "will-kevin-durant-win-the-20252026-nba-mvp",
+        "question": "Will Kevin Durant win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 66952.32993,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "2147660263457192660132398739748503328733480407014661001671321286651996306795",
+          "113233159598514523082947372045085757605133191614758750839883612662140036761879"
+        ],
+        "score": 12.561787
+      }
+    ],
+    "nba": [
+      {
+        "market_slug": "will-jalen-brunson-win-the-20252026-nba-mvp",
+        "question": "Will Jalen Brunson win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 85768.97771,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "10551240476958456127678383810235284060911827428072452020915423608326929483609",
+          "97752185707588108897656274135716080958882466579462181395491402254325392508452"
+        ],
+        "score": 12.623705
+      },
+      {
+        "market_slug": "will-stephen-curry-win-the-20252026-nba-mvp",
+        "question": "Will Stephen Curry win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 73141.44685,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "109261013108194241662895111134512910749567991941703212408386673929274785073992",
+          "54097460444768552387864439997267151054168497947975835479468673375780008192089"
+        ],
+        "score": 12.58389
+      },
+      {
+        "market_slug": "will-kevin-durant-win-the-20252026-nba-mvp",
+        "question": "Will Kevin Durant win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 66952.32993,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "2147660263457192660132398739748503328733480407014661001671321286651996306795",
+          "113233159598514523082947372045085757605133191614758750839883612662140036761879"
+        ],
+        "score": 12.561787
+      }
+    ],
+    "mvp": [
+      {
+        "market_slug": "will-jalen-brunson-win-the-20252026-nba-mvp",
+        "question": "Will Jalen Brunson win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 85768.97771,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "10551240476958456127678383810235284060911827428072452020915423608326929483609",
+          "97752185707588108897656274135716080958882466579462181395491402254325392508452"
+        ],
+        "score": 12.623705
+      },
+      {
+        "market_slug": "will-stephen-curry-win-the-20252026-nba-mvp",
+        "question": "Will Stephen Curry win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 73141.44685,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "109261013108194241662895111134512910749567991941703212408386673929274785073992",
+          "54097460444768552387864439997267151054168497947975835479468673375780008192089"
+        ],
+        "score": 12.58389
+      },
+      {
+        "market_slug": "will-kevin-durant-win-the-20252026-nba-mvp",
+        "question": "Will Kevin Durant win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 66952.32993,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "2147660263457192660132398739748503328733480407014661001671321286651996306795",
+          "113233159598514523082947372045085757605133191614758750839883612662140036761879"
+        ],
+        "score": 12.561787
+      }
+    ],
+    "awards": [
+      {
+        "market_slug": "will-jalen-brunson-win-the-20252026-nba-mvp",
+        "question": "Will Jalen Brunson win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 85768.97771,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "10551240476958456127678383810235284060911827428072452020915423608326929483609",
+          "97752185707588108897656274135716080958882466579462181395491402254325392508452"
+        ],
+        "score": 12.623705
+      },
+      {
+        "market_slug": "will-stephen-curry-win-the-20252026-nba-mvp",
+        "question": "Will Stephen Curry win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 73141.44685,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "109261013108194241662895111134512910749567991941703212408386673929274785073992",
+          "54097460444768552387864439997267151054168497947975835479468673375780008192089"
+        ],
+        "score": 12.58389
+      },
+      {
+        "market_slug": "will-kevin-durant-win-the-20252026-nba-mvp",
+        "question": "Will Kevin Durant win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 66952.32993,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "2147660263457192660132398739748503328733480407014661001671321286651996306795",
+          "113233159598514523082947372045085757605133191614758750839883612662140036761879"
+        ],
+        "score": 12.561787
+      }
+    ],
+    "hide-from-new": [
+      {
+        "market_slug": "will-jalen-brunson-win-the-20252026-nba-mvp",
+        "question": "Will Jalen Brunson win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 85768.97771,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "10551240476958456127678383810235284060911827428072452020915423608326929483609",
+          "97752185707588108897656274135716080958882466579462181395491402254325392508452"
+        ],
+        "score": 12.623705
+      },
+      {
+        "market_slug": "will-stephen-curry-win-the-20252026-nba-mvp",
+        "question": "Will Stephen Curry win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 73141.44685,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "109261013108194241662895111134512910749567991941703212408386673929274785073992",
+          "54097460444768552387864439997267151054168497947975835479468673375780008192089"
+        ],
+        "score": 12.58389
+      },
+      {
+        "market_slug": "will-kevin-durant-win-the-20252026-nba-mvp",
+        "question": "Will Kevin Durant win the 2025\u20132026 NBA MVP?",
+        "event_slug": "nba-mvp-694",
+        "end_date": "2026-06-10T00:00:00Z",
+        "tag_slugs": [
+          "sports",
+          "nba",
+          "mvp",
+          "awards",
+          "hide-from-new"
+        ],
+        "volume24h": 1175173.234584,
+        "liquidity": 66952.32993,
+        "open_interest": 0.0,
+        "tick_size": 0.001,
+        "min_size": 5.0,
+        "outcomes": [
+          "Yes",
+          "No"
+        ],
+        "outcome_prices": [
+          0.0005,
+          0.9995
+        ],
+        "clob_token_ids": [
+          "2147660263457192660132398739748503328733480407014661001671321286651996306795",
+          "113233159598514523082947372045085757605133191614758750839883612662140036761879"
+        ],
+        "score": 12.561787
+      }
+    ]
+  }
+}

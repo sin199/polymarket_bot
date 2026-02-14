@@ -1,0 +1,6541 @@
+{
+  "snapshot_time_utc": "2026-02-12T06:56:46.865628+00:00",
+  "mode": "learning_only_no_orders",
+  "sources": {
+    "polymarket_website": "https://polymarket.com",
+    "data_api": "https://data-api.polymarket.com",
+    "gamma_api": "https://gamma-api.polymarket.com"
+  },
+  "parameters": {
+    "category": "OVERALL",
+    "periods": [
+      "DAY",
+      "WEEK",
+      "MONTH",
+      "ALL"
+    ],
+    "order_by": "PNL",
+    "leaderboard_max_rows_per_period": 250,
+    "max_wallets": 40,
+    "activity_page_size": 1000,
+    "max_activity_pages": 4,
+    "max_event_lookups": 800
+  },
+  "leaderboard_summary": {
+    "rows_by_period": {
+      "DAY": 250,
+      "WEEK": 250,
+      "MONTH": 250,
+      "ALL": 250
+    },
+    "rows_scanned": 1000,
+    "wallets_selected": 40
+  },
+  "aggregate_patterns": {
+    "wallets_analyzed": 40,
+    "total_trades_analyzed": 139309,
+    "total_turnover_usdc": 202766478.5587,
+    "median_of_wallet_median_hold_hours": 0.696805,
+    "median_of_wallet_realized_edge_bps": 0.0,
+    "median_of_wallet_win_rate": 0.105935,
+    "style_distribution": {
+      "high_frequency_intraday": 28,
+      "mixed_intraday": 9,
+      "swing_position": 3
+    },
+    "top_categories_by_turnover": [
+      {
+        "category": "sports",
+        "turnover_usdc": 154107832.7539
+      },
+      {
+        "category": "basketball",
+        "turnover_usdc": 12126226.973
+      },
+      {
+        "category": "unknown",
+        "turnover_usdc": 7047007.03
+      },
+      {
+        "category": "games",
+        "turnover_usdc": 6540073.5106
+      },
+      {
+        "category": "geopolitics",
+        "turnover_usdc": 4320580.6714
+      },
+      {
+        "category": "nba",
+        "turnover_usdc": 3132488.6655
+      },
+      {
+        "category": "cfb",
+        "turnover_usdc": 2348738.159
+      },
+      {
+        "category": "tennis",
+        "turnover_usdc": 1884730.4628
+      },
+      {
+        "category": "ncaa",
+        "turnover_usdc": 1525790.2493
+      },
+      {
+        "category": "gov-shutdown",
+        "turnover_usdc": 1156359.8216
+      },
+      {
+        "category": "israel",
+        "turnover_usdc": 774312.1113
+      },
+      {
+        "category": "nfl",
+        "turnover_usdc": 726958.6544
+      },
+      {
+        "category": "politics",
+        "turnover_usdc": 527599.0585
+      },
+      {
+        "category": "premier-league",
+        "turnover_usdc": 458400.5274
+      },
+      {
+        "category": "bitcoin",
+        "turnover_usdc": 451019.5108
+      },
+      {
+        "category": "cfb-playoffs",
+        "turnover_usdc": 383355.8392
+      },
+      {
+        "category": "trump-zelenskyy",
+        "turnover_usdc": 336890.3023
+      },
+      {
+        "category": "ncaa-basketball",
+        "turnover_usdc": 328418.8524
+      },
+      {
+        "category": "economy",
+        "turnover_usdc": 315773.0068
+      },
+      {
+        "category": "esports",
+        "turnover_usdc": 311840.1966
+      }
+    ],
+    "top_trading_hours_utc": [
+      {
+        "hour_utc": "0",
+        "trades": 11425
+      },
+      {
+        "hour_utc": "6",
+        "trades": 9911
+      },
+      {
+        "hour_utc": "2",
+        "trades": 8863
+      },
+      {
+        "hour_utc": "19",
+        "trades": 8837
+      },
+      {
+        "hour_utc": "23",
+        "trades": 8831
+      },
+      {
+        "hour_utc": "22",
+        "trades": 8674
+      },
+      {
+        "hour_utc": "5",
+        "trades": 7971
+      },
+      {
+        "hour_utc": "21",
+        "trades": 7535
+      }
+    ],
+    "entry_price_bucket_distribution": [
+      {
+        "bucket": "0.4-0.6",
+        "count": 59776
+      },
+      {
+        "bucket": "0.2-0.4",
+        "count": 24560
+      },
+      {
+        "bucket": "0.6-0.8",
+        "count": 20326
+      },
+      {
+        "bucket": "0.8-1.0",
+        "count": 13541
+      },
+      {
+        "bucket": "0-0.2",
+        "count": 9299
+      }
+    ]
+  },
+  "strategy_blueprint": {
+    "status": "learning_only_no_orders",
+    "focus_categories": [
+      "sports",
+      "basketball",
+      "games",
+      "geopolitics",
+      "nba",
+      "cfb"
+    ],
+    "focus_hours_utc": [
+      "0",
+      "6",
+      "2",
+      "19"
+    ],
+    "preferred_entry_price_buckets": [
+      "0.4-0.6",
+      "0.2-0.4",
+      "0.6-0.8"
+    ],
+    "risk_notes": [
+      "Prioritize liquid categories with repeat participation by top wallets.",
+      "Avoid single-category concentration; rotate across 2-4 strong categories.",
+      "Bias toward setups that match observed entry bucket distribution.",
+      "Require explicit exit conditions to reduce unmatched inventory build-up."
+    ]
+  },
+  "wallets": [
+    {
+      "wallet": "0x448861155279dbf833d041b963e3ac854599e319",
+      "user_name": "Flipadelphia",
+      "periods": {
+        "DAY": {
+          "rank": 56,
+          "pnl": 15393.779817594892,
+          "vol": 12297.121328000001
+        },
+        "WEEK": {
+          "rank": 104,
+          "pnl": 40776.1044050598,
+          "vol": 1035321.1339440004
+        },
+        "MONTH": {
+          "rank": 72,
+          "pnl": 121205.7160174505,
+          "vol": 2920541.2647090005
+        },
+        "ALL": {
+          "rank": 122,
+          "pnl": 751312.5706187183,
+          "vol": 42194033.31660199
+        }
+      },
+      "trade_count": 3992,
+      "unique_conditions": 216,
+      "unique_events": 128,
+      "turnover_usdc": 2512470.8084,
+      "avg_trade_usdc": 629.3765,
+      "median_trade_usdc": 24.5786,
+      "buy_count": 3304,
+      "sell_count": 688,
+      "buy_ratio": 0.827655,
+      "buy_avg_price": 0.789934,
+      "sell_avg_price": 0.819669,
+      "trades_per_day": 300.2217,
+      "active_days": 13.2968,
+      "first_trade_utc": "2026-01-30T23:40:24+00:00",
+      "last_trade_utc": "2026-02-12T06:47:51+00:00",
+      "realized_pnl_estimate": 21428.783515,
+      "realized_edge_bps_estimate": 668.8087,
+      "close_chunk_count": 742,
+      "win_rate_estimate": 0.770889,
+      "avg_hold_hours_estimate": 29.233043,
+      "median_hold_hours_estimate": 16.374722,
+      "unmatched_sell_qty": 146186.71532,
+      "open_inventory_qty_estimate": 2166249.267782,
+      "style_guess": "mixed_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 7,
+        "0.2-0.4": 51,
+        "0.4-0.6": 1557,
+        "0.6-0.8": 567,
+        "0.8-1.0": 1122
+      },
+      "hourly_trade_counts_utc": {
+        "0": 242,
+        "1": 193,
+        "2": 89,
+        "3": 74,
+        "4": 122,
+        "5": 39,
+        "6": 53,
+        "7": 94,
+        "8": 216,
+        "9": 235,
+        "10": 159,
+        "11": 396,
+        "12": 137,
+        "13": 111,
+        "14": 129,
+        "15": 249,
+        "16": 134,
+        "17": 135,
+        "18": 176,
+        "19": 155,
+        "20": 137,
+        "21": 182,
+        "22": 219,
+        "23": 316
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "khamenei-out-as-supreme-leader-of-iran-by-march-31",
+          "turnover_usdc": 193113.6936
+        },
+        {
+          "market_slug": "will-the-us-next-strike-iran-on-february-1-2026-et",
+          "turnover_usdc": 190339.8975
+        },
+        {
+          "market_slug": "us-strikes-iran-by-february-13-2026-721-759-497-124-197-797-992-641-418-789-676-262-791-574-169-647-275-931",
+          "turnover_usdc": 140008.9367
+        },
+        {
+          "market_slug": "will-the-us-next-strike-iran-on-february-8-2026-et",
+          "turnover_usdc": 123972.0073
+        },
+        {
+          "market_slug": "will-the-us-next-strike-iran-on-february-10-2026-et",
+          "turnover_usdc": 121701.0382
+        },
+        {
+          "market_slug": "khamenei-out-as-supreme-leader-of-iran-by-february-28",
+          "turnover_usdc": 116417.3868
+        },
+        {
+          "market_slug": "us-strikes-iran-by-february-7-2026",
+          "turnover_usdc": 99884.9901
+        },
+        {
+          "market_slug": "will-the-us-next-strike-iran-on-february-11-2026-et",
+          "turnover_usdc": 98976.4546
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 2098765.8077
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 134487.8921
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 34384.1402
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 28238.2686
+        },
+        {
+          "outcome": "patriots",
+          "turnover_usdc": 15950.0
+        },
+        {
+          "outcome": "pistons",
+          "turnover_usdc": 14186.0347
+        }
+      ],
+      "leaderboard_rank_all": 122,
+      "leaderboard_pnl_all": 751312.570619,
+      "selection_score": 69.747851,
+      "best_rank": 38,
+      "top_categories_by_turnover": [
+        {
+          "category": "geopolitics",
+          "turnover_usdc": 1049606.3811
+        },
+        {
+          "category": "israel",
+          "turnover_usdc": 774312.1113
+        },
+        {
+          "category": "politics",
+          "turnover_usdc": 193113.6936
+        },
+        {
+          "category": "sports",
+          "turnover_usdc": 168214.8684
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 136291.4858
+        },
+        {
+          "category": "parent-for-derivative",
+          "turnover_usdc": 87615.1268
+        },
+        {
+          "category": "gov-shutdown",
+          "turnover_usdc": 48875.0
+        },
+        {
+          "category": "iran",
+          "turnover_usdc": 37793.1299
+        }
+      ],
+      "category_concentration": 0.417759
+    },
+    {
+      "wallet": "0xdb27bf2ac5d428a9c63dbc914611036855a6c56e",
+      "user_name": "DrPufferfish",
+      "periods": {
+        "DAY": {
+          "rank": 2,
+          "pnl": 703932.218538803,
+          "vol": 1309976.3665700003
+        },
+        "WEEK": {
+          "rank": 1,
+          "pnl": 3392495.55649701,
+          "vol": 11657157.385232007
+        },
+        "MONTH": {
+          "rank": 2,
+          "pnl": 2410187.635678671,
+          "vol": 21354613.614405002
+        },
+        "ALL": {
+          "rank": 7,
+          "pnl": 7445371.6810902795,
+          "vol": 129279295.85461992
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 31,
+      "unique_events": 12,
+      "turnover_usdc": 1930175.2691,
+      "avg_trade_usdc": 482.5438,
+      "median_trade_usdc": 5.3,
+      "buy_count": 4000,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.370087,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 1689.3642,
+      "active_days": 2.3678,
+      "first_trade_utc": "2026-02-10T20:18:03+00:00",
+      "last_trade_utc": "2026-02-12T05:07:37+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 5215456.815266,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 701,
+        "0.2-0.4": 825,
+        "0.4-0.6": 2329,
+        "0.8-1.0": 145
+      },
+      "hourly_trade_counts_utc": {
+        "0": 1657,
+        "1": 295,
+        "2": 279,
+        "3": 280,
+        "4": 10,
+        "5": 6,
+        "6": 8,
+        "7": 5,
+        "8": 23,
+        "9": 19,
+        "10": 17,
+        "11": 22,
+        "12": 3,
+        "13": 1,
+        "14": 9,
+        "20": 18,
+        "21": 24,
+        "22": 745,
+        "23": 579
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nba-sas-gsw-2026-02-11",
+          "turnover_usdc": 358520.4474
+        },
+        {
+          "market_slug": "nba-lac-hou-2026-02-10-spread-home-7pt5",
+          "turnover_usdc": 200444.1789
+        },
+        {
+          "market_slug": "nba-was-cle-2026-02-11",
+          "turnover_usdc": 184648.0904
+        },
+        {
+          "market_slug": "nba-ind-nyk-2026-02-10",
+          "turnover_usdc": 171252.219
+        },
+        {
+          "market_slug": "nba-mil-orl-2026-02-11-spread-home-10pt5",
+          "turnover_usdc": 168000.0
+        },
+        {
+          "market_slug": "nba-det-tor-2026-02-11",
+          "turnover_usdc": 166601.3828
+        },
+        {
+          "market_slug": "nba-sas-gsw-2026-02-11-spread-away-7pt5",
+          "turnover_usdc": 159383.2507
+        },
+        {
+          "market_slug": "nba-ind-nyk-2026-02-10-spread-home-11pt5",
+          "turnover_usdc": 151548.5925
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "warriors",
+          "turnover_usdc": 578291.4794
+        },
+        {
+          "outcome": "pacers",
+          "turnover_usdc": 322800.8115
+        },
+        {
+          "outcome": "clippers",
+          "turnover_usdc": 201227.2989
+        },
+        {
+          "outcome": "pistons",
+          "turnover_usdc": 191846.0754
+        },
+        {
+          "outcome": "cavaliers",
+          "turnover_usdc": 188390.9619
+        },
+        {
+          "outcome": "bucks",
+          "turnover_usdc": 176577.503
+        }
+      ],
+      "leaderboard_rank_all": 7,
+      "leaderboard_pnl_all": 7445371.68109,
+      "selection_score": 63.434531,
+      "best_rank": 1,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 1538767.8928
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 201227.2989
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 189610.3886
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 569.6888
+        }
+      ],
+      "category_concentration": 0.797217
+    },
+    {
+      "wallet": "0xcf119e969f31de9653a58cb3dc213b485cd48399",
+      "user_name": "dragonflyy",
+      "periods": {
+        "DAY": {
+          "rank": 79,
+          "pnl": 10329.380573733768,
+          "vol": 169999.762741
+        },
+        "WEEK": {
+          "rank": 116,
+          "pnl": 36741.099385175796,
+          "vol": 444331.32603700005
+        },
+        "MONTH": {
+          "rank": 84,
+          "pnl": 104970.29423738303,
+          "vol": 978228.6597299998
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 140,
+      "unique_events": 133,
+      "turnover_usdc": 1586197.4568,
+      "avg_trade_usdc": 396.5494,
+      "median_trade_usdc": 10.7418,
+      "buy_count": 2812,
+      "sell_count": 1188,
+      "buy_ratio": 0.703,
+      "buy_avg_price": 0.346567,
+      "sell_avg_price": 0.400907,
+      "trades_per_day": 85.5186,
+      "active_days": 46.7734,
+      "first_trade_utc": "2025-12-28T08:07:05+00:00",
+      "last_trade_utc": "2026-02-12T02:40:49+00:00",
+      "realized_pnl_estimate": 73284.039469,
+      "realized_edge_bps_estimate": 1400.9094,
+      "close_chunk_count": 2501,
+      "win_rate_estimate": 0.360656,
+      "avg_hold_hours_estimate": 7.316864,
+      "median_hold_hours_estimate": 10.447222,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 1368372.653709,
+      "style_guess": "mixed_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 572,
+        "0.2-0.4": 1108,
+        "0.4-0.6": 1037,
+        "0.6-0.8": 95
+      },
+      "hourly_trade_counts_utc": {
+        "0": 450,
+        "1": 459,
+        "2": 384,
+        "3": 429,
+        "4": 111,
+        "5": 78,
+        "6": 12,
+        "8": 81,
+        "9": 81,
+        "10": 112,
+        "11": 148,
+        "12": 84,
+        "13": 240,
+        "14": 220,
+        "15": 101,
+        "16": 276,
+        "17": 285,
+        "18": 153,
+        "19": 31,
+        "20": 93,
+        "21": 16,
+        "22": 17,
+        "23": 139
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nba-gsw-cha-2025-12-31",
+          "turnover_usdc": 120823.7619
+        },
+        {
+          "market_slug": "nba-sas-ind-2026-01-02-spread-away-5pt5",
+          "turnover_usdc": 82787.0164
+        },
+        {
+          "market_slug": "nba-phi-mem-2025-12-30",
+          "turnover_usdc": 81342.984
+        },
+        {
+          "market_slug": "nba-min-atl-2025-12-31",
+          "turnover_usdc": 70726.089
+        },
+        {
+          "market_slug": "nba-okc-mem-2026-01-09",
+          "turnover_usdc": 68650.9843
+        },
+        {
+          "market_slug": "nba-ind-mil-2026-02-06",
+          "turnover_usdc": 59291.5525
+        },
+        {
+          "market_slug": "nba-sas-okc-2026-01-13",
+          "turnover_usdc": 52433.6608
+        },
+        {
+          "market_slug": "nba-tor-bos-2026-01-09",
+          "turnover_usdc": 50843.7185
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "grizzlies",
+          "turnover_usdc": 186895.374
+        },
+        {
+          "outcome": "warriors",
+          "turnover_usdc": 157307.1139
+        },
+        {
+          "outcome": "bucks",
+          "turnover_usdc": 146836.9435
+        },
+        {
+          "outcome": "spurs",
+          "turnover_usdc": 138215.6441
+        },
+        {
+          "outcome": "nuggets",
+          "turnover_usdc": 117191.296
+        },
+        {
+          "outcome": "heat",
+          "turnover_usdc": 90497.0657
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 61.836404,
+      "best_rank": 21,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 1408345.8495
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 89419.3281
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 39639.0509
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 32796.6359
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 12420.5605
+        },
+        {
+          "category": "nfl",
+          "turnover_usdc": 3576.0318
+        }
+      ],
+      "category_concentration": 0.887875
+    },
+    {
+      "wallet": "0x876426b52898c295848f56760dd24b55eda2604a",
+      "user_name": "0x876426B52898C295848f56760dd24B55Eda2604a-1770663426746",
+      "periods": {
+        "DAY": {
+          "rank": 1,
+          "pnl": 820297.0583446366,
+          "vol": 1690505.6040679999
+        },
+        "WEEK": {
+          "rank": 3,
+          "pnl": 1193265.097757976,
+          "vol": 10628745.393555
+        },
+        "MONTH": {
+          "rank": 9,
+          "pnl": 1010583.4241694298,
+          "vol": 10628745.393554993
+        },
+        "ALL": {
+          "rank": 80,
+          "pnl": 1010583.4241694298,
+          "vol": 10628745.393554993
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 47,
+      "unique_events": 15,
+      "turnover_usdc": 2373204.4648,
+      "avg_trade_usdc": 593.3011,
+      "median_trade_usdc": 9.36,
+      "buy_count": 4000,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.332489,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 1883.6251,
+      "active_days": 2.1236,
+      "first_trade_utc": "2026-02-10T22:10:57+00:00",
+      "last_trade_utc": "2026-02-12T01:08:53+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 7137700.390759,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 626,
+        "0.2-0.4": 2666,
+        "0.4-0.6": 596,
+        "0.6-0.8": 2,
+        "0.8-1.0": 110
+      },
+      "hourly_trade_counts_utc": {
+        "0": 984,
+        "1": 21,
+        "17": 115,
+        "18": 379,
+        "19": 541,
+        "20": 445,
+        "21": 299,
+        "22": 260,
+        "23": 956
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nba-atl-cha-2026-02-11",
+          "turnover_usdc": 150000.0
+        },
+        {
+          "market_slug": "nba-ind-nyk-2026-02-10",
+          "turnover_usdc": 149830.1862
+        },
+        {
+          "market_slug": "nba-dal-phx-2026-02-10",
+          "turnover_usdc": 140059.7432
+        },
+        {
+          "market_slug": "nba-det-tor-2026-02-11",
+          "turnover_usdc": 137320.12
+        },
+        {
+          "market_slug": "nba-mia-nop-2026-02-11",
+          "turnover_usdc": 136945.5156
+        },
+        {
+          "market_slug": "nba-sac-uta-2026-02-11",
+          "turnover_usdc": 129691.1122
+        },
+        {
+          "market_slug": "nba-por-min-2026-02-11",
+          "turnover_usdc": 127500.6279
+        },
+        {
+          "market_slug": "nba-mem-den-2026-02-11",
+          "turnover_usdc": 126451.7205
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "over",
+          "turnover_usdc": 408670.0749
+        },
+        {
+          "outcome": "hornets",
+          "turnover_usdc": 150000.0
+        },
+        {
+          "outcome": "pacers",
+          "turnover_usdc": 149830.1862
+        },
+        {
+          "outcome": "clippers",
+          "turnover_usdc": 146899.8659
+        },
+        {
+          "outcome": "mavericks",
+          "turnover_usdc": 140059.7432
+        },
+        {
+          "outcome": "pistons",
+          "turnover_usdc": 137320.12
+        }
+      ],
+      "leaderboard_rank_all": 80,
+      "leaderboard_pnl_all": 1010583.424169,
+      "selection_score": 59.318905,
+      "best_rank": 1,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 2062374.391
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 287367.2631
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 23462.8108
+        }
+      ],
+      "category_concentration": 0.869025
+    },
+    {
+      "wallet": "0xe24838258b572f1771dffba3bcdde57a78def293",
+      "user_name": "redskinrick",
+      "periods": {
+        "DAY": {
+          "rank": 53,
+          "pnl": 15598.151290685753,
+          "vol": 22500.0
+        },
+        "WEEK": {
+          "rank": 36,
+          "pnl": 96942.00205977063,
+          "vol": 1149029.7043380004
+        },
+        "MONTH": {
+          "rank": 86,
+          "pnl": 104559.9805972979,
+          "vol": 3082251.665885001
+        },
+        "ALL": {
+          "rank": 236,
+          "pnl": 463113.2546797534,
+          "vol": 8622041.717501985
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 293,
+      "unique_events": 215,
+      "turnover_usdc": 2199937.1145,
+      "avg_trade_usdc": 549.9843,
+      "median_trade_usdc": 1.6597,
+      "buy_count": 4000,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.502592,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 248.2463,
+      "active_days": 16.113,
+      "first_trade_utc": "2026-01-27T23:51:05+00:00",
+      "last_trade_utc": "2026-02-12T02:33:51+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 4377184.608026,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0.4-0.6": 3997,
+        "0.6-0.8": 2,
+        "0.8-1.0": 1
+      },
+      "hourly_trade_counts_utc": {
+        "0": 212,
+        "1": 116,
+        "2": 4,
+        "4": 3,
+        "13": 12,
+        "14": 28,
+        "15": 84,
+        "16": 85,
+        "17": 288,
+        "18": 169,
+        "19": 156,
+        "20": 120,
+        "21": 169,
+        "22": 2196,
+        "23": 358
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "cbb-rice-uab-2026-02-08-total-152pt5",
+          "turnover_usdc": 34738.1474
+        },
+        {
+          "market_slug": "cbb-sc-tx-2026-02-03-total-149pt5",
+          "turnover_usdc": 30026.9436
+        },
+        {
+          "market_slug": "cbb-okst-arzst-2026-02-10-total-161pt5",
+          "turnover_usdc": 29855.9094
+        },
+        {
+          "market_slug": "cbb-fairdk-wag-2026-01-31-total-136pt5",
+          "turnover_usdc": 26354.1522
+        },
+        {
+          "market_slug": "cbb-wbd-iupui-2026-02-10-total-160pt5",
+          "turnover_usdc": 25805.875
+        },
+        {
+          "market_slug": "cbb-fordm-stjoe-2026-02-10-total-135pt5",
+          "turnover_usdc": 24700.0
+        },
+        {
+          "market_slug": "cbb-wichst-tulane-2026-02-08-total-146pt5",
+          "turnover_usdc": 24615.0566
+        },
+        {
+          "market_slug": "cbb-loych-vcu-2026-01-30-total-150pt5",
+          "turnover_usdc": 22525.0
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "over",
+          "turnover_usdc": 1031215.0144
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 1028089.9009
+        },
+        {
+          "outcome": "san jose state spartans",
+          "turnover_usdc": 19200.0
+        },
+        {
+          "outcome": "idaho state bengals",
+          "turnover_usdc": 14003.3509
+        },
+        {
+          "outcome": "army black knights",
+          "turnover_usdc": 12879.5589
+        },
+        {
+          "outcome": "ucla bruins",
+          "turnover_usdc": 12248.9639
+        }
+      ],
+      "leaderboard_rank_all": 236,
+      "leaderboard_pnl_all": 463113.25468,
+      "selection_score": 57.853172,
+      "best_rank": 36,
+      "top_categories_by_turnover": [
+        {
+          "category": "unknown",
+          "turnover_usdc": 1340310.3279
+        },
+        {
+          "category": "sports",
+          "turnover_usdc": 690845.1491
+        },
+        {
+          "category": "ncaa",
+          "turnover_usdc": 107707.853
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 61073.7846
+        }
+      ],
+      "category_concentration": 0.609249
+    },
+    {
+      "wallet": "0x37e4728b3c4607fb2b3b205386bb1d1fb1a8c991",
+      "user_name": "SemyonMarmeladov",
+      "periods": {
+        "DAY": {
+          "rank": 52,
+          "pnl": 15749.540773651943,
+          "vol": 0.0
+        },
+        "WEEK": {
+          "rank": 19,
+          "pnl": 179475.48905360795,
+          "vol": 2334703.040509
+        },
+        "MONTH": {
+          "rank": 57,
+          "pnl": 146074.74807566497,
+          "vol": 3548639.5075779995
+        },
+        "ALL": {
+          "rank": 204,
+          "pnl": 522611.22851637116,
+          "vol": 74073002.55477598
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 267,
+      "unique_events": 234,
+      "turnover_usdc": 10964843.7592,
+      "avg_trade_usdc": 2741.2109,
+      "median_trade_usdc": 11.309,
+      "buy_count": 3837,
+      "sell_count": 163,
+      "buy_ratio": 0.95925,
+      "buy_avg_price": 0.479481,
+      "sell_avg_price": 0.789845,
+      "trades_per_day": 121.7038,
+      "active_days": 32.8667,
+      "first_trade_utc": "2026-01-10T22:54:44+00:00",
+      "last_trade_utc": "2026-02-11T19:42:45+00:00",
+      "realized_pnl_estimate": 304789.384091,
+      "realized_edge_bps_estimate": 8083.6765,
+      "close_chunk_count": 199,
+      "win_rate_estimate": 0.984925,
+      "avg_hold_hours_estimate": 34.466832,
+      "median_hold_hours_estimate": 37.601667,
+      "unmatched_sell_qty": 112271.388676,
+      "open_inventory_qty_estimate": 20342512.665358,
+      "style_guess": "swing_position",
+      "entry_price_buckets": {
+        "0-0.2": 370,
+        "0.2-0.4": 406,
+        "0.4-0.6": 2681,
+        "0.6-0.8": 258,
+        "0.8-1.0": 122
+      },
+      "hourly_trade_counts_utc": {
+        "0": 39,
+        "1": 13,
+        "2": 33,
+        "3": 26,
+        "4": 47,
+        "5": 46,
+        "6": 110,
+        "7": 60,
+        "8": 46,
+        "9": 91,
+        "10": 85,
+        "11": 123,
+        "12": 479,
+        "13": 343,
+        "14": 220,
+        "15": 218,
+        "16": 227,
+        "17": 209,
+        "18": 482,
+        "19": 784,
+        "20": 104,
+        "21": 116,
+        "22": 72,
+        "23": 27
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-march-2026-meeting",
+          "turnover_usdc": 244101.3754
+        },
+        {
+          "market_slug": "bun-bay-aug-2026-01-24-bay",
+          "turnover_usdc": 216620.2173
+        },
+        {
+          "market_slug": "uel-cel4-lil-2026-01-22-cel4",
+          "turnover_usdc": 172100.0
+        },
+        {
+          "market_slug": "epl-liv-mac-2026-02-08-liv",
+          "turnover_usdc": 163494.2244
+        },
+        {
+          "market_slug": "bun-wer-ein-2026-01-16-wer",
+          "turnover_usdc": 155000.0
+        },
+        {
+          "market_slug": "epl-new-ast-2026-01-25-new",
+          "turnover_usdc": 153899.9576
+        },
+        {
+          "market_slug": "cbb-colmb-brown-2026-01-17-spread-away-3pt5",
+          "turnover_usdc": 153138.0202
+        },
+        {
+          "market_slug": "cbb-pennst-mary-2026-01-18",
+          "turnover_usdc": 149900.0
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 3586977.6867
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 2501194.5673
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 1011702.9271
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 654785.8471
+        },
+        {
+          "outcome": "76ers",
+          "turnover_usdc": 200471.3595
+        },
+        {
+          "outcome": "bills",
+          "turnover_usdc": 166977.4814
+        }
+      ],
+      "leaderboard_rank_all": 204,
+      "leaderboard_pnl_all": 522611.228516,
+      "selection_score": 54.705584,
+      "best_rank": 19,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 8119198.5393
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 692077.1897
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 381884.907
+        },
+        {
+          "category": "economy",
+          "turnover_usdc": 315773.0068
+        },
+        {
+          "category": "tennis",
+          "turnover_usdc": 280111.3117
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 277671.866
+        },
+        {
+          "category": "geopolitics",
+          "turnover_usdc": 204265.1503
+        },
+        {
+          "category": "bundesliga",
+          "turnover_usdc": 155000.0
+        }
+      ],
+      "category_concentration": 0.740476
+    },
+    {
+      "wallet": "0x93abbc022ce98d6f45d4444b594791cc4b7a9723",
+      "user_name": "gatorr",
+      "periods": {
+        "DAY": {
+          "rank": 5,
+          "pnl": 100577.2205825306,
+          "vol": 234761.61776899997
+        },
+        "WEEK": {
+          "rank": 10,
+          "pnl": 255038.9235166327,
+          "vol": 1916901.777536
+        },
+        "MONTH": {
+          "rank": 25,
+          "pnl": 328220.83695639705,
+          "vol": 4072544.1667960007
+        },
+        "ALL": {
+          "rank": 146,
+          "pnl": 651233.8442804188,
+          "vol": 9119465.235212998
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 201,
+      "unique_events": 129,
+      "turnover_usdc": 3802258.4801,
+      "avg_trade_usdc": 950.5646,
+      "median_trade_usdc": 14.88,
+      "buy_count": 3893,
+      "sell_count": 107,
+      "buy_ratio": 0.97325,
+      "buy_avg_price": 0.462867,
+      "sell_avg_price": 0.417451,
+      "trades_per_day": 136.9148,
+      "active_days": 29.2152,
+      "first_trade_utc": "2026-01-14T20:43:54+00:00",
+      "last_trade_utc": "2026-02-12T01:53:51+00:00",
+      "realized_pnl_estimate": -5109.699998,
+      "realized_edge_bps_estimate": -795.9341,
+      "close_chunk_count": 202,
+      "win_rate_estimate": 0.450495,
+      "avg_hold_hours_estimate": 3.673692,
+      "median_hold_hours_estimate": 1.755556,
+      "unmatched_sell_qty": 8023.29,
+      "open_inventory_qty_estimate": 7916881.397171,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 54,
+        "0.2-0.4": 277,
+        "0.4-0.6": 1646,
+        "0.6-0.8": 1879,
+        "0.8-1.0": 37
+      },
+      "hourly_trade_counts_utc": {
+        "0": 240,
+        "1": 266,
+        "2": 89,
+        "3": 66,
+        "4": 75,
+        "5": 88,
+        "6": 46,
+        "7": 97,
+        "8": 68,
+        "9": 72,
+        "10": 44,
+        "11": 48,
+        "12": 74,
+        "13": 83,
+        "14": 162,
+        "15": 240,
+        "16": 251,
+        "17": 294,
+        "18": 211,
+        "19": 464,
+        "20": 270,
+        "21": 123,
+        "22": 165,
+        "23": 464
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nfl-hou-ne-2026-01-18",
+          "turnover_usdc": 139398.7644
+        },
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08-spread-away-4pt5",
+          "turnover_usdc": 129886.64
+        },
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08-spread-away-5pt5",
+          "turnover_usdc": 128730.2283
+        },
+        {
+          "market_slug": "nfl-ne-den-2026-01-25",
+          "turnover_usdc": 115874.8376
+        },
+        {
+          "market_slug": "nba-atl-por-2026-01-15",
+          "turnover_usdc": 92720.0
+        },
+        {
+          "market_slug": "nba-mem-por-2026-02-06-spread-home-9pt5",
+          "turnover_usdc": 90522.0846
+        },
+        {
+          "market_slug": "nba-mem-sac-2026-02-04",
+          "turnover_usdc": 73481.2191
+        },
+        {
+          "market_slug": "nba-chi-bos-2026-02-11-total-225pt5",
+          "turnover_usdc": 66497.6292
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "under",
+          "turnover_usdc": 364409.7879
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 309701.5455
+        },
+        {
+          "outcome": "jazz",
+          "turnover_usdc": 300794.9709
+        },
+        {
+          "outcome": "seahawks",
+          "turnover_usdc": 258616.8683
+        },
+        {
+          "outcome": "patriots",
+          "turnover_usdc": 255273.602
+        },
+        {
+          "outcome": "hornets",
+          "turnover_usdc": 225496.3411
+        }
+      ],
+      "leaderboard_rank_all": 146,
+      "leaderboard_pnl_all": 651233.84428,
+      "selection_score": 51.20935,
+      "best_rank": 5,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 3222377.2404
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 264651.1778
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 171600.2881
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 61687.2839
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 55942.4898
+        },
+        {
+          "category": "cfb",
+          "turnover_usdc": 26000.0
+        }
+      ],
+      "category_concentration": 0.84749
+    },
+    {
+      "wallet": "0x96489abcb9f583d6835c8ef95ffc923d05a86825",
+      "user_name": "anoin123",
+      "periods": {
+        "DAY": {
+          "rank": 19,
+          "pnl": 41479.3835982918,
+          "vol": 187387.37699900003
+        },
+        "WEEK": {
+          "rank": 21,
+          "pnl": 168646.15239047995,
+          "vol": 3416903.6988839996
+        },
+        "MONTH": {
+          "rank": 8,
+          "pnl": 1028071.5409866564,
+          "vol": 9854687.553493002
+        },
+        "ALL": {
+          "rank": 46,
+          "pnl": 1701144.497999788,
+          "vol": 23991568.056590997
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 57,
+      "unique_events": 24,
+      "turnover_usdc": 2098348.2079,
+      "avg_trade_usdc": 524.5871,
+      "median_trade_usdc": 22.289,
+      "buy_count": 3997,
+      "sell_count": 3,
+      "buy_ratio": 0.99925,
+      "buy_avg_price": 0.863196,
+      "sell_avg_price": 0.76,
+      "trades_per_day": 1140.7221,
+      "active_days": 3.5066,
+      "first_trade_utc": "2026-02-09T18:38:09+00:00",
+      "last_trade_utc": "2026-02-12T06:47:35+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 429.913683,
+      "open_inventory_qty_estimate": 2430526.89026,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 586,
+        "0.2-0.4": 152,
+        "0.4-0.6": 563,
+        "0.6-0.8": 624,
+        "0.8-1.0": 2072
+      },
+      "hourly_trade_counts_utc": {
+        "0": 108,
+        "1": 392,
+        "2": 347,
+        "3": 344,
+        "4": 266,
+        "5": 319,
+        "6": 167,
+        "7": 146,
+        "8": 79,
+        "9": 44,
+        "10": 47,
+        "11": 55,
+        "12": 25,
+        "13": 31,
+        "14": 25,
+        "15": 33,
+        "16": 72,
+        "17": 92,
+        "18": 235,
+        "19": 304,
+        "20": 236,
+        "21": 275,
+        "22": 194,
+        "23": 164
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "us-strikes-iran-by-february-9-2026-113-751",
+          "turnover_usdc": 631215.1587
+        },
+        {
+          "market_slug": "us-strikes-iran-by-february-10-2026",
+          "turnover_usdc": 325326.0033
+        },
+        {
+          "market_slug": "us-strikes-iran-by-february-12-2026-525",
+          "turnover_usdc": 231081.1763
+        },
+        {
+          "market_slug": "us-strikes-iran-by-february-11-2026-664",
+          "turnover_usdc": 152475.0168
+        },
+        {
+          "market_slug": "us-strikes-iran-by-february-13-2026-721-759-497-124-197-797-992-641-418-789-676-262-791-574-169-647-275-931",
+          "turnover_usdc": 144997.6586
+        },
+        {
+          "market_slug": "us-strikes-iran-by-february-20-2026-151-468-624-297-614-778-872-127-349-448-499-337-826-553",
+          "turnover_usdc": 82715.1742
+        },
+        {
+          "market_slug": "us-strikes-iran-by-february-28-2026-227-967-547-688-589-491-592-418-452-924-384-915-464-672-196-157-993-596-269-535-381-391-471-256-988-997-296-225-762-973",
+          "turnover_usdc": 67994.5458
+        },
+        {
+          "market_slug": "will-google-have-the-best-ai-model-at-the-end-of-february-2026",
+          "turnover_usdc": 61888.0703
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 2063604.717
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 34743.4909
+        }
+      ],
+      "leaderboard_rank_all": 46,
+      "leaderboard_pnl_all": 1701144.498,
+      "selection_score": 51.109602,
+      "best_rank": 8,
+      "top_categories_by_turnover": [
+        {
+          "category": "geopolitics",
+          "turnover_usdc": 1728487.99
+        },
+        {
+          "category": "claude-5",
+          "turnover_usdc": 96009.5118
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 91858.3794
+        },
+        {
+          "category": "iran",
+          "turnover_usdc": 85053.0695
+        },
+        {
+          "category": "zelensky",
+          "turnover_usdc": 25911.672
+        },
+        {
+          "category": "courts",
+          "turnover_usdc": 24675.2658
+        },
+        {
+          "category": "ai",
+          "turnover_usdc": 19756.0413
+        },
+        {
+          "category": "politics",
+          "turnover_usdc": 14561.0161
+        }
+      ],
+      "category_concentration": 0.823737
+    },
+    {
+      "wallet": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+      "user_name": "swisstony",
+      "periods": {
+        "DAY": {
+          "rank": 27,
+          "pnl": 25783.1301025399,
+          "vol": 1110284.1126479998
+        },
+        "WEEK": {
+          "rank": 30,
+          "pnl": 109575.54126962787,
+          "vol": 17490114.820630003
+        },
+        "MONTH": {
+          "rank": 79,
+          "pnl": 109674.43684960483,
+          "vol": 42333877.00278696
+        },
+        "ALL": {
+          "rank": 17,
+          "pnl": 3938140.4722154145,
+          "vol": 362857539.7469631
+        }
+      },
+      "trade_count": 3999,
+      "unique_conditions": 228,
+      "unique_events": 93,
+      "turnover_usdc": 233251.6369,
+      "avg_trade_usdc": 58.3275,
+      "median_trade_usdc": 9.84,
+      "buy_count": 3999,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.482042,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 3358.479,
+      "active_days": 1.1907,
+      "first_trade_utc": "2026-02-12T02:14:19+00:00",
+      "last_trade_utc": "2026-02-12T06:48:57+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 483882.373679,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 264,
+        "0.2-0.4": 691,
+        "0.4-0.6": 1584,
+        "0.6-0.8": 850,
+        "0.8-1.0": 610
+      },
+      "hourly_trade_counts_utc": {
+        "2": 1505,
+        "3": 995,
+        "4": 639,
+        "5": 275,
+        "6": 585
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nba-sas-gsw-2026-02-11",
+          "turnover_usdc": 41460.4082
+        },
+        {
+          "market_slug": "cdr-atm-fcb-2026-02-12-fcb",
+          "turnover_usdc": 29168.9928
+        },
+        {
+          "market_slug": "atp-korda-tiafoe-2026-02-11",
+          "turnover_usdc": 12175.5405
+        },
+        {
+          "market_slug": "nba-mem-den-2026-02-11",
+          "turnover_usdc": 12154.9133
+        },
+        {
+          "market_slug": "nba-okc-phx-2026-02-11",
+          "turnover_usdc": 10507.1609
+        },
+        {
+          "market_slug": "nba-mia-nop-2026-02-11",
+          "turnover_usdc": 10210.9131
+        },
+        {
+          "market_slug": "nba-lac-hou-2026-02-11",
+          "turnover_usdc": 8530.0445
+        },
+        {
+          "market_slug": "nba-sac-uta-2026-02-11",
+          "turnover_usdc": 6754.3489
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 41169.0653
+        },
+        {
+          "outcome": "spurs",
+          "turnover_usdc": 33596.2208
+        },
+        {
+          "outcome": "warriors",
+          "turnover_usdc": 20575.6304
+        },
+        {
+          "outcome": "thunder",
+          "turnover_usdc": 16669.0136
+        },
+        {
+          "outcome": "nuggets",
+          "turnover_usdc": 13910.002
+        },
+        {
+          "outcome": "korda",
+          "turnover_usdc": 11823.1574
+        }
+      ],
+      "leaderboard_rank_all": 17,
+      "leaderboard_pnl_all": 3938140.472215,
+      "selection_score": 49.94189,
+      "best_rank": 17,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 145082.1691
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 32034.0379
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 30026.9619
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 13932.9274
+        },
+        {
+          "category": "tennis",
+          "turnover_usdc": 12175.5405
+        }
+      ],
+      "category_concentration": 0.621999
+    },
+    {
+      "wallet": "0xb64f538961f3f77c1dca7ab0037caaa7d5730d2a",
+      "user_name": "bettington",
+      "periods": {
+        "DAY": {
+          "rank": 51,
+          "pnl": 15783.787893290355,
+          "vol": 134074.68833
+        },
+        "WEEK": {
+          "rank": 91,
+          "pnl": 47749.2878634362,
+          "vol": 718708.9047470001
+        },
+        "MONTH": {
+          "rank": 102,
+          "pnl": 92017.65381381792,
+          "vol": 879455.9957480001
+        }
+      },
+      "trade_count": 972,
+      "unique_conditions": 99,
+      "unique_events": 86,
+      "turnover_usdc": 854823.7313,
+      "avg_trade_usdc": 879.4483,
+      "median_trade_usdc": 63.414,
+      "buy_count": 887,
+      "sell_count": 85,
+      "buy_ratio": 0.912551,
+      "buy_avg_price": 0.656123,
+      "sell_avg_price": 0.353995,
+      "trades_per_day": 1.5709,
+      "active_days": 618.7708,
+      "first_trade_utc": "2024-06-04T07:50:23+00:00",
+      "last_trade_utc": "2026-02-12T02:20:17+00:00",
+      "realized_pnl_estimate": -66749.823084,
+      "realized_edge_bps_estimate": -3933.3409,
+      "close_chunk_count": 250,
+      "win_rate_estimate": 0.452,
+      "avg_hold_hours_estimate": 272.722479,
+      "median_hold_hours_estimate": 65.641389,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 855098.968852,
+      "style_guess": "swing_position",
+      "entry_price_buckets": {
+        "0-0.2": 8,
+        "0.2-0.4": 33,
+        "0.4-0.6": 156,
+        "0.6-0.8": 460,
+        "0.8-1.0": 230
+      },
+      "hourly_trade_counts_utc": {
+        "0": 121,
+        "1": 95,
+        "2": 73,
+        "3": 32,
+        "4": 16,
+        "5": 28,
+        "6": 24,
+        "7": 30,
+        "8": 20,
+        "9": 16,
+        "10": 24,
+        "11": 30,
+        "12": 18,
+        "13": 12,
+        "14": 3,
+        "15": 8,
+        "16": 1,
+        "17": 7,
+        "18": 5,
+        "19": 5,
+        "20": 62,
+        "21": 60,
+        "22": 125,
+        "23": 157
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "will-donald-trump-win-the-2024-us-presidential-election",
+          "turnover_usdc": 117964.8916
+        },
+        {
+          "market_slug": "nba-sas-lal-2026-02-10",
+          "turnover_usdc": 90371.7456
+        },
+        {
+          "market_slug": "nba-nop-min-2026-02-06",
+          "turnover_usdc": 38194.9942
+        },
+        {
+          "market_slug": "nba-okc-lal-2026-02-09",
+          "turnover_usdc": 36896.2847
+        },
+        {
+          "market_slug": "nba-lac-min-2026-02-08",
+          "turnover_usdc": 34244.7813
+        },
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08",
+          "turnover_usdc": 34000.0
+        },
+        {
+          "market_slug": "will-kamala-harris-win-the-popular-vote-in-the-2024-presidential-election",
+          "turnover_usdc": 33353.6842
+        },
+        {
+          "market_slug": "will-donald-trump-win-the-popular-vote-in-the-2024-presidential-election",
+          "turnover_usdc": 31127.5687
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "yes",
+          "turnover_usdc": 195355.448
+        },
+        {
+          "outcome": "spurs",
+          "turnover_usdc": 90371.7456
+        },
+        {
+          "outcome": "no",
+          "turnover_usdc": 67016.2035
+        },
+        {
+          "outcome": "thunder",
+          "turnover_usdc": 58494.8547
+        },
+        {
+          "outcome": "timberwolves",
+          "turnover_usdc": 51611.1619
+        },
+        {
+          "outcome": "magic",
+          "turnover_usdc": 41739.1955
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 48.97913,
+      "best_rank": 49,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 499623.4262
+        },
+        {
+          "category": "trump",
+          "turnover_usdc": 185410.1242
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 74183.6956
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 28304.8296
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 24956.6886
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 24703.26
+        },
+        {
+          "category": "resign",
+          "turnover_usdc": 7449.6442
+        },
+        {
+          "category": "us-election",
+          "turnover_usdc": 7139.29
+        }
+      ],
+      "category_concentration": 0.584475
+    },
+    {
+      "wallet": "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+      "user_name": "RN1",
+      "periods": {
+        "DAY": {
+          "rank": 77,
+          "pnl": 10620.941305445507,
+          "vol": 143578.280594
+        },
+        "WEEK": {
+          "rank": 14,
+          "pnl": 196599.47367520723,
+          "vol": 7673763.507009993
+        },
+        "MONTH": {
+          "rank": 112,
+          "pnl": 85018.06763731409,
+          "vol": 24536476.087812956
+        },
+        "ALL": {
+          "rank": 14,
+          "pnl": 4370680.917878472,
+          "vol": 201071875.07810062
+        }
+      },
+      "trade_count": 3975,
+      "unique_conditions": 188,
+      "unique_events": 66,
+      "turnover_usdc": 325968.4519,
+      "avg_trade_usdc": 82.0046,
+      "median_trade_usdc": 9.4341,
+      "buy_count": 3975,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.457847,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 2769.0521,
+      "active_days": 1.4355,
+      "first_trade_utc": "2026-02-11T20:20:25+00:00",
+      "last_trade_utc": "2026-02-12T06:47:33+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 711959.681218,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 770,
+        "0.2-0.4": 871,
+        "0.4-0.6": 917,
+        "0.6-0.8": 649,
+        "0.8-1.0": 768
+      },
+      "hourly_trade_counts_utc": {
+        "0": 318,
+        "1": 185,
+        "2": 168,
+        "3": 15,
+        "4": 5,
+        "5": 3,
+        "6": 79,
+        "20": 701,
+        "21": 1552,
+        "22": 407,
+        "23": 542
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "bra-mir-cru-2026-02-11-mir",
+          "turnover_usdc": 29069.7214
+        },
+        {
+          "market_slug": "epl-sun-liv-2026-02-11-liv",
+          "turnover_usdc": 20063.8061
+        },
+        {
+          "market_slug": "bra-flu-bot-2026-02-12-flu",
+          "turnover_usdc": 13691.3655
+        },
+        {
+          "market_slug": "epl-ast-bri-2026-02-11-ast",
+          "turnover_usdc": 13555.4513
+        },
+        {
+          "market_slug": "sea-pis-mil-2026-02-13-mil",
+          "turnover_usdc": 12366.3786
+        },
+        {
+          "market_slug": "wta-kalinsk-svitoli-2026-02-11",
+          "turnover_usdc": 10955.7816
+        },
+        {
+          "market_slug": "cdr-atm-fcb-2026-02-12-fcb",
+          "turnover_usdc": 10545.2015
+        },
+        {
+          "market_slug": "atp-fonseca-tabilo-2026-02-11",
+          "turnover_usdc": 9582.3778
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 157985.2034
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 85127.9088
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 30700.8431
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 22098.757
+        },
+        {
+          "outcome": "kalinskaya",
+          "turnover_usdc": 6117.3366
+        },
+        {
+          "outcome": "tabilo",
+          "turnover_usdc": 5795.1381
+        }
+      ],
+      "leaderboard_rank_all": 14,
+      "leaderboard_pnl_all": 4370680.917878,
+      "selection_score": 48.549883,
+      "best_rank": 14,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 130852.4354
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 123486.5133
+        },
+        {
+          "category": "epl",
+          "turnover_usdc": 28332.7291
+        },
+        {
+          "category": "tennis",
+          "turnover_usdc": 25873.5007
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 10695.1583
+        },
+        {
+          "category": "premier-league",
+          "turnover_usdc": 6728.115
+        }
+      ],
+      "category_concentration": 0.401427
+    },
+    {
+      "wallet": "0x63ce342161250d705dc0b16df89036c8e5f9ba9a",
+      "user_name": "0x8dxd",
+      "periods": {
+        "DAY": {
+          "rank": 144,
+          "pnl": 5735.057560406392,
+          "vol": 503297.1857089996
+        },
+        "WEEK": {
+          "rank": 23,
+          "pnl": 145026.03219139413,
+          "vol": 14832768.901015028
+        },
+        "MONTH": {
+          "rank": 18,
+          "pnl": 434226.3121181992,
+          "vol": 33500183.12932814
+        },
+        "ALL": {
+          "rank": 58,
+          "pnl": 1361096.618801105,
+          "vol": 115050301.563308
+        }
+      },
+      "trade_count": 3973,
+      "unique_conditions": 24,
+      "unique_events": 24,
+      "turnover_usdc": 80718.5562,
+      "avg_trade_usdc": 20.3168,
+      "median_trade_usdc": 4.9,
+      "buy_count": 3723,
+      "sell_count": 250,
+      "buy_ratio": 0.937075,
+      "buy_avg_price": 0.445801,
+      "sell_avg_price": 0.389226,
+      "trades_per_day": 3716.7829,
+      "active_days": 1.0689,
+      "first_trade_utc": "2026-02-12T05:10:05+00:00",
+      "last_trade_utc": "2026-02-12T06:49:21+00:00",
+      "realized_pnl_estimate": -1158.342316,
+      "realized_edge_bps_estimate": -2292.867,
+      "close_chunk_count": 431,
+      "win_rate_estimate": 0.044084,
+      "avg_hold_hours_estimate": 0.070031,
+      "median_hold_hours_estimate": 0.073333,
+      "unmatched_sell_qty": 1068.241226,
+      "open_inventory_qty_estimate": 160515.100158,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 385,
+        "0.2-0.4": 986,
+        "0.4-0.6": 1604,
+        "0.6-0.8": 677,
+        "0.8-1.0": 71
+      },
+      "hourly_trade_counts_utc": {
+        "5": 2202,
+        "6": 1771
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "btc-updown-15m-1770877800",
+          "turnover_usdc": 10349.8514
+        },
+        {
+          "market_slug": "btc-updown-15m-1770873300",
+          "turnover_usdc": 10117.2305
+        },
+        {
+          "market_slug": "bitcoin-up-or-down-february-12-12am-et",
+          "turnover_usdc": 6997.4843
+        },
+        {
+          "market_slug": "bitcoin-up-or-down-february-12-1am-et",
+          "turnover_usdc": 6451.7684
+        },
+        {
+          "market_slug": "btc-updown-15m-1770876900",
+          "turnover_usdc": 5869.8905
+        },
+        {
+          "market_slug": "btc-updown-15m-1770875100",
+          "turnover_usdc": 5441.4089
+        },
+        {
+          "market_slug": "btc-updown-15m-1770876000",
+          "turnover_usdc": 5062.2134
+        },
+        {
+          "market_slug": "btc-updown-15m-1770874200",
+          "turnover_usdc": 4953.9383
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "up",
+          "turnover_usdc": 41152.662
+        },
+        {
+          "outcome": "down",
+          "turnover_usdc": 39565.8942
+        }
+      ],
+      "leaderboard_rank_all": 58,
+      "leaderboard_pnl_all": 1361096.618801,
+      "selection_score": 48.522612,
+      "best_rank": 18,
+      "top_categories_by_turnover": [
+        {
+          "category": "unknown",
+          "turnover_usdc": 70368.7047
+        },
+        {
+          "category": "up-or-down",
+          "turnover_usdc": 10349.8514
+        }
+      ],
+      "category_concentration": 0.871779
+    },
+    {
+      "wallet": "0x5c3a1a602848565bb16165fcd460b00c3d43020b",
+      "user_name": "CoryLahey",
+      "periods": {
+        "DAY": {
+          "rank": 16,
+          "pnl": 47733.973260294995,
+          "vol": 34967.924304
+        },
+        "WEEK": {
+          "rank": 205,
+          "pnl": 21736.237551659488,
+          "vol": 527062.7298739997
+        },
+        "MONTH": {
+          "rank": 54,
+          "pnl": 148914.75019200842,
+          "vol": 1664674.367588999
+        }
+      },
+      "trade_count": 3998,
+      "unique_conditions": 220,
+      "unique_events": 149,
+      "turnover_usdc": 1487742.125,
+      "avg_trade_usdc": 372.1216,
+      "median_trade_usdc": 10.5244,
+      "buy_count": 3703,
+      "sell_count": 295,
+      "buy_ratio": 0.926213,
+      "buy_avg_price": 0.52058,
+      "sell_avg_price": 0.547707,
+      "trades_per_day": 227.247,
+      "active_days": 17.5932,
+      "first_trade_utc": "2026-01-26T13:28:45+00:00",
+      "last_trade_utc": "2026-02-12T03:42:57+00:00",
+      "realized_pnl_estimate": -2917.801697,
+      "realized_edge_bps_estimate": -150.4782,
+      "close_chunk_count": 669,
+      "win_rate_estimate": 0.428999,
+      "avg_hold_hours_estimate": 46.212681,
+      "median_hold_hours_estimate": 4.739444,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 2142291.577293,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 165,
+        "0.2-0.4": 543,
+        "0.4-0.6": 2223,
+        "0.6-0.8": 644,
+        "0.8-1.0": 128
+      },
+      "hourly_trade_counts_utc": {
+        "0": 79,
+        "1": 212,
+        "2": 47,
+        "3": 25,
+        "4": 5,
+        "5": 2,
+        "6": 8,
+        "7": 1,
+        "10": 10,
+        "11": 47,
+        "12": 205,
+        "13": 332,
+        "14": 255,
+        "15": 246,
+        "16": 243,
+        "17": 220,
+        "18": 447,
+        "19": 717,
+        "20": 292,
+        "21": 100,
+        "22": 280,
+        "23": 225
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "will-bodo-glimt-win-the-202526-champions-league",
+          "turnover_usdc": 99799.9418
+        },
+        {
+          "market_slug": "epl-not-cry-2026-02-01-not",
+          "turnover_usdc": 49124.8263
+        },
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08",
+          "turnover_usdc": 45398.8997
+        },
+        {
+          "market_slug": "will-the-new-england-patriots-win-super-bowl-2026",
+          "turnover_usdc": 41249.2782
+        },
+        {
+          "market_slug": "nba-hou-atl-2026-01-29",
+          "turnover_usdc": 38673.4091
+        },
+        {
+          "market_slug": "nba-gsw-min-2026-01-26",
+          "turnover_usdc": 36455.3581
+        },
+        {
+          "market_slug": "nba-atl-ind-2026-01-31",
+          "turnover_usdc": 29437.2255
+        },
+        {
+          "market_slug": "nba-nyk-det-2026-02-06-spread-home-1pt5",
+          "turnover_usdc": 29312.4363
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 378825.1204
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 164734.8515
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 154545.2599
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 104920.1005
+        },
+        {
+          "outcome": "knicks",
+          "turnover_usdc": 84786.0956
+        },
+        {
+          "outcome": "hornets",
+          "turnover_usdc": 62407.3321
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 48.235377,
+      "best_rank": 16,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 954850.6051
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 247208.6329
+        },
+        {
+          "category": "soccer",
+          "turnover_usdc": 109026.0158
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 50825.2176
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 49816.5715
+        },
+        {
+          "category": "premier-league",
+          "turnover_usdc": 49124.8263
+        },
+        {
+          "category": "tennis",
+          "turnover_usdc": 9768.1978
+        },
+        {
+          "category": "big-game",
+          "turnover_usdc": 9414.9656
+        }
+      ],
+      "category_concentration": 0.641812
+    },
+    {
+      "wallet": "0x1d0034134e339a309700ff2d34e99fa2d48b0313",
+      "user_name": "0x1d0034134e339a309700ff2d34e99fa2d48b031",
+      "periods": {
+        "DAY": {
+          "rank": 205,
+          "pnl": 3824.702652986016,
+          "vol": 227796.499244
+        },
+        "WEEK": {
+          "rank": 164,
+          "pnl": 25577.832959909967,
+          "vol": 6005256.468521994
+        },
+        "MONTH": {
+          "rank": 76,
+          "pnl": 117809.00707477445,
+          "vol": 16078815.874454051
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 71,
+      "unique_events": 71,
+      "turnover_usdc": 106237.2005,
+      "avg_trade_usdc": 26.5593,
+      "median_trade_usdc": 16.25,
+      "buy_count": 4000,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.501872,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 3626.7473,
+      "active_days": 1.1029,
+      "first_trade_utc": "2026-02-12T04:21:17+00:00",
+      "last_trade_utc": "2026-02-12T06:49:29+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 209248.860509,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 334,
+        "0.2-0.4": 579,
+        "0.4-0.6": 1748,
+        "0.6-0.8": 1012,
+        "0.8-1.0": 327
+      },
+      "hourly_trade_counts_utc": {
+        "4": 1258,
+        "5": 1381,
+        "6": 1361
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "btc-updown-15m-1770870600",
+          "turnover_usdc": 9034.6189
+        },
+        {
+          "market_slug": "btc-updown-15m-1770873300",
+          "turnover_usdc": 6664.967
+        },
+        {
+          "market_slug": "btc-updown-15m-1770871500",
+          "turnover_usdc": 6466.2773
+        },
+        {
+          "market_slug": "btc-updown-15m-1770872400",
+          "turnover_usdc": 4624.1844
+        },
+        {
+          "market_slug": "btc-updown-5m-1770876000",
+          "turnover_usdc": 4115.1168
+        },
+        {
+          "market_slug": "btc-updown-5m-1770878400",
+          "turnover_usdc": 4060.6679
+        },
+        {
+          "market_slug": "btc-updown-5m-1770877800",
+          "turnover_usdc": 3878.9685
+        },
+        {
+          "market_slug": "btc-updown-5m-1770875100",
+          "turnover_usdc": 3742.8099
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "up",
+          "turnover_usdc": 54092.1514
+        },
+        {
+          "outcome": "down",
+          "turnover_usdc": 52145.0491
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 47.254354,
+      "best_rank": 76,
+      "top_categories_by_turnover": [
+        {
+          "category": "unknown",
+          "turnover_usdc": 105337.6904
+        },
+        {
+          "category": "up-or-down",
+          "turnover_usdc": 899.5101
+        }
+      ],
+      "category_concentration": 0.991533
+    },
+    {
+      "wallet": "0xd0d6053c3c37e727402d84c14069780d360993aa",
+      "user_name": "k9Q2mX4L8A7ZP3R",
+      "periods": {
+        "DAY": {
+          "rank": 163,
+          "pnl": 5021.304596724687,
+          "vol": 636202.140813
+        },
+        "WEEK": {
+          "rank": 54,
+          "pnl": 73361.46790799778,
+          "vol": 12575685.808918025
+        },
+        "MONTH": {
+          "rank": 31,
+          "pnl": 267606.6132835845,
+          "vol": 34322478.65690411
+        },
+        "ALL": {
+          "rank": 123,
+          "pnl": 737096.1354464361,
+          "vol": 93305575.91818862
+        }
+      },
+      "trade_count": 3968,
+      "unique_conditions": 24,
+      "unique_events": 24,
+      "turnover_usdc": 47303.7729,
+      "avg_trade_usdc": 11.9213,
+      "median_trade_usdc": 4.1036,
+      "buy_count": 3391,
+      "sell_count": 577,
+      "buy_ratio": 0.854587,
+      "buy_avg_price": 0.439765,
+      "sell_avg_price": 0.313276,
+      "trades_per_day": 3819.9759,
+      "active_days": 1.0388,
+      "first_trade_utc": "2026-02-12T05:53:43+00:00",
+      "last_trade_utc": "2026-02-12T06:49:31+00:00",
+      "realized_pnl_estimate": -1686.179834,
+      "realized_edge_bps_estimate": -2276.0831,
+      "close_chunk_count": 1238,
+      "win_rate_estimate": 0.272213,
+      "avg_hold_hours_estimate": 0.066842,
+      "median_hold_hours_estimate": 0.057778,
+      "unmatched_sell_qty": 1116.418909,
+      "open_inventory_qty_estimate": 75372.763147,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 631,
+        "0.2-0.4": 837,
+        "0.4-0.6": 1277,
+        "0.6-0.8": 543,
+        "0.8-1.0": 103
+      },
+      "hourly_trade_counts_utc": {
+        "5": 424,
+        "6": 3544
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "bitcoin-up-or-down-february-12-1am-et",
+          "turnover_usdc": 10007.1714
+        },
+        {
+          "market_slug": "btc-updown-15m-1770877800",
+          "turnover_usdc": 7842.6315
+        },
+        {
+          "market_slug": "btc-updown-15m-1770876000",
+          "turnover_usdc": 5229.2816
+        },
+        {
+          "market_slug": "btc-updown-15m-1770876900",
+          "turnover_usdc": 3988.19
+        },
+        {
+          "market_slug": "btc-updown-15m-1770875100",
+          "turnover_usdc": 2928.1825
+        },
+        {
+          "market_slug": "ethereum-up-or-down-february-12-1am-et",
+          "turnover_usdc": 2655.0613
+        },
+        {
+          "market_slug": "btc-updown-15m-1770878700",
+          "turnover_usdc": 2296.6509
+        },
+        {
+          "market_slug": "eth-updown-15m-1770877800",
+          "turnover_usdc": 1699.3378
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "up",
+          "turnover_usdc": 26682.3286
+        },
+        {
+          "outcome": "down",
+          "turnover_usdc": 20621.4443
+        }
+      ],
+      "leaderboard_rank_all": 123,
+      "leaderboard_pnl_all": 737096.135446,
+      "selection_score": 46.787311,
+      "best_rank": 31,
+      "top_categories_by_turnover": [
+        {
+          "category": "unknown",
+          "turnover_usdc": 39461.1414
+        },
+        {
+          "category": "up-or-down",
+          "turnover_usdc": 7842.6315
+        }
+      ],
+      "category_concentration": 0.834207
+    },
+    {
+      "wallet": "0x6e82b93eb57b01a63027bd0c6d2f3f04934a752c",
+      "user_name": "0x24357454d8d1a0cc93a6c25fd490467372bc2454",
+      "periods": {
+        "DAY": {
+          "rank": 13,
+          "pnl": 51133.32171530224,
+          "vol": 0.0
+        },
+        "WEEK": {
+          "rank": 15,
+          "pnl": 194883.52246411005,
+          "vol": 1415860.917843
+        },
+        "MONTH": {
+          "rank": 55,
+          "pnl": 147280.16266472306,
+          "vol": 3252771.5732499994
+        },
+        "ALL": {
+          "rank": 97,
+          "pnl": 916450.6085958767,
+          "vol": 26495575.836781003
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 525,
+      "unique_events": 253,
+      "turnover_usdc": 7759585.5527,
+      "avg_trade_usdc": 1939.8964,
+      "median_trade_usdc": 50.4972,
+      "buy_count": 3993,
+      "sell_count": 7,
+      "buy_ratio": 0.99825,
+      "buy_avg_price": 0.518886,
+      "sell_avg_price": 0.517552,
+      "trades_per_day": 50.4834,
+      "active_days": 79.234,
+      "first_trade_utc": "2025-11-25T17:10:05+00:00",
+      "last_trade_utc": "2026-02-11T22:47:03+00:00",
+      "realized_pnl_estimate": -248.673409,
+      "realized_edge_bps_estimate": -35.395,
+      "close_chunk_count": 101,
+      "win_rate_estimate": 0.089109,
+      "avg_hold_hours_estimate": 6.255757,
+      "median_hold_hours_estimate": 0.126667,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 14684132.176141,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 81,
+        "0.2-0.4": 728,
+        "0.4-0.6": 2187,
+        "0.6-0.8": 683,
+        "0.8-1.0": 314
+      },
+      "hourly_trade_counts_utc": {
+        "0": 145,
+        "1": 55,
+        "2": 62,
+        "3": 100,
+        "4": 148,
+        "5": 11,
+        "6": 15,
+        "9": 4,
+        "10": 18,
+        "11": 107,
+        "12": 391,
+        "13": 88,
+        "14": 82,
+        "15": 74,
+        "16": 193,
+        "17": 562,
+        "18": 616,
+        "19": 211,
+        "20": 329,
+        "21": 189,
+        "22": 395,
+        "23": 205
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nba-ind-det-2026-01-17",
+          "turnover_usdc": 199449.5786
+        },
+        {
+          "market_slug": "nba-nyk-tor-2026-01-28",
+          "turnover_usdc": 107761.252
+        },
+        {
+          "market_slug": "nba-sas-okc-2026-01-13",
+          "turnover_usdc": 100157.3384
+        },
+        {
+          "market_slug": "nba-sas-lal-2026-02-10",
+          "turnover_usdc": 95398.7326
+        },
+        {
+          "market_slug": "nba-bkn-was-2026-01-02",
+          "turnover_usdc": 95397.954
+        },
+        {
+          "market_slug": "nba-was-cle-2026-02-11",
+          "turnover_usdc": 93914.6771
+        },
+        {
+          "market_slug": "nba-okc-sas-2026-02-04",
+          "turnover_usdc": 78034.0463
+        },
+        {
+          "market_slug": "nba-den-mem-2026-01-25",
+          "turnover_usdc": 73520.7644
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "under",
+          "turnover_usdc": 918638.7827
+        },
+        {
+          "outcome": "thunder",
+          "turnover_usdc": 503174.2755
+        },
+        {
+          "outcome": "pistons",
+          "turnover_usdc": 490770.4681
+        },
+        {
+          "outcome": "timberwolves",
+          "turnover_usdc": 486158.4047
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 414825.0312
+        },
+        {
+          "outcome": "spurs",
+          "turnover_usdc": 299876.7912
+        }
+      ],
+      "leaderboard_rank_all": 97,
+      "leaderboard_pnl_all": 916450.608596,
+      "selection_score": 46.25917,
+      "best_rank": 13,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 6570786.6796
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 436613.0636
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 328041.3104
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 104591.7998
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 92024.698
+        },
+        {
+          "category": "nfl",
+          "turnover_usdc": 85725.5577
+        },
+        {
+          "category": "big-game",
+          "turnover_usdc": 59902.6963
+        },
+        {
+          "category": "world-elections",
+          "turnover_usdc": 40889.3745
+        }
+      ],
+      "category_concentration": 0.846796
+    },
+    {
+      "wallet": "0x492442eab586f242b53bda933fd5de859c8a3782",
+      "user_name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+      "periods": {
+        "DAY": {
+          "rank": 4,
+          "pnl": 106268.51228918042,
+          "vol": 451706.4906690001
+        },
+        "WEEK": {
+          "rank": 55,
+          "pnl": 70967.16361892037,
+          "vol": 9815928.16103
+        },
+        "MONTH": {
+          "rank": 1,
+          "pnl": 3110051.3610152956,
+          "vol": 27293349.482372
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 503,
+      "unique_events": 337,
+      "turnover_usdc": 92442626.3766,
+      "avg_trade_usdc": 23110.6566,
+      "median_trade_usdc": 397.2967,
+      "buy_count": 3912,
+      "sell_count": 88,
+      "buy_ratio": 0.978,
+      "buy_avg_price": 0.512147,
+      "sell_avg_price": 0.999,
+      "trades_per_day": 141.7313,
+      "active_days": 28.2224,
+      "first_trade_utc": "2026-01-15T23:01:10+00:00",
+      "last_trade_utc": "2026-02-12T04:21:27+00:00",
+      "realized_pnl_estimate": 118493.249623,
+      "realized_edge_bps_estimate": 9003.2554,
+      "close_chunk_count": 60,
+      "win_rate_estimate": 1.0,
+      "avg_hold_hours_estimate": 3.94198,
+      "median_hold_hours_estimate": 4.056111,
+      "unmatched_sell_qty": 597827.412235,
+      "open_inventory_qty_estimate": 178595360.263447,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0.2-0.4": 12,
+        "0.4-0.6": 3857,
+        "0.6-0.8": 43
+      },
+      "hourly_trade_counts_utc": {
+        "0": 601,
+        "1": 407,
+        "2": 209,
+        "3": 126,
+        "4": 230,
+        "5": 29,
+        "6": 32,
+        "9": 4,
+        "10": 2,
+        "11": 8,
+        "12": 2,
+        "13": 15,
+        "15": 78,
+        "16": 427,
+        "17": 227,
+        "18": 191,
+        "19": 245,
+        "20": 240,
+        "21": 94,
+        "22": 329,
+        "23": 504
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "cbb-nd-ncar-2026-01-21-total-148pt5",
+          "turnover_usdc": 597980.5389
+        },
+        {
+          "market_slug": "cbb-bing-albny-2026-01-15-total-139pt5",
+          "turnover_usdc": 597229.5848
+        },
+        {
+          "market_slug": "cbb-quin-marist-2026-01-24-total-141pt5",
+          "turnover_usdc": 387285.9244
+        },
+        {
+          "market_slug": "cbb-stbr-neast-2026-01-22",
+          "turnover_usdc": 377775.8502
+        },
+        {
+          "market_slug": "cbb-tx-uk-2026-01-21-total-154pt5",
+          "turnover_usdc": 367677.2132
+        },
+        {
+          "market_slug": "cbb-kenest-loutch-2026-01-23-total-143pt5",
+          "turnover_usdc": 361689.2294
+        },
+        {
+          "market_slug": "cbb-tows-ncat-2026-01-24-total-139pt5",
+          "turnover_usdc": 356055.2323
+        },
+        {
+          "market_slug": "cbb-lamon-applst-2026-01-23-total-144pt5",
+          "turnover_usdc": 353509.6967
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "over",
+          "turnover_usdc": 38874030.0354
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 10767005.1281
+        },
+        {
+          "outcome": "pistons",
+          "turnover_usdc": 2768381.4155
+        },
+        {
+          "outcome": "raptors",
+          "turnover_usdc": 1548347.4541
+        },
+        {
+          "outcome": "warriors",
+          "turnover_usdc": 1338510.1727
+        },
+        {
+          "outcome": "heat",
+          "turnover_usdc": 1315728.6855
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 45.149913,
+      "best_rank": 1,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 77184436.3724
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 10466160.4429
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 1423367.7287
+        },
+        {
+          "category": "ncaa",
+          "turnover_usdc": 1408082.3963
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 1190118.837
+        },
+        {
+          "category": "premier-league",
+          "turnover_usdc": 402547.5861
+        },
+        {
+          "category": "ncaa-basketball",
+          "turnover_usdc": 328418.8524
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 39494.1609
+        }
+      ],
+      "category_concentration": 0.834944
+    },
+    {
+      "wallet": "0xdbade4c82fb72780a0db9a38f821d8671aba9c95",
+      "user_name": "SwissMiss",
+      "periods": {
+        "DAY": {
+          "rank": 231,
+          "pnl": 3446.852744229691,
+          "vol": 26361.68
+        },
+        "WEEK": {
+          "rank": 58,
+          "pnl": 65891.06037313228,
+          "vol": 1120663.561239
+        },
+        "MONTH": {
+          "rank": 71,
+          "pnl": 123659.68701932544,
+          "vol": 4168923.8372709993
+        },
+        "ALL": {
+          "rank": 24,
+          "pnl": 3002241.140712049,
+          "vol": 67250733.277113
+        }
+      },
+      "trade_count": 3999,
+      "unique_conditions": 100,
+      "unique_events": 71,
+      "turnover_usdc": 5376610.9984,
+      "avg_trade_usdc": 1344.4889,
+      "median_trade_usdc": 17.7273,
+      "buy_count": 3891,
+      "sell_count": 108,
+      "buy_ratio": 0.972993,
+      "buy_avg_price": 0.698679,
+      "sell_avg_price": 0.937499,
+      "trades_per_day": 210.8193,
+      "active_days": 18.9689,
+      "first_trade_utc": "2026-01-25T03:38:08+00:00",
+      "last_trade_utc": "2026-02-12T02:53:17+00:00",
+      "realized_pnl_estimate": 38366.967055,
+      "realized_edge_bps_estimate": 2892.5377,
+      "close_chunk_count": 285,
+      "win_rate_estimate": 0.870175,
+      "avg_hold_hours_estimate": 10.894064,
+      "median_hold_hours_estimate": 1.102778,
+      "unmatched_sell_qty": 339436.817749,
+      "open_inventory_qty_estimate": 6762414.602526,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 11,
+        "0.2-0.4": 902,
+        "0.4-0.6": 1264,
+        "0.6-0.8": 847,
+        "0.8-1.0": 867
+      },
+      "hourly_trade_counts_utc": {
+        "0": 560,
+        "1": 206,
+        "2": 86,
+        "3": 440,
+        "4": 282,
+        "5": 20,
+        "6": 30,
+        "7": 5,
+        "8": 31,
+        "9": 19,
+        "10": 37,
+        "11": 56,
+        "12": 92,
+        "13": 68,
+        "14": 49,
+        "15": 55,
+        "16": 132,
+        "17": 41,
+        "18": 76,
+        "19": 614,
+        "20": 250,
+        "21": 207,
+        "22": 298,
+        "23": 345
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "will-there-be-another-us-government-shutdown-by-january-31",
+          "turnover_usdc": 1107484.8216
+        },
+        {
+          "market_slug": "us-strikes-iran-by-february-9-2026-113-751",
+          "turnover_usdc": 374790.1236
+        },
+        {
+          "market_slug": "russia-x-ukraine-ceasefire-by-january-31-2026",
+          "turnover_usdc": 336890.3023
+        },
+        {
+          "market_slug": "khamenei-out-as-supreme-leader-of-iran-by-march-31",
+          "turnover_usdc": 245329.2359
+        },
+        {
+          "market_slug": "no-change-in-fed-interest-rates-after-january-2026-meeting",
+          "turnover_usdc": 218289.9812
+        },
+        {
+          "market_slug": "khamenei-out-as-supreme-leader-of-iran-by-february-28",
+          "turnover_usdc": 156375.8121
+        },
+        {
+          "market_slug": "ufc-nik1-nik5-2026-02-07",
+          "turnover_usdc": 126914.785
+        },
+        {
+          "market_slug": "khamenei-out-as-supreme-leader-of-iran-by-january-31",
+          "turnover_usdc": 116645.1553
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 2812834.2249
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 1487363.4317
+        },
+        {
+          "outcome": "veretennikov",
+          "turnover_usdc": 126914.785
+        },
+        {
+          "outcome": "rowston",
+          "turnover_usdc": 104889.7907
+        },
+        {
+          "outcome": "volkanovski",
+          "turnover_usdc": 94439.6957
+        },
+        {
+          "outcome": "finney",
+          "turnover_usdc": 90007.5748
+        }
+      ],
+      "leaderboard_rank_all": 24,
+      "leaderboard_pnl_all": 3002241.140712,
+      "selection_score": 44.75548,
+      "best_rank": 24,
+      "top_categories_by_turnover": [
+        {
+          "category": "geopolitics",
+          "turnover_usdc": 1338221.15
+        },
+        {
+          "category": "sports",
+          "turnover_usdc": 1149428.3889
+        },
+        {
+          "category": "gov-shutdown",
+          "turnover_usdc": 1107484.8216
+        },
+        {
+          "category": "trump-zelenskyy",
+          "turnover_usdc": 336890.3023
+        },
+        {
+          "category": "politics",
+          "turnover_usdc": 319924.3488
+        },
+        {
+          "category": "fed-rates",
+          "turnover_usdc": 292564.9812
+        },
+        {
+          "category": "parent-for-derivative",
+          "turnover_usdc": 116645.1553
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 98999.9827
+        }
+      ],
+      "category_concentration": 0.248897
+    },
+    {
+      "wallet": "0xcb3143ee858e14d0b3fe40ffeaea78416e646b02",
+      "user_name": "0xCB3143ee858E14d0B3FE40fFeaEa78416e646B0",
+      "periods": {
+        "DAY": {
+          "rank": 142,
+          "pnl": 5867.909099949795,
+          "vol": 270994.0
+        },
+        "WEEK": {
+          "rank": 119,
+          "pnl": 36392.64662225062,
+          "vol": 3360409.9899999998
+        },
+        "MONTH": {
+          "rank": 122,
+          "pnl": 78675.73518400732,
+          "vol": 6267484.200000001
+        },
+        "ALL": {
+          "rank": 136,
+          "pnl": 678988.5828955721,
+          "vol": 34351979.65918499
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 97,
+      "unique_events": 4,
+      "turnover_usdc": 25010.6062,
+      "avg_trade_usdc": 6.2527,
+      "median_trade_usdc": 0.4,
+      "buy_count": 0,
+      "sell_count": 4000,
+      "buy_ratio": 0.0,
+      "buy_avg_price": 0.0,
+      "sell_avg_price": 0.082243,
+      "trades_per_day": 2535.1741,
+      "active_days": 1.5778,
+      "first_trade_utc": "2026-02-11T16:53:39+00:00",
+      "last_trade_utc": "2026-02-12T06:45:41+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 304107.97,
+      "open_inventory_qty_estimate": 0.0,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {},
+      "hourly_trade_counts_utc": {
+        "0": 180,
+        "1": 176,
+        "2": 1270,
+        "3": 734,
+        "4": 608,
+        "5": 9,
+        "6": 9,
+        "16": 42,
+        "17": 63,
+        "18": 135,
+        "19": 234,
+        "20": 63,
+        "21": 198,
+        "22": 252,
+        "23": 27
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "will-trump-nominate-kevin-warsh-as-the-next-fed-chair",
+          "turnover_usdc": 19641.394
+        },
+        {
+          "market_slug": "will-luiz-incio-lula-da-silva-win-the-2026-brazilian-presidential-election",
+          "turnover_usdc": 998.1
+        },
+        {
+          "market_slug": "will-trump-nominate-judy-shelton-as-the-next-fed-chair",
+          "turnover_usdc": 800.5607
+        },
+        {
+          "market_slug": "will-flvio-bolsonaro-win-the-2026-brazilian-presidential-election",
+          "turnover_usdc": 607.5504
+        },
+        {
+          "market_slug": "will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568",
+          "turnover_usdc": 504.92
+        },
+        {
+          "market_slug": "will-alexandria-ocasio-cortez-win-the-2028-democratic-presidential-nomination-653",
+          "turnover_usdc": 174.78
+        },
+        {
+          "market_slug": "will-jordan-bardella-win-the-2027-french-presidential-election",
+          "turnover_usdc": 129.12
+        },
+        {
+          "market_slug": "will-renan-santos-win-the-2026-brazilian-presidential-election",
+          "turnover_usdc": 122.4353
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "yes",
+          "turnover_usdc": 25010.6062
+        }
+      ],
+      "leaderboard_rank_all": 136,
+      "leaderboard_pnl_all": 678988.582896,
+      "selection_score": 44.242819,
+      "best_rank": 119,
+      "top_categories_by_turnover": [
+        {
+          "category": "jerome-powell",
+          "turnover_usdc": 20648.6867
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 2439.0392
+        },
+        {
+          "category": "world-elections",
+          "turnover_usdc": 1922.8803
+        }
+      ],
+      "category_concentration": 0.825597
+    },
+    {
+      "wallet": "0x6a72f61820b26b1fe4d956e17b6dc2a1ea3033ee",
+      "user_name": "kch123",
+      "periods": {
+        "WEEK": {
+          "rank": 2,
+          "pnl": 1460433.7512673447,
+          "vol": 1357616.4462599999
+        },
+        "MONTH": {
+          "rank": 4,
+          "pnl": 2025578.4343177231,
+          "vol": 4944220.194264999
+        },
+        "ALL": {
+          "rank": 3,
+          "pnl": 10865852.36186686,
+          "vol": 230348732.43024454
+        }
+      },
+      "trade_count": 3987,
+      "unique_conditions": 64,
+      "unique_events": 54,
+      "turnover_usdc": 2053069.9448,
+      "avg_trade_usdc": 514.941,
+      "median_trade_usdc": 4.6914,
+      "buy_count": 3987,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.519276,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 335.9376,
+      "active_days": 11.8683,
+      "first_trade_utc": "2026-02-01T05:03:00+00:00",
+      "last_trade_utc": "2026-02-12T01:53:19+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 3953719.238287,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 210,
+        "0.2-0.4": 994,
+        "0.4-0.6": 1090,
+        "0.6-0.8": 988,
+        "0.8-1.0": 705
+      },
+      "hourly_trade_counts_utc": {
+        "0": 1027,
+        "1": 541,
+        "2": 594,
+        "3": 646,
+        "4": 261,
+        "5": 176,
+        "15": 12,
+        "16": 45,
+        "17": 1,
+        "18": 3,
+        "19": 2,
+        "20": 42,
+        "21": 31,
+        "22": 59,
+        "23": 547
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08",
+          "turnover_usdc": 331544.0025
+        },
+        {
+          "market_slug": "nhl-sj-col-2026-02-04",
+          "turnover_usdc": 296769.617
+        },
+        {
+          "market_slug": "nba-was-det-2026-02-05-total-226pt5",
+          "turnover_usdc": 180513.8427
+        },
+        {
+          "market_slug": "nba-chi-tor-2026-02-05-total-225pt5",
+          "turnover_usdc": 128799.9807
+        },
+        {
+          "market_slug": "nhl-bos-tb-2026-02-01",
+          "turnover_usdc": 127072.4556
+        },
+        {
+          "market_slug": "nba-atl-cha-2026-02-11-spread-home-3pt5",
+          "turnover_usdc": 125763.5921
+        },
+        {
+          "market_slug": "nba-sas-dal-2026-02-05-total-228pt5",
+          "turnover_usdc": 80689.8092
+        },
+        {
+          "market_slug": "nba-mem-por-2026-02-06-total-233pt5",
+          "turnover_usdc": 76379.7692
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "over",
+          "turnover_usdc": 515049.3342
+        },
+        {
+          "outcome": "avalanche",
+          "turnover_usdc": 308455.4229
+        },
+        {
+          "outcome": "seahawks",
+          "turnover_usdc": 289031.0082
+        },
+        {
+          "outcome": "bruins",
+          "turnover_usdc": 134420.3635
+        },
+        {
+          "outcome": "hornets",
+          "turnover_usdc": 125768.3921
+        },
+        {
+          "outcome": "patriots",
+          "turnover_usdc": 80602.4943
+        }
+      ],
+      "leaderboard_rank_all": 3,
+      "leaderboard_pnl_all": 10865852.361867,
+      "selection_score": 42.154836,
+      "best_rank": 2,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 1630103.097
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 186951.945
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 122948.3432
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 76921.5049
+        },
+        {
+          "category": "big-game",
+          "turnover_usdc": 36145.0546
+        }
+      ],
+      "category_concentration": 0.793983
+    },
+    {
+      "wallet": "0x26437896ed9dfeb2f69765edcafe8fdceaab39ae",
+      "user_name": "Latina",
+      "periods": {
+        "DAY": {
+          "rank": 10,
+          "pnl": 67074.46551995983,
+          "vol": 864516.28
+        },
+        "WEEK": {
+          "rank": 16,
+          "pnl": 194505.23344599982,
+          "vol": 1783985.2
+        },
+        "MONTH": {
+          "rank": 17,
+          "pnl": 443474.83344599983,
+          "vol": 2298385.2
+        }
+      },
+      "trade_count": 1386,
+      "unique_conditions": 69,
+      "unique_events": 67,
+      "turnover_usdc": 32731775.565,
+      "avg_trade_usdc": 23615.9997,
+      "median_trade_usdc": 4666.62,
+      "buy_count": 1285,
+      "sell_count": 101,
+      "buy_ratio": 0.927128,
+      "buy_avg_price": 0.556342,
+      "sell_avg_price": 0.987116,
+      "trades_per_day": 15.8768,
+      "active_days": 87.297,
+      "first_trade_utc": "2025-11-17T22:35:13+00:00",
+      "last_trade_utc": "2026-02-12T05:42:51+00:00",
+      "realized_pnl_estimate": 6690960.545951,
+      "realized_edge_bps_estimate": 7408.8762,
+      "close_chunk_count": 603,
+      "win_rate_estimate": 0.99005,
+      "avg_hold_hours_estimate": 4.899307,
+      "median_hold_hours_estimate": 3.266667,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 14647196.411156,
+      "style_guess": "mixed_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 12,
+        "0.2-0.4": 192,
+        "0.4-0.6": 870,
+        "0.6-0.8": 211
+      },
+      "hourly_trade_counts_utc": {
+        "0": 135,
+        "1": 34,
+        "2": 50,
+        "3": 22,
+        "4": 57,
+        "5": 75,
+        "6": 1,
+        "13": 17,
+        "15": 4,
+        "16": 238,
+        "17": 163,
+        "18": 26,
+        "19": 78,
+        "20": 65,
+        "21": 93,
+        "22": 171,
+        "23": 157
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nfl-ind-kc-2025-11-23",
+          "turnover_usdc": 2024991.5152
+        },
+        {
+          "market_slug": "cfb-missr-okl-2025-11-22",
+          "turnover_usdc": 1956836.2504
+        },
+        {
+          "market_slug": "nfl-buf-hou-2025-11-20-spread-away-6pt5",
+          "turnover_usdc": 1955880.1093
+        },
+        {
+          "market_slug": "nfl-dal-lv-2025-11-17-spread-away-3pt5",
+          "turnover_usdc": 1947267.3643
+        },
+        {
+          "market_slug": "cbb-ala-gnzg-2025-11-24",
+          "turnover_usdc": 1707446.9483
+        },
+        {
+          "market_slug": "cbb-ncst-boise-2025-11-25",
+          "turnover_usdc": 1565458.6278
+        },
+        {
+          "market_slug": "cfb-flst-ncst-2025-11-21-spread-away-6pt5",
+          "turnover_usdc": 1213664.8416
+        },
+        {
+          "market_slug": "cbb-tenn-hou-2025-11-25",
+          "turnover_usdc": 1123043.9403
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "cowboys",
+          "turnover_usdc": 2792618.4564
+        },
+        {
+          "outcome": "chiefs",
+          "turnover_usdc": 2520486.9445
+        },
+        {
+          "outcome": "houston cougars",
+          "turnover_usdc": 1982304.3105
+        },
+        {
+          "outcome": "oklahoma",
+          "turnover_usdc": 1956836.2504
+        },
+        {
+          "outcome": "texans",
+          "turnover_usdc": 1955880.1093
+        },
+        {
+          "outcome": "gonzaga bulldogs",
+          "turnover_usdc": 1707446.9483
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 41.701903,
+      "best_rank": 10,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 26637406.6498
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 3038751.453
+        },
+        {
+          "category": "cfb",
+          "turnover_usdc": 1912620.7346
+        },
+        {
+          "category": "nfl",
+          "turnover_usdc": 495495.4293
+        },
+        {
+          "category": "cfb-playoffs",
+          "turnover_usdc": 383355.8392
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 264145.4591
+        }
+      ],
+      "category_concentration": 0.813809
+    },
+    {
+      "wallet": "0xbddf61af533ff524d27154e589d2d7a81510c684",
+      "user_name": "Countryside",
+      "periods": {
+        "DAY": {
+          "rank": 3,
+          "pnl": 337790.9360457788,
+          "vol": 91896.056831
+        },
+        "WEEK": {
+          "rank": 6,
+          "pnl": 347058.1191303063,
+          "vol": 2406857.061592
+        },
+        "ALL": {
+          "rank": 132,
+          "pnl": 695301.0606515572,
+          "vol": 34314943.85156803
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 33,
+      "unique_events": 13,
+      "turnover_usdc": 1811867.2914,
+      "avg_trade_usdc": 452.9668,
+      "median_trade_usdc": 14.1176,
+      "buy_count": 4000,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.402637,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 649.4532,
+      "active_days": 6.159,
+      "first_trade_utc": "2026-02-06T22:52:57+00:00",
+      "last_trade_utc": "2026-02-12T02:41:57+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 4499998.955966,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 187,
+        "0.2-0.4": 1454,
+        "0.4-0.6": 2217,
+        "0.6-0.8": 55,
+        "0.8-1.0": 87
+      },
+      "hourly_trade_counts_utc": {
+        "0": 602,
+        "1": 561,
+        "2": 196,
+        "3": 25,
+        "5": 2,
+        "6": 1,
+        "9": 1,
+        "11": 2,
+        "12": 1,
+        "13": 106,
+        "14": 195,
+        "15": 691,
+        "16": 165,
+        "17": 100,
+        "18": 155,
+        "19": 116,
+        "20": 183,
+        "21": 411,
+        "22": 199,
+        "23": 288
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nba-gsw-lal-2026-02-07",
+          "turnover_usdc": 383541.7379
+        },
+        {
+          "market_slug": "nba-cha-atl-2026-02-07",
+          "turnover_usdc": 234507.619
+        },
+        {
+          "market_slug": "nba-sas-gsw-2026-02-11",
+          "turnover_usdc": 199307.81
+        },
+        {
+          "market_slug": "nba-mem-por-2026-02-06",
+          "turnover_usdc": 193622.0651
+        },
+        {
+          "market_slug": "nba-cle-sac-2026-02-07",
+          "turnover_usdc": 163349.9499
+        },
+        {
+          "market_slug": "nba-den-chi-2026-02-07",
+          "turnover_usdc": 80114.9769
+        },
+        {
+          "market_slug": "nba-gsw-lal-2026-02-07-spread-home-3pt5",
+          "turnover_usdc": 61610.7304
+        },
+        {
+          "market_slug": "nba-mem-den-2026-02-11-spread-home-14pt5",
+          "turnover_usdc": 52945.0112
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "warriors",
+          "turnover_usdc": 811056.3202
+        },
+        {
+          "outcome": "grizzlies",
+          "turnover_usdc": 383786.3656
+        },
+        {
+          "outcome": "hawks",
+          "turnover_usdc": 237530.9123
+        },
+        {
+          "outcome": "cavaliers",
+          "turnover_usdc": 163349.9499
+        },
+        {
+          "outcome": "bulls",
+          "turnover_usdc": 97981.5021
+        },
+        {
+          "outcome": "pacers",
+          "turnover_usdc": 51303.2349
+        }
+      ],
+      "leaderboard_rank_all": 132,
+      "leaderboard_pnl_all": 695301.060652,
+      "selection_score": 41.351982,
+      "best_rank": 3,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 1810574.6871
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 1292.6043
+        }
+      ],
+      "category_concentration": 0.999287
+    },
+    {
+      "wallet": "0x777d9f00c2b4f7b829c9de0049ca3e707db05143",
+      "user_name": "CarlosMC",
+      "periods": {
+        "DAY": {
+          "rank": 6,
+          "pnl": 93129.96020585555,
+          "vol": 219999.99028899998
+        },
+        "WEEK": {
+          "rank": 18,
+          "pnl": 179957.43725943845,
+          "vol": 700514.6263799999
+        },
+        "MONTH": {
+          "rank": 65,
+          "pnl": 132593.6677449022,
+          "vol": 876205.315598
+        }
+      },
+      "trade_count": 2649,
+      "unique_conditions": 128,
+      "unique_events": 103,
+      "turnover_usdc": 2800487.0071,
+      "avg_trade_usdc": 1057.1865,
+      "median_trade_usdc": 14.0724,
+      "buy_count": 2645,
+      "sell_count": 4,
+      "buy_ratio": 0.99849,
+      "buy_avg_price": 0.496086,
+      "sell_avg_price": 0.755002,
+      "trades_per_day": 4.4574,
+      "active_days": 594.2942,
+      "first_trade_utc": "2024-06-28T18:51:33+00:00",
+      "last_trade_utc": "2026-02-12T01:55:13+00:00",
+      "realized_pnl_estimate": 67080.093787,
+      "realized_edge_bps_estimate": 4896.9047,
+      "close_chunk_count": 16,
+      "win_rate_estimate": 0.9375,
+      "avg_hold_hours_estimate": 17.771562,
+      "median_hold_hours_estimate": 235.625278,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 4963533.108748,
+      "style_guess": "swing_position",
+      "entry_price_buckets": {
+        "0-0.2": 205,
+        "0.2-0.4": 484,
+        "0.4-0.6": 1947,
+        "0.6-0.8": 9
+      },
+      "hourly_trade_counts_utc": {
+        "0": 248,
+        "1": 117,
+        "2": 210,
+        "3": 206,
+        "4": 94,
+        "5": 178,
+        "6": 167,
+        "7": 50,
+        "8": 31,
+        "9": 114,
+        "10": 23,
+        "11": 20,
+        "12": 28,
+        "13": 15,
+        "14": 16,
+        "15": 10,
+        "16": 14,
+        "17": 102,
+        "18": 149,
+        "19": 236,
+        "20": 126,
+        "21": 47,
+        "22": 70,
+        "23": 378
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "cfb-miss-ga-2026-01-01-spread-home-6pt5",
+          "turnover_usdc": 202666.96
+        },
+        {
+          "market_slug": "cfb-ntx-sdst-2025-12-27-total-54pt5",
+          "turnover_usdc": 143793.0075
+        },
+        {
+          "market_slug": "cbb-siena-mstm-2026-01-11-spread-away-2pt5",
+          "turnover_usdc": 87221.042
+        },
+        {
+          "market_slug": "nfl-chi-sf-2025-12-28-spread-home-3pt5",
+          "turnover_usdc": 86221.2717
+        },
+        {
+          "market_slug": "nba-sas-hou-2026-01-20-spread-home-4pt5",
+          "turnover_usdc": 83528.016
+        },
+        {
+          "market_slug": "nfl-la-atl-2025-12-29-spread-away-7pt5",
+          "turnover_usdc": 80652.2446
+        },
+        {
+          "market_slug": "nhl-tor-las-2026-01-15",
+          "turnover_usdc": 71100.998
+        },
+        {
+          "market_slug": "nba-was-sac-2026-01-16-total-235pt5",
+          "turnover_usdc": 64693.8106
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "over",
+          "turnover_usdc": 714770.2448
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 564661.3957
+        },
+        {
+          "outcome": "georgia",
+          "turnover_usdc": 202666.96
+        },
+        {
+          "outcome": "spurs",
+          "turnover_usdc": 129974.3224
+        },
+        {
+          "outcome": "thunder",
+          "turnover_usdc": 114199.9951
+        },
+        {
+          "outcome": "mount st. marys mountaineers",
+          "turnover_usdc": 87221.042
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 40.400082,
+      "best_rank": 6,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 2331853.5914
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 87618.1534
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 86395.2498
+        },
+        {
+          "category": "nfl-playoffs",
+          "turnover_usdc": 75692.1061
+        },
+        {
+          "category": "cfb",
+          "turnover_usdc": 68889.8124
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 65553.1467
+        },
+        {
+          "category": "kash-patel",
+          "turnover_usdc": 26810.574
+        },
+        {
+          "category": "trump",
+          "turnover_usdc": 19637.7117
+        }
+      ],
+      "category_concentration": 0.83266
+    },
+    {
+      "wallet": "0x3b5c629f114098b0dee345fb78b7a3a013c7126e",
+      "user_name": "SMCAOMCRL",
+      "periods": {
+        "DAY": {
+          "rank": 15,
+          "pnl": 47753.596875501724,
+          "vol": 13274.837085
+        },
+        "WEEK": {
+          "rank": 22,
+          "pnl": 153347.98724139773,
+          "vol": 8217797.277354999
+        },
+        "MONTH": {
+          "rank": 32,
+          "pnl": 266773.69381790847,
+          "vol": 16020322.89700299
+        }
+      },
+      "trade_count": 3999,
+      "unique_conditions": 49,
+      "unique_events": 36,
+      "turnover_usdc": 1193019.1789,
+      "avg_trade_usdc": 298.3294,
+      "median_trade_usdc": 23.68,
+      "buy_count": 3999,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.583606,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 2579.3066,
+      "active_days": 1.5504,
+      "first_trade_utc": "2026-02-11T11:39:25+00:00",
+      "last_trade_utc": "2026-02-12T00:52:01+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 2044220.3121,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 326,
+        "0.2-0.4": 764,
+        "0.4-0.6": 954,
+        "0.6-0.8": 673,
+        "0.8-1.0": 1282
+      },
+      "hourly_trade_counts_utc": {
+        "0": 89,
+        "11": 46,
+        "12": 180,
+        "13": 344,
+        "14": 411,
+        "15": 259,
+        "16": 442,
+        "17": 393,
+        "18": 310,
+        "19": 457,
+        "20": 295,
+        "21": 407,
+        "22": 265,
+        "23": 101
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "epl-mac-ful-2026-02-11-ful",
+          "turnover_usdc": 149850.0
+        },
+        {
+          "market_slug": "wta-swiatek-kasatki-2026-02-11",
+          "turnover_usdc": 112415.6676
+        },
+        {
+          "market_slug": "atp-hurkacz-bublik-2026-02-09",
+          "turnover_usdc": 101892.0701
+        },
+        {
+          "market_slug": "epl-not-wol-2026-02-11-not",
+          "turnover_usdc": 56389.5473
+        },
+        {
+          "market_slug": "wta-zhen-rybakin-2026-02-11",
+          "turnover_usdc": 55346.0935
+        },
+        {
+          "market_slug": "wta-grachev-sakkari-2026-02-11",
+          "turnover_usdc": 48337.2843
+        },
+        {
+          "market_slug": "atp-grieksp-halys-2026-02-11",
+          "turnover_usdc": 39738.4365
+        },
+        {
+          "market_slug": "atp-oconnel-norrie-2026-02-12",
+          "turnover_usdc": 39667.6725
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 252059.7282
+        },
+        {
+          "outcome": "swiatek",
+          "turnover_usdc": 106002.0372
+        },
+        {
+          "outcome": "bublik",
+          "turnover_usdc": 56005.5226
+        },
+        {
+          "outcome": "sakkari",
+          "turnover_usdc": 48337.2843
+        },
+        {
+          "outcome": "hurkacz",
+          "turnover_usdc": 45886.5475
+        },
+        {
+          "outcome": "oconnell",
+          "turnover_usdc": 39539.8427
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 40.018631,
+      "best_rank": 15,
+      "top_categories_by_turnover": [
+        {
+          "category": "tennis",
+          "turnover_usdc": 766920.3833
+        },
+        {
+          "category": "sports",
+          "turnover_usdc": 362209.2389
+        },
+        {
+          "category": "epl",
+          "turnover_usdc": 25021.0709
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 20399.9405
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 18468.5454
+        }
+      ],
+      "category_concentration": 0.64284
+    },
+    {
+      "wallet": "0x14964aefa2cd7caff7878b3820a690a03c5aa429",
+      "user_name": "gmpm",
+      "periods": {
+        "WEEK": {
+          "rank": 5,
+          "pnl": 1021848.0356792259,
+          "vol": 4052943.8370910017
+        },
+        "MONTH": {
+          "rank": 6,
+          "pnl": 1217472.638155883,
+          "vol": 8486282.076567998
+        },
+        "ALL": {
+          "rank": 20,
+          "pnl": 3580253.581742948,
+          "vol": 82095944.49283609
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 12,
+      "unique_events": 7,
+      "turnover_usdc": 2340140.6757,
+      "avg_trade_usdc": 585.0352,
+      "median_trade_usdc": 33.5,
+      "buy_count": 3775,
+      "sell_count": 225,
+      "buy_ratio": 0.94375,
+      "buy_avg_price": 0.617601,
+      "sell_avg_price": 0.518183,
+      "trades_per_day": 873.6892,
+      "active_days": 4.5783,
+      "first_trade_utc": "2026-02-08T12:15:05+00:00",
+      "last_trade_utc": "2026-02-12T02:07:49+00:00",
+      "realized_pnl_estimate": 1460.798502,
+      "realized_edge_bps_estimate": 163.4945,
+      "close_chunk_count": 824,
+      "win_rate_estimate": 0.848301,
+      "avg_hold_hours_estimate": 3.015817,
+      "median_hold_hours_estimate": 1.326111,
+      "unmatched_sell_qty": 338157.739667,
+      "open_inventory_qty_estimate": 3179306.758738,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0.4-0.6": 1418,
+        "0.6-0.8": 2350,
+        "0.8-1.0": 7
+      },
+      "hourly_trade_counts_utc": {
+        "0": 26,
+        "1": 74,
+        "2": 1,
+        "3": 24,
+        "4": 59,
+        "5": 14,
+        "12": 78,
+        "13": 129,
+        "14": 124,
+        "15": 32,
+        "16": 18,
+        "17": 340,
+        "18": 321,
+        "19": 901,
+        "20": 241,
+        "21": 1324,
+        "22": 199,
+        "23": 95
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08",
+          "turnover_usdc": 1427739.6781
+        },
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08-spread-away-5pt5",
+          "turnover_usdc": 288586.4214
+        },
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08-total-45pt5",
+          "turnover_usdc": 230072.7404
+        },
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08-spread-away-4pt5",
+          "turnover_usdc": 225571.895
+        },
+        {
+          "market_slug": "nba-ind-nyk-2026-02-10",
+          "turnover_usdc": 80639.9979
+        },
+        {
+          "market_slug": "nba-ind-bkn-2026-02-11-total-215pt5",
+          "turnover_usdc": 28580.98
+        },
+        {
+          "market_slug": "will-canada-win-the-mens-ice-hockey-gold-medal-at-the-2026-winter-olympics",
+          "turnover_usdc": 27235.7358
+        },
+        {
+          "market_slug": "nba-lac-hou-2026-02-11",
+          "turnover_usdc": 14615.0
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "seahawks",
+          "turnover_usdc": 1770428.2458
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 259708.6438
+        },
+        {
+          "outcome": "patriots",
+          "turnover_usdc": 171469.7487
+        },
+        {
+          "outcome": "knicks",
+          "turnover_usdc": 80639.9979
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 27235.7358
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 16043.3038
+        }
+      ],
+      "leaderboard_rank_all": 20,
+      "leaderboard_pnl_all": 3580253.581743,
+      "selection_score": 39.751804,
+      "best_rank": 5,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 2340140.6757
+        }
+      ],
+      "category_concentration": 1.0
+    },
+    {
+      "wallet": "0xd6966eb1ae7b52320ba7ab1016680198c9e08a49",
+      "user_name": "EIf",
+      "periods": {
+        "DAY": {
+          "rank": 12,
+          "pnl": 55198.50133364889,
+          "vol": 216072.52227300004
+        },
+        "WEEK": {
+          "rank": 39,
+          "pnl": 94269.21404940453,
+          "vol": 992291.7476759999
+        },
+        "MONTH": {
+          "rank": 67,
+          "pnl": 131158.8099534872,
+          "vol": 1611414.70892
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 1083,
+      "unique_events": 724,
+      "turnover_usdc": 5280649.334,
+      "avg_trade_usdc": 1320.1623,
+      "median_trade_usdc": 147.545,
+      "buy_count": 3999,
+      "sell_count": 1,
+      "buy_ratio": 0.99975,
+      "buy_avg_price": 0.594601,
+      "sell_avg_price": 0.675592,
+      "trades_per_day": 68.601,
+      "active_days": 58.3081,
+      "first_trade_utc": "2025-12-16T21:29:15+00:00",
+      "last_trade_utc": "2026-02-12T04:52:59+00:00",
+      "realized_pnl_estimate": -166.674599,
+      "realized_edge_bps_estimate": -348.6917,
+      "close_chunk_count": 1,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 23.106667,
+      "median_hold_hours_estimate": 23.106667,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 8866406.046411,
+      "style_guess": "mixed_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 315,
+        "0.2-0.4": 657,
+        "0.4-0.6": 1718,
+        "0.6-0.8": 629,
+        "0.8-1.0": 680
+      },
+      "hourly_trade_counts_utc": {
+        "0": 257,
+        "1": 195,
+        "2": 169,
+        "3": 245,
+        "4": 351,
+        "5": 230,
+        "6": 160,
+        "7": 59,
+        "8": 37,
+        "9": 52,
+        "10": 17,
+        "11": 15,
+        "12": 32,
+        "13": 38,
+        "14": 46,
+        "15": 65,
+        "16": 147,
+        "17": 297,
+        "18": 211,
+        "19": 225,
+        "20": 229,
+        "21": 195,
+        "22": 203,
+        "23": 525
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nba-mem-den-2026-02-11",
+          "turnover_usdc": 184109.1822
+        },
+        {
+          "market_slug": "nfl-lv-hou-2025-12-21",
+          "turnover_usdc": 130616.676
+        },
+        {
+          "market_slug": "nba-lac-por-2025-12-26",
+          "turnover_usdc": 96827.6855
+        },
+        {
+          "market_slug": "nba-sas-okc-2025-12-25",
+          "turnover_usdc": 91761.6399
+        },
+        {
+          "market_slug": "nba-lac-hou-2026-02-10",
+          "turnover_usdc": 82932.7112
+        },
+        {
+          "market_slug": "nba-mem-okc-2025-12-22",
+          "turnover_usdc": 79406.0376
+        },
+        {
+          "market_slug": "nba-mem-hou-2026-01-26",
+          "turnover_usdc": 76939.2675
+        },
+        {
+          "market_slug": "nfl-den-kc-2025-12-25",
+          "turnover_usdc": 76881.082
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "thunder",
+          "turnover_usdc": 537977.3112
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 316294.6144
+        },
+        {
+          "outcome": "rockets",
+          "turnover_usdc": 288973.0659
+        },
+        {
+          "outcome": "nuggets",
+          "turnover_usdc": 249777.0718
+        },
+        {
+          "outcome": "timberwolves",
+          "turnover_usdc": 223631.2131
+        },
+        {
+          "outcome": "clippers",
+          "turnover_usdc": 178163.4924
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 38.940608,
+      "best_rank": 12,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 3477405.7322
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 1553572.4396
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 129093.1641
+        },
+        {
+          "category": "tennis",
+          "turnover_usdc": 43559.5503
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 31376.911
+        },
+        {
+          "category": "nfl-playoffs",
+          "turnover_usdc": 21031.7923
+        },
+        {
+          "category": "nfl",
+          "turnover_usdc": 12367.2953
+        },
+        {
+          "category": "cfb",
+          "turnover_usdc": 6855.4776
+        }
+      ],
+      "category_concentration": 0.658519
+    },
+    {
+      "wallet": "0xfce17e0395c790ad16f5a0b7fea062120f8e9ce7",
+      "user_name": "K9O",
+      "periods": {
+        "DAY": {
+          "rank": 17,
+          "pnl": 46433.66154752452,
+          "vol": 15000.0
+        },
+        "WEEK": {
+          "rank": 112,
+          "pnl": 37998.20915784716,
+          "vol": 554510.845133
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 154,
+      "unique_events": 128,
+      "turnover_usdc": 622644.4274,
+      "avg_trade_usdc": 155.6611,
+      "median_trade_usdc": 7.1951,
+      "buy_count": 3004,
+      "sell_count": 996,
+      "buy_ratio": 0.751,
+      "buy_avg_price": 0.479591,
+      "sell_avg_price": 0.493226,
+      "trades_per_day": 396.3425,
+      "active_days": 10.0923,
+      "first_trade_utc": "2026-02-03T03:42:34+00:00",
+      "last_trade_utc": "2026-02-12T05:55:27+00:00",
+      "realized_pnl_estimate": 18970.523195,
+      "realized_edge_bps_estimate": 3753.2328,
+      "close_chunk_count": 1116,
+      "win_rate_estimate": 0.269713,
+      "avg_hold_hours_estimate": 9.271699,
+      "median_hold_hours_estimate": 14.313611,
+      "unmatched_sell_qty": 49258.73312,
+      "open_inventory_qty_estimate": 1040156.601679,
+      "style_guess": "mixed_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 70,
+        "0.2-0.4": 741,
+        "0.4-0.6": 1825,
+        "0.6-0.8": 365,
+        "0.8-1.0": 3
+      },
+      "hourly_trade_counts_utc": {
+        "0": 198,
+        "1": 63,
+        "2": 172,
+        "3": 105,
+        "4": 58,
+        "5": 204,
+        "6": 83,
+        "7": 56,
+        "8": 30,
+        "9": 57,
+        "10": 17,
+        "11": 14,
+        "12": 48,
+        "13": 199,
+        "14": 271,
+        "15": 231,
+        "16": 329,
+        "17": 708,
+        "18": 323,
+        "19": 203,
+        "20": 58,
+        "21": 195,
+        "22": 270,
+        "23": 108
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "fl1-met-lil-2026-02-06-lil",
+          "turnover_usdc": 19999.9282
+        },
+        {
+          "market_slug": "nba-cle-lac-2026-02-04",
+          "turnover_usdc": 16903.3016
+        },
+        {
+          "market_slug": "epl-new-bre-2026-02-07-new",
+          "turnover_usdc": 15188.1369
+        },
+        {
+          "market_slug": "epl-mac-ful-2026-02-11-mac",
+          "turnover_usdc": 13499.9922
+        },
+        {
+          "market_slug": "bl2-mun-boc-2026-02-06-mun",
+          "turnover_usdc": 13099.9786
+        },
+        {
+          "market_slug": "itc-ata-juv-2026-02-05-juv",
+          "turnover_usdc": 12907.1659
+        },
+        {
+          "market_slug": "nba-det-tor-2026-02-11",
+          "turnover_usdc": 12699.8596
+        },
+        {
+          "market_slug": "nba-uta-orl-2026-02-07-spread-home-8pt5",
+          "turnover_usdc": 12152.0
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 205691.0412
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 61762.5836
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 29710.4441
+        },
+        {
+          "outcome": "warriors",
+          "turnover_usdc": 29010.6633
+        },
+        {
+          "outcome": "bucks",
+          "turnover_usdc": 28487.7569
+        },
+        {
+          "outcome": "clippers",
+          "turnover_usdc": 21303.3016
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 38.281556,
+      "best_rank": 17,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 332303.1658
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 217985.2093
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 23949.8486
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 17228.4645
+        },
+        {
+          "category": "soccer",
+          "turnover_usdc": 15188.1369
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 11584.2867
+        },
+        {
+          "category": "epl",
+          "turnover_usdc": 4399.9513
+        },
+        {
+          "category": "big-game",
+          "turnover_usdc": 5.3642
+        }
+      ],
+      "category_concentration": 0.533697
+    },
+    {
+      "wallet": "0x1d8a377c5020f612ce63a0a151970df64baae842",
+      "user_name": "0x1D8A377C5020f612cE63a0a151970DF64BAAE842-1761442049319",
+      "periods": {
+        "WEEK": {
+          "rank": 4,
+          "pnl": 1040570.8046588555,
+          "vol": 3411707.556259
+        },
+        "MONTH": {
+          "rank": 10,
+          "pnl": 878838.2748071006,
+          "vol": 4027153.63332
+        },
+        "ALL": {
+          "rank": 71,
+          "pnl": 1140725.6887831448,
+          "vol": 6638979.480737
+        }
+      },
+      "trade_count": 1007,
+      "unique_conditions": 95,
+      "unique_events": 89,
+      "turnover_usdc": 4126972.8889,
+      "avg_trade_usdc": 4098.2849,
+      "median_trade_usdc": 25.5,
+      "buy_count": 1003,
+      "sell_count": 4,
+      "buy_ratio": 0.996028,
+      "buy_avg_price": 0.62106,
+      "sell_avg_price": 0.653824,
+      "trades_per_day": 9.5093,
+      "active_days": 105.8968,
+      "first_trade_utc": "2025-10-26T23:26:59+00:00",
+      "last_trade_utc": "2026-02-08T20:58:25+00:00",
+      "realized_pnl_estimate": -2394.01896,
+      "realized_edge_bps_estimate": -259.6462,
+      "close_chunk_count": 6,
+      "win_rate_estimate": 0.5,
+      "avg_hold_hours_estimate": 0.194271,
+      "median_hold_hours_estimate": 0.958611,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 6363085.580737,
+      "style_guess": "mixed_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 1,
+        "0.2-0.4": 1,
+        "0.4-0.6": 934,
+        "0.6-0.8": 36,
+        "0.8-1.0": 31
+      },
+      "hourly_trade_counts_utc": {
+        "0": 26,
+        "1": 78,
+        "2": 11,
+        "3": 1,
+        "6": 2,
+        "11": 1,
+        "12": 13,
+        "13": 9,
+        "14": 26,
+        "15": 165,
+        "16": 117,
+        "17": 77,
+        "18": 30,
+        "19": 64,
+        "20": 313,
+        "21": 15,
+        "22": 28,
+        "23": 31
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08",
+          "turnover_usdc": 2344569.88
+        },
+        {
+          "market_slug": "nba-chi-mia-2026-01-31",
+          "turnover_usdc": 179131.4827
+        },
+        {
+          "market_slug": "nba-sas-cha-2026-01-31",
+          "turnover_usdc": 146056.3188
+        },
+        {
+          "market_slug": "nba-chi-mia-2026-01-31-total-232pt5",
+          "turnover_usdc": 114887.3249
+        },
+        {
+          "market_slug": "nba-orl-cle-2026-01-26-total-227pt5",
+          "turnover_usdc": 96573.2352
+        },
+        {
+          "market_slug": "nba-okc-min-2026-01-29-spread-away-7pt5",
+          "turnover_usdc": 78167.4716
+        },
+        {
+          "market_slug": "nfl-buf-den-2026-01-17",
+          "turnover_usdc": 74734.0652
+        },
+        {
+          "market_slug": "nba-ind-mil-2026-02-06",
+          "turnover_usdc": 72407.0125
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "seahawks",
+          "turnover_usdc": 2344569.88
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 474541.7375
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 409845.6242
+        },
+        {
+          "outcome": "heat",
+          "turnover_usdc": 179131.4827
+        },
+        {
+          "outcome": "spurs",
+          "turnover_usdc": 146056.3188
+        },
+        {
+          "outcome": "pacers",
+          "turnover_usdc": 95597.2049
+        }
+      ],
+      "leaderboard_rank_all": 71,
+      "leaderboard_pnl_all": 1140725.688783,
+      "selection_score": 38.269762,
+      "best_rank": 4,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 3812477.017
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 134558.3133
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 74734.0652
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 66233.738
+        },
+        {
+          "category": "tennis",
+          "turnover_usdc": 15600.0
+        },
+        {
+          "category": "cfb",
+          "turnover_usdc": 12069.7554
+        },
+        {
+          "category": "nfl-playoffs",
+          "turnover_usdc": 11300.0
+        }
+      ],
+      "category_concentration": 0.923795
+    },
+    {
+      "wallet": "0x5e6e2c3f06686f2607b86c90e35f536e81a1be00",
+      "user_name": "HAVINGFUNNN",
+      "periods": {
+        "DAY": {
+          "rank": 170,
+          "pnl": 4912.29270722215,
+          "vol": 39504.425528
+        },
+        "WEEK": {
+          "rank": 35,
+          "pnl": 97920.7946125238,
+          "vol": 1301570.843082
+        }
+      },
+      "trade_count": 3999,
+      "unique_conditions": 161,
+      "unique_events": 106,
+      "turnover_usdc": 1505260.7372,
+      "avg_trade_usdc": 376.4093,
+      "median_trade_usdc": 11.904,
+      "buy_count": 3664,
+      "sell_count": 335,
+      "buy_ratio": 0.916229,
+      "buy_avg_price": 0.497018,
+      "sell_avg_price": 0.440837,
+      "trades_per_day": 329.4587,
+      "active_days": 12.1381,
+      "first_trade_utc": "2026-01-31T22:40:52+00:00",
+      "last_trade_utc": "2026-02-12T01:59:43+00:00",
+      "realized_pnl_estimate": -3150.960933,
+      "realized_edge_bps_estimate": -195.8799,
+      "close_chunk_count": 943,
+      "win_rate_estimate": 0.010604,
+      "avg_hold_hours_estimate": 6.111917,
+      "median_hold_hours_estimate": 3.448333,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 2353516.549589,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 8,
+        "0.2-0.4": 1225,
+        "0.4-0.6": 1876,
+        "0.6-0.8": 530,
+        "0.8-1.0": 25
+      },
+      "hourly_trade_counts_utc": {
+        "0": 81,
+        "1": 30,
+        "2": 44,
+        "3": 34,
+        "4": 21,
+        "5": 239,
+        "6": 307,
+        "7": 157,
+        "8": 474,
+        "9": 215,
+        "10": 263,
+        "11": 203,
+        "12": 253,
+        "13": 223,
+        "14": 89,
+        "15": 120,
+        "16": 99,
+        "17": 46,
+        "18": 210,
+        "19": 108,
+        "20": 293,
+        "21": 235,
+        "22": 107,
+        "23": 148
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "cs2-fal2-mouz-2026-02-03",
+          "turnover_usdc": 63136.6176
+        },
+        {
+          "market_slug": "cs2-furia-vit-2026-02-08",
+          "turnover_usdc": 50956.6493
+        },
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08",
+          "turnover_usdc": 50660.0
+        },
+        {
+          "market_slug": "nba-lac-phx-2026-02-01",
+          "turnover_usdc": 47539.7725
+        },
+        {
+          "market_slug": "cs2-bcg-faze-2026-02-02",
+          "turnover_usdc": 43565.7252
+        },
+        {
+          "market_slug": "cs2-nrg-fal2-2026-02-02",
+          "turnover_usdc": 39121.7946
+        },
+        {
+          "market_slug": "nba-orl-sas-2026-02-01",
+          "turnover_usdc": 35028.7374
+        },
+        {
+          "market_slug": "cs2-fut-ast10-2026-02-02",
+          "turnover_usdc": 31390.282
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "furia",
+          "turnover_usdc": 103923.4223
+        },
+        {
+          "outcome": "team falcons",
+          "turnover_usdc": 102258.4122
+        },
+        {
+          "outcome": "pacers",
+          "turnover_usdc": 74409.9849
+        },
+        {
+          "outcome": "warriors",
+          "turnover_usdc": 65126.2887
+        },
+        {
+          "outcome": "celtics",
+          "turnover_usdc": 65075.045
+        },
+        {
+          "outcome": "spurs",
+          "turnover_usdc": 61584.1811
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 38.08438,
+      "best_rank": 24,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 950081.8813
+        },
+        {
+          "category": "esports",
+          "turnover_usdc": 273560.0467
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 88943.2153
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 88939.0318
+        },
+        {
+          "category": "counter-strike-2",
+          "turnover_usdc": 63136.6176
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 22433.133
+        },
+        {
+          "category": "tennis",
+          "turnover_usdc": 15566.8114
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 2600.0
+        }
+      ],
+      "category_concentration": 0.631174
+    },
+    {
+      "wallet": "0x1461cc6e1a05e20710c416307db62c28f1d122d8",
+      "user_name": "0x1461cC6e1A05e20710c416307Db62C28f1D122d8-1769439228231",
+      "periods": {
+        "DAY": {
+          "rank": 65,
+          "pnl": 12864.140564746718,
+          "vol": 99359.876022
+        },
+        "WEEK": {
+          "rank": 70,
+          "pnl": 52976.72353972323,
+          "vol": 6089416.834064
+        },
+        "MONTH": {
+          "rank": 38,
+          "pnl": 241001.1339659192,
+          "vol": 18104529.300176047
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 132,
+      "unique_events": 19,
+      "turnover_usdc": 612442.9771,
+      "avg_trade_usdc": 153.1107,
+      "median_trade_usdc": 19.7908,
+      "buy_count": 4000,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.524026,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 2365.6002,
+      "active_days": 1.6909,
+      "first_trade_utc": "2026-02-11T14:10:27+00:00",
+      "last_trade_utc": "2026-02-12T06:45:21+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 1168726.641025,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 600,
+        "0.2-0.4": 935,
+        "0.4-0.6": 749,
+        "0.6-0.8": 732,
+        "0.8-1.0": 984
+      },
+      "hourly_trade_counts_utc": {
+        "0": 92,
+        "1": 77,
+        "2": 124,
+        "3": 78,
+        "4": 76,
+        "5": 71,
+        "6": 18,
+        "14": 871,
+        "15": 821,
+        "16": 780,
+        "17": 292,
+        "18": 95,
+        "19": 197,
+        "20": 121,
+        "21": 136,
+        "22": 75,
+        "23": 76
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "bitcoin-above-66k-on-february-11",
+          "turnover_usdc": 106433.4525
+        },
+        {
+          "market_slug": "bitcoin-above-68k-on-february-11",
+          "turnover_usdc": 32776.9732
+        },
+        {
+          "market_slug": "will-bitcoin-dip-to-64k-february-9-15",
+          "turnover_usdc": 31841.7797
+        },
+        {
+          "market_slug": "bitcoin-up-or-down-on-february-12",
+          "turnover_usdc": 30972.1794
+        },
+        {
+          "market_slug": "will-the-price-of-bitcoin-be-between-66000-68000-on-february-11",
+          "turnover_usdc": 30130.7006
+        },
+        {
+          "market_slug": "will-the-price-of-bitcoin-be-between-64000-66000-on-february-11",
+          "turnover_usdc": 26399.1491
+        },
+        {
+          "market_slug": "bitcoin-above-66k-on-february-12",
+          "turnover_usdc": 23327.0491
+        },
+        {
+          "market_slug": "bitcoin-up-or-down-on-february-11",
+          "turnover_usdc": 21795.0854
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 307558.0024
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 252117.7098
+        },
+        {
+          "outcome": "down",
+          "turnover_usdc": 26729.1297
+        },
+        {
+          "outcome": "up",
+          "turnover_usdc": 26038.1351
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 37.521563,
+      "best_rank": 38,
+      "top_categories_by_turnover": [
+        {
+          "category": "bitcoin",
+          "turnover_usdc": 451019.5108
+        },
+        {
+          "category": "crypto",
+          "turnover_usdc": 113416.8078
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 48006.6585
+        }
+      ],
+      "category_concentration": 0.736427
+    },
+    {
+      "wallet": "0x72983c97f41bb9c70e6ec51597f050168b0dfe8d",
+      "user_name": "55779911",
+      "periods": {
+        "DAY": {
+          "rank": 64,
+          "pnl": 13032.18740707518,
+          "vol": 64357.71277899999
+        },
+        "WEEK": {
+          "rank": 236,
+          "pnl": 18996.0891685338,
+          "vol": 767243.1107969994
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 331,
+      "unique_events": 241,
+      "turnover_usdc": 654946.7791,
+      "avg_trade_usdc": 163.7367,
+      "median_trade_usdc": 10.2753,
+      "buy_count": 3658,
+      "sell_count": 342,
+      "buy_ratio": 0.9145,
+      "buy_avg_price": 0.436944,
+      "sell_avg_price": 0.663998,
+      "trades_per_day": 499.2084,
+      "active_days": 8.0127,
+      "first_trade_utc": "2026-02-05T02:38:31+00:00",
+      "last_trade_utc": "2026-02-12T02:56:47+00:00",
+      "realized_pnl_estimate": 38639.118495,
+      "realized_edge_bps_estimate": 4510.378,
+      "close_chunk_count": 972,
+      "win_rate_estimate": 0.393004,
+      "avg_hold_hours_estimate": 6.042775,
+      "median_hold_hours_estimate": 7.2425,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 1027228.04708,
+      "style_guess": "mixed_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 176,
+        "0.2-0.4": 1005,
+        "0.4-0.6": 2335,
+        "0.6-0.8": 137,
+        "0.8-1.0": 5
+      },
+      "hourly_trade_counts_utc": {
+        "0": 235,
+        "1": 146,
+        "2": 92,
+        "3": 138,
+        "4": 76,
+        "5": 121,
+        "6": 73,
+        "7": 73,
+        "8": 66,
+        "9": 142,
+        "10": 138,
+        "11": 107,
+        "12": 261,
+        "13": 157,
+        "14": 199,
+        "15": 372,
+        "16": 253,
+        "17": 222,
+        "18": 141,
+        "19": 252,
+        "20": 86,
+        "21": 103,
+        "22": 309,
+        "23": 238
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08-total-45pt5",
+          "turnover_usdc": 13923.3018
+        },
+        {
+          "market_slug": "epl-mun-tot-2026-02-07-mun",
+          "turnover_usdc": 13288.5495
+        },
+        {
+          "market_slug": "itc-ata-juv-2026-02-05-juv",
+          "turnover_usdc": 11489.6389
+        },
+        {
+          "market_slug": "epl-ful-eve-2026-02-07-eve",
+          "turnover_usdc": 11342.4075
+        },
+        {
+          "market_slug": "cs2-wc1-voc-2026-02-10",
+          "turnover_usdc": 10851.6861
+        },
+        {
+          "market_slug": "cs2-ts7-furia-2026-02-07",
+          "turnover_usdc": 10589.4759
+        },
+        {
+          "market_slug": "epl-bou-ast-2026-02-07-ast",
+          "turnover_usdc": 10559.928
+        },
+        {
+          "market_slug": "epl-mun-tot-2026-02-07-btts",
+          "turnover_usdc": 9859.0344
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 158260.294
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 89224.0399
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 58970.2818
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 32340.4669
+        },
+        {
+          "outcome": "furia",
+          "turnover_usdc": 14619.5833
+        },
+        {
+          "outcome": "wildcard",
+          "turnover_usdc": 13379.6841
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 37.411225,
+      "best_rank": 31,
+      "top_categories_by_turnover": [
+        {
+          "category": "unknown",
+          "turnover_usdc": 334984.9562
+        },
+        {
+          "category": "sports",
+          "turnover_usdc": 240430.3646
+        },
+        {
+          "category": "esports",
+          "turnover_usdc": 31402.825
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 15195.4646
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 12884.6643
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 11187.8175
+        },
+        {
+          "category": "tennis",
+          "turnover_usdc": 4010.6916
+        },
+        {
+          "category": "soccer",
+          "turnover_usdc": 2700.0
+        }
+      ],
+      "category_concentration": 0.511469
+    },
+    {
+      "wallet": "0x842ac934cfff1467f27c167c42c318001e407422",
+      "user_name": "ChompChomp888",
+      "periods": {
+        "DAY": {
+          "rank": 66,
+          "pnl": 12848.158522008884,
+          "vol": 45830.10171699998
+        },
+        "WEEK": {
+          "rank": 192,
+          "pnl": 22477.521518262543,
+          "vol": 472936.7364499999
+        }
+      },
+      "trade_count": 1234,
+      "unique_conditions": 413,
+      "unique_events": 245,
+      "turnover_usdc": 444219.8872,
+      "avg_trade_usdc": 359.9837,
+      "median_trade_usdc": 37.73,
+      "buy_count": 1213,
+      "sell_count": 21,
+      "buy_ratio": 0.982982,
+      "buy_avg_price": 0.513714,
+      "sell_avg_price": 0.828048,
+      "trades_per_day": 85.8686,
+      "active_days": 14.3708,
+      "first_trade_utc": "2026-01-29T18:03:46+00:00",
+      "last_trade_utc": "2026-02-12T02:57:43+00:00",
+      "realized_pnl_estimate": 10718.003287,
+      "realized_edge_bps_estimate": 8067.2224,
+      "close_chunk_count": 115,
+      "win_rate_estimate": 0.973913,
+      "avg_hold_hours_estimate": 7.162406,
+      "median_hold_hours_estimate": 14.78,
+      "unmatched_sell_qty": 1611.384391,
+      "open_inventory_qty_estimate": 788764.225383,
+      "style_guess": "mixed_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 28,
+        "0.2-0.4": 202,
+        "0.4-0.6": 808,
+        "0.6-0.8": 131,
+        "0.8-1.0": 44
+      },
+      "hourly_trade_counts_utc": {
+        "0": 93,
+        "1": 98,
+        "2": 17,
+        "3": 26,
+        "4": 1,
+        "5": 10,
+        "6": 11,
+        "8": 19,
+        "9": 14,
+        "10": 11,
+        "11": 22,
+        "12": 27,
+        "13": 44,
+        "14": 37,
+        "15": 60,
+        "16": 65,
+        "17": 57,
+        "18": 114,
+        "19": 133,
+        "20": 102,
+        "21": 48,
+        "22": 93,
+        "23": 132
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "will-lady-gaga-perform-during-the-super-bowl-lx-halftime-show",
+          "turnover_usdc": 18834.0072
+        },
+        {
+          "market_slug": "will-ricky-martin-perform-during-the-super-bowl-lx-halftime-show",
+          "turnover_usdc": 10499.9999
+        },
+        {
+          "market_slug": "nba-mem-por-2026-02-06",
+          "turnover_usdc": 9500.0
+        },
+        {
+          "market_slug": "epl-new-bre-2026-02-07-new",
+          "turnover_usdc": 7495.0
+        },
+        {
+          "market_slug": "nba-chi-tor-2026-02-05-total-225pt5",
+          "turnover_usdc": 7265.9528
+        },
+        {
+          "market_slug": "nba-det-tor-2026-02-11",
+          "turnover_usdc": 7000.0
+        },
+        {
+          "market_slug": "will-tit-me-pregunt-be-played-first-at-the-super-bowl-halftime-show",
+          "turnover_usdc": 6552.5176
+        },
+        {
+          "market_slug": "nhl-sj-col-2026-02-04",
+          "turnover_usdc": 5499.9855
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "under",
+          "turnover_usdc": 93535.5869
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 80478.5066
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 38894.0511
+        },
+        {
+          "outcome": "no",
+          "turnover_usdc": 20811.4144
+        },
+        {
+          "outcome": "trail blazers",
+          "turnover_usdc": 13744.6885
+        },
+        {
+          "outcome": "bucks",
+          "turnover_usdc": 12539.0646
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 37.094702,
+      "best_rank": 35,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 256622.1982
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 91387.9527
+        },
+        {
+          "category": "super-bowl-lx",
+          "turnover_usdc": 34284.0066
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 14650.3851
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 13499.9764
+        },
+        {
+          "category": "tennis",
+          "turnover_usdc": 9496.5801
+        },
+        {
+          "category": "soccer",
+          "turnover_usdc": 7495.0
+        },
+        {
+          "category": "nfl",
+          "turnover_usdc": 7147.183
+        }
+      ],
+      "category_concentration": 0.577692
+    },
+    {
+      "wallet": "0xf956e30d094129ece0c07aa64584d2acca5e0ff2",
+      "user_name": "0xf956E30D094129ece0c07Aa64584D2aCCA5E0fF2-1770842218842",
+      "periods": {
+        "DAY": {
+          "rank": 30,
+          "pnl": 23823.976982793378,
+          "vol": 108602.96353200001
+        },
+        "WEEK": {
+          "rank": 32,
+          "pnl": 105454.87624847339,
+          "vol": 285540.18353199994
+        },
+        "MONTH": {
+          "rank": 83,
+          "pnl": 105454.87624847339,
+          "vol": 285540.18353199994
+        }
+      },
+      "trade_count": 51,
+      "unique_conditions": 2,
+      "unique_events": 1,
+      "turnover_usdc": 77827.4338,
+      "avg_trade_usdc": 1526.0281,
+      "median_trade_usdc": 233.0884,
+      "buy_count": 31,
+      "sell_count": 20,
+      "buy_ratio": 0.607843,
+      "buy_avg_price": 0.084034,
+      "sell_avg_price": 0.684576,
+      "trades_per_day": 41.3739,
+      "active_days": 1.2327,
+      "first_trade_utc": "2026-02-11T20:42:59+00:00",
+      "last_trade_utc": "2026-02-12T02:18:01+00:00",
+      "realized_pnl_estimate": 60948.10213,
+      "realized_edge_bps_estimate": 1461676.9063,
+      "close_chunk_count": 30,
+      "win_rate_estimate": 1.0,
+      "avg_hold_hours_estimate": 3.707683,
+      "median_hold_hours_estimate": 4.270278,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 106261.225058,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 14,
+        "0.2-0.4": 7,
+        "0.4-0.6": 9,
+        "0.6-0.8": 1
+      },
+      "hourly_trade_counts_utc": {
+        "0": 4,
+        "1": 23,
+        "2": 9,
+        "20": 4,
+        "21": 9,
+        "23": 2
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "will-solv-energy-incs-market-cap-be-greater-than-5pt4b-at-market-close-on-ipo-day",
+          "turnover_usdc": 61472.6812
+        },
+        {
+          "market_slug": "will-solv-energy-incs-market-cap-be-less-than-3pt8b-at-market-close-on-ipo-day",
+          "turnover_usdc": 16354.7525
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 76764.8523
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 1062.5815
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 37.001628,
+      "best_rank": 30,
+      "top_categories_by_turnover": [
+        {
+          "category": "tech",
+          "turnover_usdc": 77827.4338
+        }
+      ],
+      "category_concentration": 1.0
+    },
+    {
+      "wallet": "0xead02f1568144be782d762e2b6a719302830f3ba",
+      "user_name": "0xead02f1568144be782d762e2b6a719302830f3ba",
+      "periods": {
+        "DAY": {
+          "rank": 41,
+          "pnl": 17874.224782047735,
+          "vol": 30000.0
+        },
+        "WEEK": {
+          "rank": 45,
+          "pnl": 83539.45309636253,
+          "vol": 955427.9418409996
+        },
+        "MONTH": {
+          "rank": 68,
+          "pnl": 130066.64291002418,
+          "vol": 4140411.9208149994
+        }
+      },
+      "trade_count": 3999,
+      "unique_conditions": 164,
+      "unique_events": 116,
+      "turnover_usdc": 1507792.6502,
+      "avg_trade_usdc": 377.0424,
+      "median_trade_usdc": 11.2928,
+      "buy_count": 3806,
+      "sell_count": 193,
+      "buy_ratio": 0.951738,
+      "buy_avg_price": 0.463295,
+      "sell_avg_price": 0.472861,
+      "trades_per_day": 425.9285,
+      "active_days": 9.3889,
+      "first_trade_utc": "2026-02-03T19:12:52+00:00",
+      "last_trade_utc": "2026-02-12T04:32:53+00:00",
+      "realized_pnl_estimate": -85.116081,
+      "realized_edge_bps_estimate": -9.0688,
+      "close_chunk_count": 391,
+      "win_rate_estimate": 0.122762,
+      "avg_hold_hours_estimate": 5.508192,
+      "median_hold_hours_estimate": 4.634444,
+      "unmatched_sell_qty": 70041.323178,
+      "open_inventory_qty_estimate": 2781036.760573,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 211,
+        "0.2-0.4": 597,
+        "0.4-0.6": 2008,
+        "0.6-0.8": 987,
+        "0.8-1.0": 3
+      },
+      "hourly_trade_counts_utc": {
+        "0": 201,
+        "1": 191,
+        "2": 351,
+        "3": 171,
+        "4": 138,
+        "5": 85,
+        "6": 65,
+        "7": 209,
+        "8": 208,
+        "9": 50,
+        "10": 20,
+        "11": 29,
+        "12": 45,
+        "13": 107,
+        "14": 128,
+        "15": 294,
+        "16": 99,
+        "17": 192,
+        "18": 95,
+        "19": 452,
+        "20": 140,
+        "21": 293,
+        "22": 146,
+        "23": 290
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nba-mem-por-2026-02-06",
+          "turnover_usdc": 92702.0681
+        },
+        {
+          "market_slug": "nba-phi-gsw-2026-02-03",
+          "turnover_usdc": 50805.9686
+        },
+        {
+          "market_slug": "nba-okc-sas-2026-02-04",
+          "turnover_usdc": 44147.192
+        },
+        {
+          "market_slug": "nba-phi-lal-2026-02-05",
+          "turnover_usdc": 41488.3649
+        },
+        {
+          "market_slug": "nba-hou-okc-2026-02-07",
+          "turnover_usdc": 40220.9242
+        },
+        {
+          "market_slug": "nba-gsw-lal-2026-02-07",
+          "turnover_usdc": 35200.4691
+        },
+        {
+          "market_slug": "nba-cle-sac-2026-02-07",
+          "turnover_usdc": 34000.0
+        },
+        {
+          "market_slug": "nba-lac-sac-2026-02-06",
+          "turnover_usdc": 32499.5115
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "under",
+          "turnover_usdc": 224166.6491
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 104793.2754
+        },
+        {
+          "outcome": "lakers",
+          "turnover_usdc": 102578.368
+        },
+        {
+          "outcome": "trail blazers",
+          "turnover_usdc": 100452.0573
+        },
+        {
+          "outcome": "76ers",
+          "turnover_usdc": 98594.6075
+        },
+        {
+          "outcome": "cavaliers",
+          "turnover_usdc": 64493.2787
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 36.940464,
+      "best_rank": 41,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 1168888.1624
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 129374.6198
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 71177.6277
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 65299.4797
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 63052.7606
+        },
+        {
+          "category": "ncaa",
+          "turnover_usdc": 10000.0
+        }
+      ],
+      "category_concentration": 0.775231
+    },
+    {
+      "wallet": "0xd6a3f0ec6c4a8ad680d580610c82ca57ff139489",
+      "user_name": "knedloveprovelo",
+      "periods": {
+        "WEEK": {
+          "rank": 7,
+          "pnl": 308229.10674415436,
+          "vol": 6184243.818674002
+        },
+        "MONTH": {
+          "rank": 27,
+          "pnl": 308545.3602986492,
+          "vol": 13437179.030884992
+        },
+        "ALL": {
+          "rank": 224,
+          "pnl": 477379.05825768283,
+          "vol": 81455184.86085305
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 198,
+      "unique_events": 79,
+      "turnover_usdc": 751721.9523,
+      "avg_trade_usdc": 187.9305,
+      "median_trade_usdc": 12.8915,
+      "buy_count": 4000,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.39763,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 1884.4879,
+      "active_days": 2.1226,
+      "first_trade_utc": "2026-02-11T01:26:31+00:00",
+      "last_trade_utc": "2026-02-12T04:23:03+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 1890504.101166,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 524,
+        "0.2-0.4": 1110,
+        "0.4-0.6": 1672,
+        "0.6-0.8": 568,
+        "0.8-1.0": 126
+      },
+      "hourly_trade_counts_utc": {
+        "0": 292,
+        "1": 542,
+        "2": 685,
+        "3": 197,
+        "4": 79,
+        "7": 20,
+        "8": 2,
+        "10": 131,
+        "11": 61,
+        "12": 191,
+        "13": 129,
+        "14": 275,
+        "15": 129,
+        "16": 189,
+        "17": 101,
+        "18": 237,
+        "19": 237,
+        "20": 214,
+        "21": 170,
+        "22": 88,
+        "23": 31
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "atp-fritz-giron-2026-02-09",
+          "turnover_usdc": 51035.3223
+        },
+        {
+          "market_slug": "atp-fonseca-tabilo-2026-02-11",
+          "turnover_usdc": 38690.2917
+        },
+        {
+          "market_slug": "wta-andreev-mboko-2026-02-11",
+          "turnover_usdc": 34517.1929
+        },
+        {
+          "market_slug": "wta-zhen-rybakin-2026-02-11",
+          "turnover_usdc": 33862.9484
+        },
+        {
+          "market_slug": "wta-kalinsk-svitoli-2026-02-11",
+          "turnover_usdc": 33664.1573
+        },
+        {
+          "market_slug": "atp-hurkacz-bublik-2026-02-09",
+          "turnover_usdc": 31897.9152
+        },
+        {
+          "market_slug": "atp-burruch-etcheve-2026-02-11",
+          "turnover_usdc": 21523.5641
+        },
+        {
+          "market_slug": "nba-mem-den-2026-02-11",
+          "turnover_usdc": 20820.5943
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "under",
+          "turnover_usdc": 50786.3301
+        },
+        {
+          "outcome": "fritz",
+          "turnover_usdc": 40603.9767
+        },
+        {
+          "outcome": "over",
+          "turnover_usdc": 40343.3752
+        },
+        {
+          "outcome": "rockets",
+          "turnover_usdc": 30504.1619
+        },
+        {
+          "outcome": "bublik",
+          "turnover_usdc": 29024.8019
+        },
+        {
+          "outcome": "suns",
+          "turnover_usdc": 28802.8006
+        }
+      ],
+      "leaderboard_rank_all": 224,
+      "leaderboard_pnl_all": 477379.058258,
+      "selection_score": 36.069055,
+      "best_rank": 7,
+      "top_categories_by_turnover": [
+        {
+          "category": "tennis",
+          "turnover_usdc": 435554.8715
+        },
+        {
+          "category": "sports",
+          "turnover_usdc": 202373.661
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 50041.2539
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 35679.7617
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 26841.5237
+        },
+        {
+          "category": "epl",
+          "turnover_usdc": 1230.8804
+        }
+      ],
+      "category_concentration": 0.57941
+    },
+    {
+      "wallet": "0x9fad8308ef6b6ed5320e53a290a3bd4ad91f5a9f",
+      "user_name": "Dingwin",
+      "periods": {
+        "DAY": {
+          "rank": 28,
+          "pnl": 25334.490467808908,
+          "vol": 79660.602928
+        },
+        "WEEK": {
+          "rank": 200,
+          "pnl": 21655.483938427788,
+          "vol": 1097475.910097
+        },
+        "MONTH": {
+          "rank": 125,
+          "pnl": 76851.48845159762,
+          "vol": 3155602.683176999
+        }
+      },
+      "trade_count": 4000,
+      "unique_conditions": 271,
+      "unique_events": 201,
+      "turnover_usdc": 705779.3914,
+      "avg_trade_usdc": 176.4448,
+      "median_trade_usdc": 13.3572,
+      "buy_count": 4000,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.45946,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 715.7591,
+      "active_days": 5.5885,
+      "first_trade_utc": "2026-02-07T13:23:29+00:00",
+      "last_trade_utc": "2026-02-12T03:30:53+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 1536107.541272,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 123,
+        "0.2-0.4": 758,
+        "0.4-0.6": 2990,
+        "0.6-0.8": 90,
+        "0.8-1.0": 39
+      },
+      "hourly_trade_counts_utc": {
+        "0": 402,
+        "1": 107,
+        "2": 178,
+        "3": 27,
+        "4": 5,
+        "5": 2,
+        "10": 192,
+        "11": 133,
+        "12": 145,
+        "13": 387,
+        "14": 624,
+        "15": 328,
+        "16": 292,
+        "17": 121,
+        "18": 233,
+        "19": 252,
+        "20": 28,
+        "21": 81,
+        "22": 157,
+        "23": 306
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "sea-bol-par-2026-02-08-bol",
+          "turnover_usdc": 17799.9852
+        },
+        {
+          "market_slug": "epl-liv-mac-2026-02-08-liv",
+          "turnover_usdc": 15831.2372
+        },
+        {
+          "market_slug": "sea-fio-tor-2026-02-07-total-2pt5",
+          "turnover_usdc": 13309.8076
+        },
+        {
+          "market_slug": "nba-sas-lal-2026-02-10-spread-away-13pt5",
+          "turnover_usdc": 12259.9974
+        },
+        {
+          "market_slug": "nba-chi-bos-2026-02-11-total-225pt5",
+          "turnover_usdc": 9990.0
+        },
+        {
+          "market_slug": "ufc-mic1-mar14-2026-02-07",
+          "turnover_usdc": 9126.3753
+        },
+        {
+          "market_slug": "nba-nyk-phi-2026-02-11",
+          "turnover_usdc": 8019.9981
+        },
+        {
+          "market_slug": "nba-nyk-bos-2026-02-08-spread-home-3pt5",
+          "turnover_usdc": 7219.976
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "over",
+          "turnover_usdc": 196458.1277
+        },
+        {
+          "outcome": "no",
+          "turnover_usdc": 128404.5727
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 118927.4633
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 100895.4112
+        },
+        {
+          "outcome": "bucks",
+          "turnover_usdc": 10348.163
+        },
+        {
+          "outcome": "lakers",
+          "turnover_usdc": 10339.9974
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 35.831261,
+      "best_rank": 28,
+      "top_categories_by_turnover": [
+        {
+          "category": "unknown",
+          "turnover_usdc": 385675.1656
+        },
+        {
+          "category": "sports",
+          "turnover_usdc": 269778.11
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 26859.971
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 8872.9247
+        },
+        {
+          "category": "esports",
+          "turnover_usdc": 6877.3249
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 5911.1479
+        },
+        {
+          "category": "soccer",
+          "turnover_usdc": 1804.7472
+        }
+      ],
+      "category_concentration": 0.546453
+    },
+    {
+      "wallet": "0x0ea574f3204c5c9c0cdead90392ea0990f4d17e4",
+      "user_name": "0x0eA574F3204C5c9C0cdEad90392ea0990F4D17e4-1769515653156",
+      "periods": {
+        "DAY": {
+          "rank": 223,
+          "pnl": 3579.666699612455,
+          "vol": 209092.60821600014
+        },
+        "WEEK": {
+          "rank": 122,
+          "pnl": 36145.38208137313,
+          "vol": 8803998.773318037
+        },
+        "MONTH": {
+          "rank": 46,
+          "pnl": 196862.8512335054,
+          "vol": 22251040.190510172
+        }
+      },
+      "trade_count": 3956,
+      "unique_conditions": 28,
+      "unique_events": 28,
+      "turnover_usdc": 52788.6277,
+      "avg_trade_usdc": 13.3439,
+      "median_trade_usdc": 5.508,
+      "buy_count": 3956,
+      "sell_count": 0,
+      "buy_ratio": 1.0,
+      "buy_avg_price": 0.489352,
+      "sell_avg_price": 0.0,
+      "trades_per_day": 3482.3376,
+      "active_days": 1.136,
+      "first_trade_utc": "2026-02-12T03:32:59+00:00",
+      "last_trade_utc": "2026-02-12T06:48:51+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 0,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.0,
+      "median_hold_hours_estimate": 0.0,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 107490.815031,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 545,
+        "0.2-0.4": 665,
+        "0.4-0.6": 1532,
+        "0.6-0.8": 881,
+        "0.8-1.0": 333
+      },
+      "hourly_trade_counts_utc": {
+        "3": 556,
+        "4": 1063,
+        "5": 1393,
+        "6": 944
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "btc-updown-15m-1770868800",
+          "turnover_usdc": 4580.2932
+        },
+        {
+          "market_slug": "btc-updown-15m-1770875100",
+          "turnover_usdc": 4178.593
+        },
+        {
+          "market_slug": "btc-updown-15m-1770871500",
+          "turnover_usdc": 3881.0595
+        },
+        {
+          "market_slug": "btc-updown-15m-1770867900",
+          "turnover_usdc": 3733.9629
+        },
+        {
+          "market_slug": "btc-updown-15m-1770870600",
+          "turnover_usdc": 3275.5941
+        },
+        {
+          "market_slug": "btc-updown-15m-1770869700",
+          "turnover_usdc": 3156.9762
+        },
+        {
+          "market_slug": "btc-updown-15m-1770876900",
+          "turnover_usdc": 3034.5285
+        },
+        {
+          "market_slug": "eth-updown-15m-1770872400",
+          "turnover_usdc": 2868.072
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "up",
+          "turnover_usdc": 26694.9324
+        },
+        {
+          "outcome": "down",
+          "turnover_usdc": 26093.6953
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 35.800515,
+      "best_rank": 46,
+      "top_categories_by_turnover": [
+        {
+          "category": "unknown",
+          "turnover_usdc": 50439.6204
+        },
+        {
+          "category": "up-or-down",
+          "turnover_usdc": 2349.0073
+        }
+      ],
+      "category_concentration": 0.955502
+    },
+    {
+      "wallet": "0xfa21179f2cef2f61cb78e8340ae62b17f9271438",
+      "user_name": "BABELCONSTEL",
+      "periods": {
+        "DAY": {
+          "rank": 89,
+          "pnl": 9604.055858622623,
+          "vol": 110369.862753
+        },
+        "WEEK": {
+          "rank": 52,
+          "pnl": 74393.72500406277,
+          "vol": 573486.8789719999
+        },
+        "MONTH": {
+          "rank": 129,
+          "pnl": 74229.86805349476,
+          "vol": 744217.31117
+        }
+      },
+      "trade_count": 3999,
+      "unique_conditions": 348,
+      "unique_events": 278,
+      "turnover_usdc": 5300346.3369,
+      "avg_trade_usdc": 1325.4179,
+      "median_trade_usdc": 90.0,
+      "buy_count": 2747,
+      "sell_count": 1252,
+      "buy_ratio": 0.686922,
+      "buy_avg_price": 0.666397,
+      "sell_avg_price": 0.564762,
+      "trades_per_day": 86.4419,
+      "active_days": 46.2623,
+      "first_trade_utc": "2025-12-29T00:13:25+00:00",
+      "last_trade_utc": "2026-02-12T06:31:05+00:00",
+      "realized_pnl_estimate": -142119.622551,
+      "realized_edge_bps_estimate": -942.9599,
+      "close_chunk_count": 2208,
+      "win_rate_estimate": 0.428895,
+      "avg_hold_hours_estimate": 6.451486,
+      "median_hold_hours_estimate": 1.865556,
+      "unmatched_sell_qty": 43322.09363,
+      "open_inventory_qty_estimate": 3439156.024087,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 66,
+        "0.2-0.4": 544,
+        "0.4-0.6": 204,
+        "0.6-0.8": 297,
+        "0.8-1.0": 1636
+      },
+      "hourly_trade_counts_utc": {
+        "0": 407,
+        "1": 492,
+        "2": 627,
+        "3": 573,
+        "4": 342,
+        "5": 80,
+        "6": 33,
+        "7": 3,
+        "8": 3,
+        "14": 1,
+        "15": 1,
+        "16": 4,
+        "17": 26,
+        "18": 176,
+        "19": 463,
+        "20": 159,
+        "21": 137,
+        "22": 268,
+        "23": 204
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "will-the-doge-1-lunar-mission-launch-before-2027",
+          "turnover_usdc": 288612.6623
+        },
+        {
+          "market_slug": "nfl-la-atl-2025-12-29",
+          "turnover_usdc": 267337.2596
+        },
+        {
+          "market_slug": "nfl-chi-sf-2025-12-28",
+          "turnover_usdc": 204088.0448
+        },
+        {
+          "market_slug": "nfl-sf-sea-2026-01-17",
+          "turnover_usdc": 122647.1573
+        },
+        {
+          "market_slug": "nfl-ne-den-2026-01-25",
+          "turnover_usdc": 122508.2439
+        },
+        {
+          "market_slug": "nba-ind-nyk-2026-02-10",
+          "turnover_usdc": 118238.4348
+        },
+        {
+          "market_slug": "nfl-sea-ne-2026-02-08",
+          "turnover_usdc": 112574.8159
+        },
+        {
+          "market_slug": "nfl-gb-chi-2026-01-10",
+          "turnover_usdc": 91383.1614
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "no",
+          "turnover_usdc": 416423.7837
+        },
+        {
+          "outcome": "under",
+          "turnover_usdc": 343321.3525
+        },
+        {
+          "outcome": "seahawks",
+          "turnover_usdc": 260226.5031
+        },
+        {
+          "outcome": "yes",
+          "turnover_usdc": 206605.0555
+        },
+        {
+          "outcome": "bears",
+          "turnover_usdc": 191972.4718
+        },
+        {
+          "outcome": "thunder",
+          "turnover_usdc": 184343.7125
+        }
+      ],
+      "leaderboard_rank_all": null,
+      "leaderboard_pnl_all": null,
+      "selection_score": 35.49827,
+      "best_rank": 52,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 3348607.7042
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 596519.3166
+        },
+        {
+          "category": "space",
+          "turnover_usdc": 288612.6623
+        },
+        {
+          "category": "cfb",
+          "turnover_usdc": 268283.379
+        },
+        {
+          "category": "nfl-playoffs",
+          "turnover_usdc": 145393.9747
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 140827.3372
+        },
+        {
+          "category": "nfl",
+          "turnover_usdc": 122647.1573
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 122086.2585
+        }
+      ],
+      "category_concentration": 0.631771
+    },
+    {
+      "wallet": "0x507e52ef684ca2dd91f90a9d26d149dd3288beae",
+      "user_name": "GamblingIsAllYouNeed",
+      "periods": {
+        "WEEK": {
+          "rank": 51,
+          "pnl": 75583.32752838166,
+          "vol": 8637587.868421998
+        },
+        "MONTH": {
+          "rank": 49,
+          "pnl": 182492.6408653687,
+          "vol": 22884537.24998793
+        },
+        "ALL": {
+          "rank": 26,
+          "pnl": 2912659.33473929,
+          "vol": 198889934.85437518
+        }
+      },
+      "trade_count": 3999,
+      "unique_conditions": 229,
+      "unique_events": 99,
+      "turnover_usdc": 490133.3866,
+      "avg_trade_usdc": 122.564,
+      "median_trade_usdc": 17.6841,
+      "buy_count": 3246,
+      "sell_count": 753,
+      "buy_ratio": 0.811703,
+      "buy_avg_price": 0.552895,
+      "sell_avg_price": 0.480596,
+      "trades_per_day": 3102.0039,
+      "active_days": 1.2892,
+      "first_trade_utc": "2026-02-11T23:54:01+00:00",
+      "last_trade_utc": "2026-02-12T06:50:25+00:00",
+      "realized_pnl_estimate": -15260.65413,
+      "realized_edge_bps_estimate": -1296.323,
+      "close_chunk_count": 1398,
+      "win_rate_estimate": 0.41774,
+      "avg_hold_hours_estimate": 0.749745,
+      "median_hold_hours_estimate": 0.435,
+      "unmatched_sell_qty": 28988.827628,
+      "open_inventory_qty_estimate": 460097.933934,
+      "style_guess": "high_frequency_intraday",
+      "entry_price_buckets": {
+        "0-0.2": 113,
+        "0.2-0.4": 554,
+        "0.4-0.6": 1273,
+        "0.6-0.8": 806,
+        "0.8-1.0": 500
+      },
+      "hourly_trade_counts_utc": {
+        "0": 1062,
+        "1": 805,
+        "2": 684,
+        "3": 575,
+        "4": 395,
+        "5": 130,
+        "6": 191,
+        "23": 157
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nba-sas-gsw-2026-02-11",
+          "turnover_usdc": 77476.495
+        },
+        {
+          "market_slug": "nba-ind-bkn-2026-02-11",
+          "turnover_usdc": 64709.9983
+        },
+        {
+          "market_slug": "nba-lac-hou-2026-02-11",
+          "turnover_usdc": 39457.2042
+        },
+        {
+          "market_slug": "nba-mil-orl-2026-02-11",
+          "turnover_usdc": 38520.126
+        },
+        {
+          "market_slug": "nba-mem-den-2026-02-11",
+          "turnover_usdc": 27059.7661
+        },
+        {
+          "market_slug": "nba-por-min-2026-02-11",
+          "turnover_usdc": 10310.3858
+        },
+        {
+          "market_slug": "nba-ind-bkn-2026-02-11-total-215pt5",
+          "turnover_usdc": 9478.6137
+        },
+        {
+          "market_slug": "atp-fonseca-tabilo-2026-02-11",
+          "turnover_usdc": 8894.9645
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "warriors",
+          "turnover_usdc": 54120.2086
+        },
+        {
+          "outcome": "nets",
+          "turnover_usdc": 41775.1408
+        },
+        {
+          "outcome": "no",
+          "turnover_usdc": 29217.7913
+        },
+        {
+          "outcome": "nuggets",
+          "turnover_usdc": 28071.2054
+        },
+        {
+          "outcome": "spurs",
+          "turnover_usdc": 26288.177
+        },
+        {
+          "outcome": "magic",
+          "turnover_usdc": 25851.3588
+        }
+      ],
+      "leaderboard_rank_all": 26,
+      "leaderboard_pnl_all": 2912659.334739,
+      "selection_score": 35.169783,
+      "best_rank": 26,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 351424.841
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 116936.6406
+        },
+        {
+          "category": "tennis",
+          "turnover_usdc": 8894.9645
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 8616.9262
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 4260.0143
+        }
+      ],
+      "category_concentration": 0.716998
+    },
+    {
+      "wallet": "0xc6b6ffce6c52b6fdf4bad57de303939f19ab13ac",
+      "user_name": "RealityTwister",
+      "periods": {
+        "DAY": {
+          "rank": 14,
+          "pnl": 50255.20000000001,
+          "vol": 130000.0
+        },
+        "WEEK": {
+          "rank": 81,
+          "pnl": 49829.201004891656,
+          "vol": 166104.08163099998
+        },
+        "ALL": {
+          "rank": 248,
+          "pnl": 435358.4704022033,
+          "vol": 2668604.082907
+        }
+      },
+      "trade_count": 168,
+      "unique_conditions": 36,
+      "unique_events": 26,
+      "turnover_usdc": 1495277.5166,
+      "avg_trade_usdc": 8900.4614,
+      "median_trade_usdc": 153.0,
+      "buy_count": 167,
+      "sell_count": 1,
+      "buy_ratio": 0.994048,
+      "buy_avg_price": 0.560346,
+      "sell_avg_price": 0.5,
+      "trades_per_day": 4.9393,
+      "active_days": 34.0129,
+      "first_trade_utc": "2026-01-10T00:25:58+00:00",
+      "last_trade_utc": "2026-02-12T00:44:35+00:00",
+      "realized_pnl_estimate": 0.0,
+      "realized_edge_bps_estimate": 0.0,
+      "close_chunk_count": 1,
+      "win_rate_estimate": 0.0,
+      "avg_hold_hours_estimate": 0.233889,
+      "median_hold_hours_estimate": 0.233889,
+      "unmatched_sell_qty": 0.0,
+      "open_inventory_qty_estimate": 2666506.082907,
+      "style_guess": "mixed_intraday",
+      "entry_price_buckets": {
+        "0.2-0.4": 4,
+        "0.4-0.6": 124,
+        "0.6-0.8": 15,
+        "0.8-1.0": 24
+      },
+      "hourly_trade_counts_utc": {
+        "0": 12,
+        "1": 3,
+        "2": 4,
+        "4": 5,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 11,
+        "9": 12,
+        "10": 8,
+        "11": 4,
+        "12": 9,
+        "13": 2,
+        "15": 2,
+        "16": 65,
+        "17": 1,
+        "20": 3,
+        "21": 1,
+        "22": 13,
+        "23": 9
+      },
+      "top_markets_by_turnover": [
+        {
+          "market_slug": "nfl-la-sea-2026-01-25-spread-home-2pt5",
+          "turnover_usdc": 306110.6706
+        },
+        {
+          "market_slug": "nba-gsw-min-2026-01-26",
+          "turnover_usdc": 266000.0
+        },
+        {
+          "market_slug": "atp-alcaraz-zverev-2026-01-30",
+          "turnover_usdc": 120000.0
+        },
+        {
+          "market_slug": "nba-okc-phx-2026-02-11",
+          "turnover_usdc": 92300.0
+        },
+        {
+          "market_slug": "nba-gsw-lal-2026-02-07",
+          "turnover_usdc": 80520.1016
+        },
+        {
+          "market_slug": "nba-phi-lal-2026-02-05",
+          "turnover_usdc": 76905.0
+        },
+        {
+          "market_slug": "nba-orl-okc-2026-02-03-spread-home-9pt5",
+          "turnover_usdc": 69053.06
+        },
+        {
+          "market_slug": "nba-okc-min-2026-01-29",
+          "turnover_usdc": 57972.2176
+        }
+      ],
+      "top_outcomes_by_turnover": [
+        {
+          "outcome": "seahawks",
+          "turnover_usdc": 306110.6706
+        },
+        {
+          "outcome": "timberwolves",
+          "turnover_usdc": 266000.0
+        },
+        {
+          "outcome": "thunder",
+          "turnover_usdc": 150272.2176
+        },
+        {
+          "outcome": "alcaraz",
+          "turnover_usdc": 133900.0
+        },
+        {
+          "outcome": "no",
+          "turnover_usdc": 107524.794
+        },
+        {
+          "outcome": "lakers",
+          "turnover_usdc": 80620.1016
+        }
+      ],
+      "leaderboard_rank_all": 248,
+      "leaderboard_pnl_all": 435358.470402,
+      "selection_score": 35.038969,
+      "best_rank": 14,
+      "top_categories_by_turnover": [
+        {
+          "category": "sports",
+          "turnover_usdc": 739967.9691
+        },
+        {
+          "category": "games",
+          "turnover_usdc": 306110.6706
+        },
+        {
+          "category": "tennis",
+          "turnover_usdc": 257198.0594
+        },
+        {
+          "category": "basketball",
+          "turnover_usdc": 76905.0
+        },
+        {
+          "category": "cfb",
+          "turnover_usdc": 54019.0
+        },
+        {
+          "category": "nba",
+          "turnover_usdc": 47680.2867
+        },
+        {
+          "category": "unknown",
+          "turnover_usdc": 13396.5308
+        }
+      ],
+      "category_concentration": 0.49487
+    }
+  ],
+  "warnings": []
+}
