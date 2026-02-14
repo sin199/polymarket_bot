@@ -649,10 +649,13 @@ def cmd_tune(args: argparse.Namespace) -> int:
         "MAKER_SAFETY_TICKS": str(int(ticks)),
     }
 
-    _write_env_autotune(env_path, out_kv)
+    changed = any(cur.get(k) != out_kv.get(k) for k in out_kv.keys())
+    if changed:
+        _write_env_autotune(env_path, out_kv)
     payload = {
         "ok": True,
         "wrote": str(env_path),
+        "changed": bool(changed),
         "win_rate": win_rate,
         "reject_rate": reject_rate,
         "maker_attempts": maker_attempts,
@@ -661,7 +664,7 @@ def cmd_tune(args: argparse.Namespace) -> int:
     }
     print(json.dumps(payload, ensure_ascii=False))
 
-    if args.restart_bot:
+    if args.restart_bot and changed:
         # Restart local Rust bot (OpenClaw controller uses this script underneath).
         os.system(f"bash '{root / 'openclaw_control.sh'}' restart")
     return 0
@@ -710,4 +713,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
