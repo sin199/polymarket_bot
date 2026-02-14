@@ -83,6 +83,10 @@ Local consumption options:
 ```bash
 python /Users/xyu/Documents/New\ project/polymarket_bot/sync_learning_from_github.py --repo OWNER/REPO --branch main --path-prefix learning --dest learning
 ```
+If the GitHub repo is private, this will fall back to the GitHub API and requires either:
+- `gh auth login` on this machine, or
+- `GH_TOKEN` / `GITHUB_TOKEN`, or
+- passing `--token`.
 
 ## Strategy defaults
 - Entry: positive momentum while not overbought by z-score
