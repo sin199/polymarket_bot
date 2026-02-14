@@ -40,11 +40,21 @@ jobs:
         run: |
           python learn_market_snapshot.py --limit 500 --max-pages 50 --top-markets 1000 --top-per-tag 200
 
+      - name: Analyze -> Signals -> Backtest (daily)
+        run: |
+          python polymarket_pipeline_daily.py \
+            --top-markets 600 \
+            --lookback-days 7 \
+            --edge-threshold 0.03 \
+            --signals-top-n 50 \
+            --backtest-top-k-per-day 5 \
+            --history-keep-days 120
+
       - name: Commit learning artifacts
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add learning/*.json learning/*.md || true
+          git add learning/*.json learning/*.md learning/history/*.json || true
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0

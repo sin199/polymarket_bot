@@ -18,6 +18,13 @@ DEFAULT_FILES = [
     "polymarket_categories_snapshot.md",
     "polymarket_daily_market_snapshot.json",
     "polymarket_daily_market_snapshot.md",
+    "polymarket_filtered_markets.json",
+    "polymarket_filtered_markets.md",
+    "polymarket_signals.json",
+    "polymarket_signals.md",
+    "polymarket_backtest_stats.json",
+    "polymarket_backtest_stats.md",
+    "history/prices_latest.json",
 ]
 
 
@@ -28,6 +35,7 @@ def _download(url: str, *, headers: dict[str, str] | None = None) -> bytes:
 
 
 def _write_atomic(path: Path, data: bytes) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(path.suffix + ".tmp")
     tmp.write_bytes(data)
     tmp.replace(path)
