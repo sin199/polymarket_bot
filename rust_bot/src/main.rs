@@ -7,6 +7,7 @@ use serde_json::Value;
 use std::borrow::Cow;
 use std::collections::{HashMap, HashSet};
 use std::fs;
+use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicU64, Ordering};
 use std::time::Duration;
@@ -31,6 +32,7 @@ struct BotConfig {
     scan_event_page_limit: usize,
     scan_max_pages: usize,
     mispricing_threshold: f64,
+    maker_safety_ticks: usize,
 
     total_capital_usd: f64,
     min_order_usd: f64,
@@ -91,6 +93,7 @@ impl BotConfig {
         let scan_event_page_limit = env_usize("SCAN_EVENT_PAGE_LIMIT", 500).clamp(50, 500);
         let scan_max_pages = env_usize("SCAN_MAX_PAGES", 10).clamp(1, 50);
         let mispricing_threshold = env_f64("MISPRICING_THRESHOLD", 0.08).clamp(0.0, 0.5);
+        let maker_safety_ticks = env_usize("MAKER_SAFETY_TICKS", 1).clamp(0, 20);
 
         let total_capital_usd = env_f64("TOTAL_CAPITAL_USD", 50.0).max(0.0);
         let min_order_usd = env_f64("MIN_ORDER_USD", 1.0).max(0.0);
@@ -182,6 +185,7 @@ impl BotConfig {
             scan_event_page_limit,
             scan_max_pages,
             mispricing_threshold,
+            maker_safety_ticks,
             total_capital_usd,
             min_order_usd,
             max_order_usd,
@@ -261,6 +265,24 @@ fn record_traded_slug(project_root: &Path, market_slug: &str) -> Result<()> {
     st.updated_at = Some(Utc::now().to_rfc3339());
     save_rust_state(&path, &st)?;
     Ok(())
+}
+
+fn journal_append(project_root: &Path, record: &Value) {
+    let day = Utc::now().format("%Y-%m-%d").to_string();
+    let path = project_root
+        .join("local_data")
+        .join("journal")
+        .join(format!("rust_bot_journal_{day}.jsonl"));
+    if let Some(parent) = path.parent() {
+        let _ = fs::create_dir_all(parent);
+    }
+    let Ok(mut f) = fs::OpenOptions::new().create(true).append(true).open(&path) else {
+        return;
+    };
+    let Ok(line) = serde_json::to_string(record) else {
+        return;
+    };
+    let _ = writeln!(f, "{line}");
 }
 
 fn new_uuid_like() -> String {
@@ -1642,6 +1664,7 @@ fn maker_limit_price(
     p_fair: f64,
     threshold: f64,
     tick: f64,
+    safety_ticks: usize,
     best_ask: Option<f64>,
 ) -> Option<f64> {
     if !(p_fair.is_finite() && threshold.is_finite() && tick.is_finite()) {
@@ -1653,13 +1676,17 @@ fn maker_limit_price(
     }
     if let Some(ask) = best_ask {
         // Post-only maker buy must not cross the best ask.
-        let cap = ask - tick;
+        let cap = ask - (tick * (1.0 + (safety_ticks as f64)));
         if cap <= 0.0 {
             return None;
         }
         price = price.min(cap);
     }
     price = floor_to_tick(price, tick);
+    if best_ask.is_none() && safety_ticks > 0 {
+        // When we don't have a live best ask, quote more conservatively to reduce post-only rejects.
+        price = floor_to_tick(price - (tick * (safety_ticks as f64)), tick);
+    }
     if price < tick {
         return None;
     }
@@ -1735,10 +1762,24 @@ fn pick_candidate_trades(
                 }
             }
 
-            let limit_price = maker_limit_price(p_fair, cfg.mispricing_threshold, m.tick_size, best_ask)
-                // Fallback: if post-only maker is not possible (tight book), still compute a limit
-                // price from fair value and let execution fall back to non-post-only if needed.
-                .or_else(|| maker_limit_price(p_fair, cfg.mispricing_threshold, m.tick_size, None));
+            let limit_price = maker_limit_price(
+                p_fair,
+                cfg.mispricing_threshold,
+                m.tick_size,
+                cfg.maker_safety_ticks,
+                best_ask,
+            )
+            // Fallback: if post-only maker is not possible (tight book), still compute a limit
+            // price from fair value and let execution fall back to non-post-only if needed.
+            .or_else(|| {
+                maker_limit_price(
+                    p_fair,
+                    cfg.mispricing_threshold,
+                    m.tick_size,
+                    cfg.maker_safety_ticks,
+                    None,
+                )
+            });
             let Some(limit_price) = limit_price else {
                 continue;
             };
@@ -1977,9 +2018,14 @@ async fn execute_selected_trades(
                 None
             }
         };
-        let exec_price =
-            maker_limit_price(t.fair_prob, cfg.mispricing_threshold, t.tick_size, best_ask)
-                .unwrap_or(t.market_price);
+        let exec_price = maker_limit_price(
+            t.fair_prob,
+            cfg.mispricing_threshold,
+            t.tick_size,
+            cfg.maker_safety_ticks,
+            best_ask,
+        )
+        .unwrap_or(t.market_price);
 
         let edge_exec = t.fair_prob - exec_price;
         if edge_exec < cfg.mispricing_threshold {
@@ -2052,6 +2098,30 @@ async fn execute_selected_trades(
             *remaining_usd
         );
 
+        journal_append(
+            project_root,
+            &serde_json::json!({
+                "ts_utc": Utc::now().to_rfc3339(),
+                "kind": "order_attempt",
+                "label": label,
+                "trade_index": idx + 1,
+                "market_slug": t.market_slug,
+                "token_id": t.token_id,
+                "outcome": t.outcome,
+                "fair_prob": t.fair_prob,
+                "market_price": t.market_price,
+                "best_ask": best_ask,
+                "limit_price": exec_price,
+                "edge_exec": edge_exec,
+                "kelly_raw": k,
+                "kelly_capped": f,
+                "order_usd": order_usd,
+                "remaining_usd": *remaining_usd,
+                "order_type": "maker",
+                "post_only": true,
+            }),
+        );
+
         let res = exec_buy_maker(project_root, &t.token_id, order_usd, exec_price).await?;
         let mut ok = res.ok;
         if !ok {
@@ -2061,13 +2131,39 @@ async fn execute_selected_trades(
                     "{} maker post-only rejected (crosses book). retry as GTC limit (non-post-only): {}",
                     label, err
                 );
+                journal_append(
+                    project_root,
+                    &serde_json::json!({
+                        "ts_utc": Utc::now().to_rfc3339(),
+                        "kind": "order_result",
+                        "label": label,
+                        "trade_index": idx + 1,
+                        "attempt": "maker",
+                        "ok": res.ok,
+                        "error": res.error,
+                        "posted": res.posted,
+                    }),
+                );
                 let res2 = exec_buy_limit(project_root, &t.token_id, order_usd, exec_price).await?;
                 ok = res2.ok;
                 if !res2.ok {
                     warn!(
                         "{} limit order failed: {}",
                         label,
-                        res2.error.unwrap_or_else(|| "unknown".to_string())
+                        res2.error.clone().unwrap_or_else(|| "unknown".to_string())
+                    );
+                    journal_append(
+                        project_root,
+                        &serde_json::json!({
+                            "ts_utc": Utc::now().to_rfc3339(),
+                            "kind": "order_result",
+                            "label": label,
+                            "trade_index": idx + 1,
+                            "attempt": "limit",
+                            "ok": res2.ok,
+                            "error": res2.error,
+                            "posted": res2.posted,
+                        }),
                     );
                     continue;
                 }
@@ -2078,8 +2174,36 @@ async fn execute_selected_trades(
                     res2.maker_amount,
                     res2.taker_amount
                 );
+                journal_append(
+                    project_root,
+                    &serde_json::json!({
+                        "ts_utc": Utc::now().to_rfc3339(),
+                        "kind": "order_result",
+                        "label": label,
+                        "trade_index": idx + 1,
+                        "attempt": "limit",
+                        "ok": res2.ok,
+                        "error": res2.error,
+                        "posted": res2.posted,
+                        "maker_amount": res2.maker_amount,
+                        "taker_amount": res2.taker_amount,
+                    }),
+                );
             } else {
                 warn!("{} order exec failed trade[{}]: {}", label, idx + 1, err);
+                journal_append(
+                    project_root,
+                    &serde_json::json!({
+                        "ts_utc": Utc::now().to_rfc3339(),
+                        "kind": "order_result",
+                        "label": label,
+                        "trade_index": idx + 1,
+                        "attempt": "maker",
+                        "ok": res.ok,
+                        "error": res.error,
+                        "posted": res.posted,
+                    }),
+                );
                 continue;
             }
         } else {
@@ -2089,6 +2213,21 @@ async fn execute_selected_trades(
                 idx + 1,
                 res.maker_amount,
                 res.taker_amount
+            );
+            journal_append(
+                project_root,
+                &serde_json::json!({
+                    "ts_utc": Utc::now().to_rfc3339(),
+                    "kind": "order_result",
+                    "label": label,
+                    "trade_index": idx + 1,
+                    "attempt": "maker",
+                    "ok": res.ok,
+                    "error": res.error,
+                    "posted": res.posted,
+                    "maker_amount": res.maker_amount,
+                    "taker_amount": res.taker_amount,
+                }),
             );
         }
 
@@ -2541,6 +2680,8 @@ fn project_root() -> Result<PathBuf> {
 #[tokio::main]
 async fn main() -> Result<()> {
     dotenvy::dotenv().ok();
+    // Optional local overrides written by auto-tuning scripts (kept out of git via .gitignore).
+    dotenvy::from_filename_override(".env.autotune").ok();
     tracing_subscriber::fmt()
         .with_ansi(false)
         .with_env_filter(tracing_subscriber::EnvFilter::from_default_env().add_directive("info".parse().unwrap()))

@@ -18,9 +18,11 @@ bot.log
 rust_bot.log
 *.log
 
+# Local research / caches
+local_data/
+
 # Rust build
 rust_bot/target/
 
 # OS
 .DS_Store
-
