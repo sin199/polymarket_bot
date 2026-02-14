@@ -112,7 +112,7 @@ impl BotConfig {
             .map(|s| s.trim().to_lowercase())
             .filter(|s| !s.is_empty())
             .collect();
-        let allow_btc_updown_5m = env_bool("ALLOW_BTC_UPDOWN_5M", true);
+        let allow_btc_updown_5m = env_bool("ALLOW_BTC_UPDOWN_5M", false);
         let btc_updown_5m_prefix = std::env::var("BTC_UPDOWN_5M_PREFIX")
             .unwrap_or_else(|_| "btc-updown-5m-".to_string());
         let btc_updown_5m_windows = env_usize("BTC_UPDOWN_5M_WINDOWS", 6).clamp(1, 288);
@@ -1347,6 +1347,9 @@ fn logistic_norm_cdf_approx(z: f64) -> f64 {
 }
 
 fn parse_btc5m_start_ts(cfg: &BotConfig, market_slug: &str) -> Option<i64> {
+    if !cfg.allow_btc_updown_5m {
+        return None;
+    }
     if !market_slug.starts_with(&cfg.btc_updown_5m_prefix) {
         return None;
     }

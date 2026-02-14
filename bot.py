@@ -6,11 +6,9 @@ import argparse
 import json
 import logging
 from pathlib import Path
-import re
 import time
-from typing import Dict, Optional, Set, Tuple
+from typing import Dict
 
-from polymarket_bot.binance_signal import BinanceRangeSignal
 from polymarket_bot.config import Settings, load_settings
 from polymarket_bot.market_data import GammaClient
 from polymarket_bot.notifier import TelegramNotifier
@@ -30,35 +28,26 @@ def _state_path(root: Path) -> Path:
     return root / "state.json"
 
 
-def _load_state(root: Path) -> Tuple[Dict[str, Position], Set[str], Optional[Dict[str, object]]]:
+def _load_state(root: Path) -> Dict[str, Position]:
     path = _state_path(root)
     if not path.exists():
-        return {}, set(), None
+        return {}
     payload = json.loads(path.read_text(encoding="utf-8"))
     out: Dict[str, Position] = {}
-    for token_id, row in payload.get("positions", {}).items():
-        out[token_id] = Position(**row)
-    traded = set(payload.get("traded_slugs", []))
-    auto = payload.get("auto_state")
-    if not isinstance(auto, dict):
-        auto = None
-    return out, traded, auto
+    raw_positions = payload.get("positions")
+    if isinstance(raw_positions, dict):
+        for token_id, row in raw_positions.items():
+            if isinstance(row, dict):
+                out[str(token_id)] = Position(**row)
+    return out
 
 
-def _save_state(
-    root: Path,
-    positions: Dict[str, Position],
-    traded_slugs: Set[str],
-    auto_state: Optional[Dict[str, object]],
-) -> None:
+def _save_state(root: Path, positions: Dict[str, Position]) -> None:
     path = _state_path(root)
     payload = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "positions": {k: asdict(v) for k, v in positions.items()},
-        "traded_slugs": sorted(traded_slugs),
     }
-    if auto_state:
-        payload["auto_state"] = auto_state
     path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
 
 
@@ -99,16 +88,14 @@ def run(root: Path, once: bool = False) -> None:
         max_open_positions=settings.max_open_positions,
     )
     trader = Trader(settings)
-    binance = BinanceRangeSignal(lookback=settings.binance_range_lookback)
 
-    positions, traded_slugs, auto_state = _load_state(root)
+    positions = _load_state(root)
     log = logging.getLogger("bot")
     non_tradable_notified: set[str] = set()
     low_fund_notified = False
-    no_market_notified = False
 
     notifier.send(
-        f"Polymarket bot started. mode={'DRY' if settings.dry_run else 'LIVE'} polls={settings.poll_seconds}s auto_btc_5m={settings.auto_btc_5m}"
+        f"Polymarket bot started. mode={'DRY' if settings.dry_run else 'LIVE'} polls={settings.poll_seconds}s markets={len(settings.markets)}"
     )
     if not settings.dry_run:
         c = trader.get_collateral_status()
@@ -127,222 +114,6 @@ def run(root: Path, once: bool = False) -> None:
 
     while True:
         try:
-            if settings.auto_btc_5m:
-                # If we have an active AUTO position, manage it first (stop-loss, take-profit, time-based exit)
-                if auto_state:
-                    slug = str(auto_state.get("slug") or "").strip()
-                    pos_token_id = str(auto_state.get("token_id") or "").strip()
-                    side = str(auto_state.get("side") or "").strip().upper()
-                    market_open_ts = int(auto_state.get("market_open_ts") or 0)
-                    entry_ts = int(auto_state.get("entry_ts") or 0)
-
-                    if not slug or not pos_token_id or not side:
-                        notifier.send("AUTO state malformed; clearing auto_state and continuing.")
-                        auto_state = None
-                        _save_state(root, positions, traded_slugs, auto_state)
-                        if once:
-                            break
-                        time.sleep(settings.poll_seconds)
-                        continue
-
-                    url = f"https://polymarket.com/event/{slug}"
-                    try:
-                        snap = gamma.fetch_market(url, side, fallback_name=slug)
-                    except Exception as exc:
-                        log.warning("auto manage: failed to fetch market slug=%s (%s)", slug, exc)
-                        notifier.send(f"AUTO manage: failed to fetch market slug={slug}: {exc}")
-                        if once:
-                            break
-                        time.sleep(settings.poll_seconds)
-                        continue
-
-                    pos = positions.get(pos_token_id)
-                    if not pos:
-                        notifier.send(f"AUTO state missing position token_id={pos_token_id}; clearing auto_state.")
-                        auto_state = None
-                        _save_state(root, positions, traded_slugs, auto_state)
-                        if once:
-                            break
-                        time.sleep(settings.poll_seconds)
-                        continue
-
-                    now_ts = int(time.time())
-                    latest_prices = {pos.token_id: snap.price}
-
-                    # Risk exits
-                    if settings.allow_stop_loss and risk.hit_stop_loss(pos, snap.price, settings.stop_loss_pct):
-                        res = trader.sell(snap, pos.shares)
-                        if res.ok:
-                            pnl = (res.avg_price - pos.avg_price) * pos.shares
-                            positions.pop(pos.token_id, None)
-                            traded_slugs.add(slug)
-                            notifier.send(
-                                f"AUTO STOP LOSS SELL\nslug={slug}\npx={res.avg_price:.4f} size={pos.shares:.4f} pnl={pnl:.4f}"
-                            )
-                            auto_state = None
-                            _save_state(root, positions, traded_slugs, auto_state)
-                            if once:
-                                break
-                            time.sleep(settings.poll_seconds)
-                            continue
-
-                    if risk.hit_take_profit(pos, snap.price, settings.take_profit_pct):
-                        res = trader.sell(snap, pos.shares)
-                        if res.ok:
-                            pnl = (res.avg_price - pos.avg_price) * pos.shares
-                            positions.pop(pos.token_id, None)
-                            traded_slugs.add(slug)
-                            notifier.send(
-                                f"AUTO TAKE PROFIT SELL\nslug={slug}\npx={res.avg_price:.4f} size={pos.shares:.4f} pnl={pnl:.4f}"
-                            )
-                            auto_state = None
-                            _save_state(root, positions, traded_slugs, auto_state)
-                            if once:
-                                break
-                            time.sleep(settings.poll_seconds)
-                            continue
-
-                    # Time-based exit to avoid holding through market close.
-                    # For btc-updown-5m slugs, we use the embedded unix timestamp when available.
-                    base_ts = market_open_ts or entry_ts
-                    if settings.auto_max_hold_seconds > 0 and base_ts > 0:
-                        if now_ts >= base_ts + settings.auto_max_hold_seconds:
-                            res = trader.sell(snap, pos.shares)
-                            if res.ok:
-                                pnl = (res.avg_price - pos.avg_price) * pos.shares
-                                positions.pop(pos.token_id, None)
-                                traded_slugs.add(slug)
-                                notifier.send(
-                                    f"AUTO TIME EXIT SELL\nslug={slug}\npx={res.avg_price:.4f} size={pos.shares:.4f} pnl={pnl:.4f}"
-                                )
-                                auto_state = None
-                                _save_state(root, positions, traded_slugs, auto_state)
-                                if once:
-                                    break
-                                time.sleep(settings.poll_seconds)
-                                continue
-
-                    # Persist heartbeat and wait for next cycle.
-                    _save_state(root, positions, traded_slugs, auto_state)
-                    log.info(
-                        "auto manage hold slug=%s side=%s px=%.4f shares=%.4f",
-                        slug,
-                        side,
-                        snap.price,
-                        pos.shares,
-                    )
-                    if once:
-                        break
-                    time.sleep(settings.poll_seconds)
-                    continue
-
-                try:
-                    latest_slug = gamma.fetch_latest_btc_updown_5m_slug()
-                    no_market_notified = False
-                except Exception as exc:
-                    log.warning("auto mode: no tradable btc-updown-5m market (%s)", exc)
-                    if not no_market_notified:
-                        notifier.send("AUTO mode: no tradable btc-updown-5m market right now; waiting next cycle.")
-                        no_market_notified = True
-                    if once:
-                        break
-                    time.sleep(settings.poll_seconds)
-                    continue
-                if latest_slug in traded_slugs:
-                    log.info("auto mode: already traded slug=%s", latest_slug)
-                    if once:
-                        break
-                    time.sleep(settings.poll_seconds)
-                    continue
-
-                sig = binance.get_direction()
-                target_side = "UP" if sig.direction == "UP" else "DOWN"
-                url = f"https://polymarket.com/event/{latest_slug}"
-
-                m = re.match(r"btc-updown-5m-(\d+)$", latest_slug)
-                market_open_ts = 0
-                if m and settings.open_entry_window_seconds > 0:
-                    market_open_ts = int(m.group(1))
-                    now_ts = int(time.time())
-                    if now_ts < market_open_ts:
-                        log.info("auto mode: market not open yet slug=%s", latest_slug)
-                        if once:
-                            break
-                        time.sleep(settings.poll_seconds)
-                        continue
-                    if now_ts > market_open_ts + settings.open_entry_window_seconds:
-                        traded_slugs.add(latest_slug)
-                        notifier.send(
-                            f"AUTO skip slug={latest_slug}: missed open window ({settings.open_entry_window_seconds}s)."
-                        )
-                        _save_state(root, positions, traded_slugs, auto_state)
-                        if once:
-                            break
-                        time.sleep(settings.poll_seconds)
-                        continue
-
-                snap = gamma.fetch_market(url, target_side, fallback_name=latest_slug)
-                if snap.closed or not snap.active or not snap.accepting_orders:
-                    log.warning(
-                        "auto mode market not tradable slug=%s active=%s closed=%s accepting=%s",
-                        snap.slug,
-                        snap.active,
-                        snap.closed,
-                        snap.accepting_orders,
-                    )
-                    if once:
-                        break
-                    time.sleep(settings.poll_seconds)
-                    continue
-
-                if not settings.dry_run:
-                    c = trader.get_collateral_status()
-                    if c.balance_usd < settings.max_order_usd or c.allowance_usd < settings.max_order_usd:
-                        if not low_fund_notified:
-                            notifier.send(
-                                "AUTO BUY skipped: insufficient collateral/allowance "
-                                f"(balance={c.balance_usd:.4f}, allowance={c.allowance_usd:.4f}, required>={settings.max_order_usd:.4f})"
-                            )
-                            low_fund_notified = True
-                        if once:
-                            break
-                        time.sleep(settings.poll_seconds)
-                        continue
-                    if low_fund_notified:
-                        notifier.send(
-                            f"Funds restored: balance={c.balance_usd:.4f}, allowance={c.allowance_usd:.4f}. AUTO BUY re-enabled."
-                        )
-                        low_fund_notified = False
-
-                eq = _equity(settings, positions, {snap.token_id: snap.price})
-                decision = risk.can_open(eq, len(positions))
-                if decision.allowed:
-                    res = trader.buy(snap, decision.order_usd)
-                    if res.ok:
-                        positions[snap.token_id] = _merge_position(
-                            positions.get(snap.token_id), snap.token_id, snap.side, res.avg_price, res.shares
-                        )
-                        auto_state = {
-                            "slug": latest_slug,
-                            "side": target_side,
-                            "token_id": snap.token_id,
-                            "market_open_ts": market_open_ts,
-                            "entry_ts": int(time.time()),
-                        }
-                        notifier.send(
-                            f"AUTO BUY {target_side}\n{snap.market_name}\nslug={latest_slug}\n"
-                            f"px={res.avg_price:.4f} usd={decision.order_usd:.4f} shares={res.shares:.4f}\n{sig.reason}"
-                        )
-                        log.info("auto buy placed slug=%s side=%s reason=%s", latest_slug, target_side, sig.reason)
-                else:
-                    log.warning("auto buy blocked by risk: %s", decision.reason)
-
-                _save_state(root, positions, traded_slugs, auto_state)
-                if once:
-                    break
-                time.sleep(settings.poll_seconds)
-                continue
-
             latest_prices: Dict[str, float] = {}
             for market in settings.markets:
                 snap = gamma.fetch_market(market.url, market.side, market.name)
@@ -437,7 +208,7 @@ def run(root: Path, once: bool = False) -> None:
                             f"SELL\n{snap.market_name}\npx={res.avg_price:.4f} size={pos.shares:.4f} pnl={pnl:.4f}\n{sig.reason}"
                         )
 
-            _save_state(root, positions, traded_slugs, auto_state)
+            _save_state(root, positions)
             if once:
                 break
             time.sleep(settings.poll_seconds)

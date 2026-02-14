@@ -2,8 +2,6 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 import json
-import re
-import time
 from typing import Any, Dict, List
 from urllib.parse import urlparse
 
@@ -120,42 +118,3 @@ class GammaClient:
             closed=bool(row.get("closed", False)),
             accepting_orders=bool(row.get("acceptingOrders", False)),
         )
-
-    def fetch_latest_btc_updown_5m_slug(self) -> str:
-        # 5m market slugs encode a unix timestamp. Probe around "now" directly.
-        now = int(time.time())
-        base = (now // 300) * 300
-        candidates = [base + i * 300 for i in range(-6, 7)]
-
-        best_open_slug = ""
-        best_open_ts = -1
-        next_slug = ""
-        next_ts = 1 << 60
-        for ts in candidates:
-            slug = f"btc-updown-5m-{ts}"
-            resp = requests.get(
-                "https://gamma-api.polymarket.com/markets",
-                params={"slug": slug},
-                timeout=self._timeout,
-            )
-            resp.raise_for_status()
-            rows = resp.json()
-            if not rows:
-                continue
-            row = rows[0]
-            if not row.get("acceptingOrders", False):
-                continue
-            if row.get("closed", False):
-                continue
-            if ts <= now and ts > best_open_ts:
-                best_open_ts = ts
-                best_open_slug = slug
-            elif ts > now and ts < next_ts:
-                next_ts = ts
-                next_slug = slug
-
-        if best_open_slug:
-            return best_open_slug
-        if next_slug:
-            return next_slug
-        raise ValueError("No tradable btc-updown-5m market found")

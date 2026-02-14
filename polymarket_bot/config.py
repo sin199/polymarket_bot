@@ -42,10 +42,6 @@ class Settings:
     meanrev_lookback: int
     meanrev_z_threshold: float
     min_edge: float
-    auto_btc_5m: bool
-    binance_range_lookback: int
-    open_entry_window_seconds: int
-    auto_max_hold_seconds: int
 
     telegram_bot_token: str
     telegram_chat_id: str
@@ -94,10 +90,6 @@ def load_settings(project_root: Path) -> Settings:
         meanrev_lookback=int(os.getenv("MEANREV_LOOKBACK", "20")),
         meanrev_z_threshold=float(os.getenv("MEANREV_Z_THRESHOLD", "1.2")),
         min_edge=float(os.getenv("MIN_EDGE", "0.015")),
-        auto_btc_5m=_env_bool("AUTO_BTC_5M", True),
-        binance_range_lookback=int(os.getenv("BINANCE_RANGE_LOOKBACK", "20")),
-        open_entry_window_seconds=int(os.getenv("OPEN_ENTRY_WINDOW_SECONDS", "120")),
-        auto_max_hold_seconds=int(os.getenv("AUTO_MAX_HOLD_SECONDS", "240")),
         telegram_bot_token=os.getenv("TELEGRAM_BOT_TOKEN", "").strip(),
         telegram_chat_id=os.getenv("TELEGRAM_CHAT_ID", "").strip(),
         markets=markets,
@@ -108,7 +100,7 @@ def load_settings(project_root: Path) -> Settings:
 
     if not settings.dry_run and not settings.polymarket_private_key:
         raise ValueError("POLYMARKET_PRIVATE_KEY is required when DRY_RUN=false")
-    if not settings.auto_btc_5m and not settings.markets:
+    if not settings.markets:
         raise ValueError("No enabled markets in config.yaml")
 
     return settings
