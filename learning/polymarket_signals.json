@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-02-19",
-  "generated_at_utc": "2026-02-19T04:24:33.276729+00:00",
+  "date": "2026-02-20",
+  "generated_at_utc": "2026-02-20T04:19:54.806971+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,5 +9,118 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": []
+  "signals": [
+    {
+      "token_id": "20451944447577875889695314888786861914178280183565267699671533375745589925341",
+      "market_slug": "will-united-states-win-the-mens-ice-hockey-gold-medal-at-the-2026-winter-olympics",
+      "question": "Will United States win the Men's Ice Hockey gold medal at the 2026 Winter Olympics?",
+      "outcome": "No",
+      "price": 0.56,
+      "fair": 0.659286,
+      "edge": 0.099286,
+      "z": -1.5314,
+      "liquidity": 176356.551,
+      "volume24h": 87757.262232,
+      "tag_slugs": [
+        "sports",
+        "olympics",
+        "hockey",
+        "winter-games"
+      ],
+      "end_date": "2026-02-22T00:00:00Z"
+    },
+    {
+      "token_id": "35557505468942422215419202181286909041351037263532118361009530538680475882313",
+      "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
+      "question": "Will Manchester City win the 2025\u201326 English Premier League?",
+      "outcome": "No",
+      "price": 0.605,
+      "fair": 0.683571,
+      "edge": 0.078571,
+      "z": -1.5567,
+      "liquidity": 291150.967,
+      "volume24h": 731625.156011,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "epl"
+      ],
+      "end_date": "2026-05-27T00:00:00Z"
+    },
+    {
+      "token_id": "71634047218945647363395171891674404459556716906851450020664198669471161667814",
+      "market_slug": "will-arsenal-win-the-202526-english-premier-league",
+      "question": "Will Arsenal win the 2025\u201326 English Premier League?",
+      "outcome": "Yes",
+      "price": 0.585,
+      "fair": 0.652143,
+      "edge": 0.067143,
+      "z": -1.4598,
+      "liquidity": 340103.8416,
+      "volume24h": 219789.254713,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "epl"
+      ],
+      "end_date": "2026-05-27T00:00:00Z"
+    },
+    {
+      "token_id": "88928613609571999516722032493167167478639979186333413756961110063095984150168",
+      "market_slug": "will-canada-win-the-mens-ice-hockey-gold-medal-at-the-2026-winter-olympics",
+      "question": "Will Canada win the Men's Ice Hockey gold medal at the 2026 Winter Olympics?",
+      "outcome": "Yes",
+      "price": 0.475,
+      "fair": 0.522143,
+      "edge": 0.047143,
+      "z": -1.4499,
+      "liquidity": 220404.5281,
+      "volume24h": 118578.963029,
+      "tag_slugs": [
+        "sports",
+        "olympics",
+        "hockey",
+        "winter-games"
+      ],
+      "end_date": "2026-02-22T00:00:00Z"
+    },
+    {
+      "token_id": "107302425155378894910136485915807504436516647414953576160717018829314861130331",
+      "market_slug": "will-lewis-hamilton-be-the-2026-f1-drivers-champion",
+      "question": "Will Lewis Hamilton be the 2026 F1 Drivers' Champion?",
+      "outcome": "No",
+      "price": 0.896,
+      "fair": 0.934071,
+      "edge": 0.038071,
+      "z": -1.9438,
+      "liquidity": 31855.54944,
+      "volume24h": 35096.650775,
+      "tag_slugs": [
+        "sports",
+        "formula1",
+        "f1"
+      ],
+      "end_date": "2026-12-06T00:00:00Z"
+    },
+    {
+      "token_id": "23637695676589567801908162966008599210388633138867275717354437429702726087534",
+      "market_slug": "will-cade-cunningham-win-the-20252026-nba-mvp",
+      "question": "Will Cade Cunningham win the 2025\u20132026 NBA MVP?",
+      "outcome": "No",
+      "price": 0.9065,
+      "fair": 0.943929,
+      "edge": 0.037429,
+      "z": -2.1858,
+      "liquidity": 28562.51931,
+      "volume24h": 40729.67839,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "mvp",
+        "awards",
+        "hide-from-new"
+      ],
+      "end_date": "2026-06-10T00:00:00Z"
+    }
+  ]
 }

@@ -1,69 +1,69 @@
 # Polymarket Filtered Markets (for Signals/Backtest)
 
-- Tokens: `1098`
-- Markets: `549`
+- Tokens: `1156`
+- Markets: `578`
 
 ## Top Tokens (by score)
 
 | # | Market | Outcome | Price | Vol24h | Liquidity | Tags | End |
 |---:|---|---|---:|---:|---:|---|---|
-| 1 | Will West Ham win the 2025–26 English Premier League? (`will-west-ham-win-the-202526-english-premier-league`) | `Yes` | 0.0005 | 942841.30 | 2166463.68 | `sports, soccer, epl` | `2026-05-27T00:00:00Z` |
-| 2 | Will West Ham win the 2025–26 English Premier League? (`will-west-ham-win-the-202526-english-premier-league`) | `No` | 0.9995 | 942841.30 | 2166463.68 | `sports, soccer, epl` | `2026-05-27T00:00:00Z` |
-| 3 | Will Haiti win the 2026 FIFA World Cup? (`will-haiti-win-the-2026-fifa-world-cup`) | `Yes` | 0.0025 | 956098.52 | 1152644.10 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 4 | Will Haiti win the 2026 FIFA World Cup? (`will-haiti-win-the-2026-fifa-world-cup`) | `No` | 0.9975 | 956098.52 | 1152644.10 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 5 | Will Giannis Antetokounmpo win the 2025–2026 NBA MVP? (`will-giannis-antetokounmpo-win-the-20252026-nba-mvp`) | `Yes` | 0.0005 | 1088123.10 | 129457.06 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 6 | Will Giannis Antetokounmpo win the 2025–2026 NBA MVP? (`will-giannis-antetokounmpo-win-the-20252026-nba-mvp`) | `No` | 0.9995 | 1088123.10 | 129457.06 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 7 | Will Jalen Brunson win the 2025–2026 NBA MVP? (`will-jalen-brunson-win-the-20252026-nba-mvp`) | `Yes` | 0.0005 | 1088123.10 | 86886.90 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 8 | Will Jalen Brunson win the 2025–2026 NBA MVP? (`will-jalen-brunson-win-the-20252026-nba-mvp`) | `No` | 0.9995 | 1088123.10 | 86886.90 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 9 | Will Stephen Curry win the 2025–2026 NBA MVP? (`will-stephen-curry-win-the-20252026-nba-mvp`) | `Yes` | 0.0005 | 1088123.10 | 80334.58 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 10 | Will Stephen Curry win the 2025–2026 NBA MVP? (`will-stephen-curry-win-the-20252026-nba-mvp`) | `No` | 0.9995 | 1088123.10 | 80334.58 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 11 | Will Olympiakos win the 2025–26 Champions League? (`will-olympiakos-win-the-202526-champions-league`) | `Yes` | 0.0015 | 489788.31 | 686097.68 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
-| 12 | Will Olympiakos win the 2025–26 Champions League? (`will-olympiakos-win-the-202526-champions-league`) | `No` | 0.9985 | 489788.31 | 686097.68 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
-| 13 | Will Qatar win the 2026 FIFA World Cup? (`will-qatar-win-the-2026-fifa-world-cup`) | `Yes` | 0.0015 | 344448.18 | 1080632.91 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 14 | Will Qatar win the 2026 FIFA World Cup? (`will-qatar-win-the-2026-fifa-world-cup`) | `No` | 0.9985 | 344448.18 | 1080632.91 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 15 | Will Paolo Banchero win the 2025–2026 NBA MVP? (`will-paolo-banchero-win-the-20252026-nba-mvp`) | `Yes` | 0.0005 | 1088123.10 | 39749.26 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 16 | Will Paolo Banchero win the 2025–2026 NBA MVP? (`will-paolo-banchero-win-the-20252026-nba-mvp`) | `No` | 0.9995 | 1088123.10 | 39749.26 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 17 | Will Inter win the 2025–26 Champions League? (`will-inter-win-the-202526-champions-league`) | `Yes` | 0.0175 | 681359.76 | 140824.56 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
-| 18 | Will Inter win the 2025–26 Champions League? (`will-inter-win-the-202526-champions-league`) | `No` | 0.9825 | 681359.76 | 140824.56 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
-| 19 | Will Anthony Davis win the 2025–2026 NBA MVP? (`will-anthony-davis-win-the-20252026-nba-mvp`) | `Yes` | 0.0005 | 1088123.10 | 29320.52 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 20 | Will Anthony Davis win the 2025–2026 NBA MVP? (`will-anthony-davis-win-the-20252026-nba-mvp`) | `No` | 0.9995 | 1088123.10 | 29320.52 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 21 | Will Japan win the 2026 FIFA World Cup? (`will-japan-win-the-2026-fifa-world-cup-112`) | `Yes` | 0.0155 | 485994.78 | 253808.63 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 22 | Will Japan win the 2026 FIFA World Cup? (`will-japan-win-the-2026-fifa-world-cup-112`) | `No` | 0.9845 | 485994.78 | 253808.63 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 23 | Will the Colorado Avalanche win the 2026 NHL Stanley Cup? (`will-the-colorado-avalanche-win-the-2026-nhl-stanley-cup`) | `Yes` | 0.2205 | 597664.34 | 102675.47 | `sports, hockey, nhl, stanley-cup` | `2026-06-30T00:00:00Z` |
-| 24 | Will the Colorado Avalanche win the 2026 NHL Stanley Cup? (`will-the-colorado-avalanche-win-the-2026-nhl-stanley-cup`) | `No` | 0.7795 | 597664.34 | 102675.47 | `sports, hockey, nhl, stanley-cup` | `2026-06-30T00:00:00Z` |
-| 25 | Will Tottenham win the 2025–26 Champions League? (`will-tottenham-win-the-202526-champions-league`) | `Yes` | 0.0240 | 333748.71 | 367876.39 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
-| 26 | Will Tottenham win the 2025–26 Champions League? (`will-tottenham-win-the-202526-champions-league`) | `No` | 0.9760 | 333748.71 | 367876.39 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
-| 27 | Will Rennes win the 2025–26 French Ligue 1? (`will-rennes-win-the-202526-french-ligue-1`) | `Yes` | 0.0005 | 830812.77 | 25819.74 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 28 | Will Rennes win the 2025–26 French Ligue 1? (`will-rennes-win-the-202526-french-ligue-1`) | `No` | 0.9995 | 830812.77 | 25819.74 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 29 | Will Paris FC win the 2025–26 French Ligue 1? (`will-paris-fc-win-the-202526-french-ligue-1`) | `Yes` | 0.0005 | 830812.77 | 25660.93 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 30 | Will Paris FC win the 2025–26 French Ligue 1? (`will-paris-fc-win-the-202526-french-ligue-1`) | `No` | 0.9995 | 830812.77 | 25660.93 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 31 | Will Lille win the 2025–26 French Ligue 1? (`will-lille-win-the-202526-french-ligue-1`) | `Yes` | 0.0005 | 830812.77 | 25575.44 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 32 | Will Lille win the 2025–26 French Ligue 1? (`will-lille-win-the-202526-french-ligue-1`) | `No` | 0.9995 | 830812.77 | 25575.44 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 33 | Will Canada win the Men's Ice Hockey gold medal at the 2026 Winter Olympics? (`will-canada-win-the-mens-ice-hockey-gold-medal-at-the-2026-winter-olympics`) | `Yes` | 0.4850 | 445211.51 | 141115.79 | `sports, olympics, hockey, winter-olympics` | `2026-02-22T00:00:00Z` |
-| 34 | Will Canada win the Men's Ice Hockey gold medal at the 2026 Winter Olympics? (`will-canada-win-the-mens-ice-hockey-gold-medal-at-the-2026-winter-olympics`) | `No` | 0.5150 | 445211.51 | 141115.79 | `sports, olympics, hockey, winter-olympics` | `2026-02-22T00:00:00Z` |
-| 35 | Will Lorient win the 2025–26 French Ligue 1? (`will-lorient-win-the-202526-french-ligue-1`) | `Yes` | 0.0005 | 830812.77 | 24066.28 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 36 | Will Lorient win the 2025–26 French Ligue 1? (`will-lorient-win-the-202526-french-ligue-1`) | `No` | 0.9995 | 830812.77 | 24066.28 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 37 | Will Nice win the 2025–26 French Ligue 1? (`will-nice-win-the-202526-french-ligue-1`) | `Yes` | 0.0005 | 830812.77 | 21268.05 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 38 | Will Nice win the 2025–26 French Ligue 1? (`will-nice-win-the-202526-french-ligue-1`) | `No` | 0.9995 | 830812.77 | 21268.05 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 39 | Will Luka Doncic win the 2025–2026 NBA MVP? (`will-luka-doncic-win-the-20252026-nba-mvp`) | `Yes` | 0.0380 | 549615.46 | 66942.95 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 40 | Will Luka Doncic win the 2025–2026 NBA MVP? (`will-luka-doncic-win-the-20252026-nba-mvp`) | `No` | 0.9620 | 549615.46 | 66942.95 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 41 | Will Monaco win the 2025–26 French Ligue 1? (`will-monaco-win-the-202526-french-ligue-1`) | `Yes` | 0.0005 | 830812.77 | 19987.72 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 42 | Will Monaco win the 2025–26 French Ligue 1? (`will-monaco-win-the-202526-french-ligue-1`) | `No` | 0.9995 | 830812.77 | 19987.72 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 43 | Will Auxerre win the 2025–26 French Ligue 1? (`will-auxerre-win-the-202526-french-ligue-1`) | `Yes` | 0.0005 | 830812.77 | 19696.52 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 44 | Will Auxerre win the 2025–26 French Ligue 1? (`will-auxerre-win-the-202526-french-ligue-1`) | `No` | 0.9995 | 830812.77 | 19696.52 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 45 | Will Brest win the 2025–26 French Ligue 1? (`will-brest-win-the-202526-french-ligue-1`) | `Yes` | 0.0005 | 830812.77 | 19040.11 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 46 | Will Brest win the 2025–26 French Ligue 1? (`will-brest-win-the-202526-french-ligue-1`) | `No` | 0.9995 | 830812.77 | 19040.11 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 47 | Will Davis Thompson win the 2026 Masters tournament? (`will-davis-thompson-win-the-2026-masters-tournament`) | `Yes` | 0.0010 | 1306587.49 | 5355.91 | `sports, golf, pga-tour, the-masters` | `2026-04-13T00:00:00Z` |
-| 48 | Will Davis Thompson win the 2026 Masters tournament? (`will-davis-thompson-win-the-2026-masters-tournament`) | `No` | 0.9990 | 1306587.49 | 5355.91 | `sports, golf, pga-tour, the-masters` | `2026-04-13T00:00:00Z` |
-| 49 | Will Lens win the 2025–26 French Ligue 1? (`will-lens-win-the-202526-french-ligue-1`) | `Yes` | 0.1485 | 821999.15 | 19391.35 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 50 | Will Lens win the 2025–26 French Ligue 1? (`will-lens-win-the-202526-french-ligue-1`) | `No` | 0.8515 | 821999.15 | 19391.35 | `sports, soccer, ligue-1` | `2026-05-30T00:00:00Z` |
-| 51 | Arkansas Razorbacks vs. Alabama Crimson Tide (`cbb-ark-ala-2026-02-18`) | `Arkansas Razorbacks` | 0.0005 | 178733.29 | 1167409.90 | `ncaa, games, ncaa-basketball, sports` | `2026-02-19T00:00:00Z` |
-| 52 | Arkansas Razorbacks vs. Alabama Crimson Tide (`cbb-ark-ala-2026-02-18`) | `Alabama Crimson Tide` | 0.9995 | 178733.29 | 1167409.90 | `ncaa, games, ncaa-basketball, sports` | `2026-02-19T00:00:00Z` |
-| 53 | Will Monaco win the 2025–26 Champions League? (`will-monaco-win-the-202526-champions-league`) | `Yes` | 0.0035 | 243438.80 | 450801.84 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
-| 54 | Will Monaco win the 2025–26 Champions League? (`will-monaco-win-the-202526-champions-league`) | `No` | 0.9965 | 243438.80 | 450801.84 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
-| 55 | Will England win the 2026 FIFA World Cup? (`will-england-win-the-2026-fifa-world-cup-937`) | `Yes` | 0.1360 | 220529.34 | 533421.94 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 56 | Will England win the 2026 FIFA World Cup? (`will-england-win-the-2026-fifa-world-cup-937`) | `No` | 0.8640 | 220529.34 | 533421.94 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 57 | Will the Sacramento Kings win the NBA Western Conference Finals? (`will-the-sacramento-kings-win-the-nba-western-conference-finals`) | `Yes` | 0.0005 | 419310.78 | 73644.34 | `sports, nba, hide-from-new` | `2026-06-16T00:00:00Z` |
-| 58 | Will the Sacramento Kings win the NBA Western Conference Finals? (`will-the-sacramento-kings-win-the-nba-western-conference-finals`) | `No` | 0.9995 | 419310.78 | 73644.34 | `sports, nba, hide-from-new` | `2026-06-16T00:00:00Z` |
-| 59 | Will Saudi Arabia win the 2026 FIFA World Cup? (`will-saudi-arabia-win-the-2026-fifa-world-cup`) | `Yes` | 0.0015 | 163487.67 | 1027468.95 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 60 | Will Saudi Arabia win the 2026 FIFA World Cup? (`will-saudi-arabia-win-the-2026-fifa-world-cup`) | `No` | 0.9985 | 163487.67 | 1027468.95 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 1 | Rockets vs. Hornets (`nba-hou-cha-2026-02-19`) | `Rockets` | 0.9995 | 1631748.70 | 822185.98 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 2 | Rockets vs. Hornets (`nba-hou-cha-2026-02-19`) | `Hornets` | 0.0005 | 1631748.70 | 822185.98 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 3 | Suns vs. Spurs (`nba-phx-sas-2026-02-19`) | `Suns` | 0.0005 | 1431236.74 | 501397.89 | `sports, nba, games, basketball` | `2026-02-20T01:30:00Z` |
+| 4 | Suns vs. Spurs (`nba-phx-sas-2026-02-19`) | `Spurs` | 0.9995 | 1431236.74 | 501397.89 | `sports, nba, games, basketball` | `2026-02-20T01:30:00Z` |
+| 5 | Pistons vs. Knicks (`nba-det-nyk-2026-02-19`) | `Pistons` | 0.9995 | 1340619.41 | 588410.97 | `sports, nba, games, basketball` | `2026-02-20T00:30:00Z` |
+| 6 | Pistons vs. Knicks (`nba-det-nyk-2026-02-19`) | `Knicks` | 0.0005 | 1340619.41 | 588410.97 | `sports, nba, games, basketball` | `2026-02-20T00:30:00Z` |
+| 7 | Hawks vs. 76ers (`nba-atl-phi-2026-02-19`) | `Hawks` | 0.9995 | 1330850.01 | 361019.98 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 8 | Hawks vs. 76ers (`nba-atl-phi-2026-02-19`) | `76ers` | 0.0005 | 1330850.01 | 361019.98 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 9 | Nets vs. Cavaliers (`nba-bkn-cle-2026-02-19`) | `Nets` | 0.0005 | 1117300.88 | 408853.92 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 10 | Nets vs. Cavaliers (`nba-bkn-cle-2026-02-19`) | `Cavaliers` | 0.9995 | 1117300.88 | 408853.92 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 11 | Will Tottenham win the 2025–26 Champions League? (`will-tottenham-win-the-202526-champions-league`) | `Yes` | 0.0245 | 1055835.15 | 362966.68 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
+| 12 | Will Tottenham win the 2025–26 Champions League? (`will-tottenham-win-the-202526-champions-league`) | `No` | 0.9755 | 1055835.15 | 362966.68 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
+| 13 | Brandon Miller: Assists O/U 3.5 (`nba-hou-cha-2026-02-19-assists-brandon-miller-3pt5`) | `Yes` | 0.9995 | 2666026.46 | 21545.32 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 14 | Brandon Miller: Assists O/U 3.5 (`nba-hou-cha-2026-02-19-assists-brandon-miller-3pt5`) | `No` | 0.0005 | 2666026.46 | 21545.32 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 15 | LaMelo Ball: Rebounds O/U 4.5 (`nba-hou-cha-2026-02-19-rebounds-lamelo-ball-4pt5`) | `Yes` | 0.9995 | 2666026.46 | 11691.57 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 16 | LaMelo Ball: Rebounds O/U 4.5 (`nba-hou-cha-2026-02-19-rebounds-lamelo-ball-4pt5`) | `No` | 0.0005 | 2666026.46 | 11691.57 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 17 | Grant Williams: Rebounds O/U 5.5 (`nba-hou-cha-2026-02-19-rebounds-grant-williams-5pt5`) | `Yes` | 0.9995 | 2666026.46 | 11635.79 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 18 | Grant Williams: Rebounds O/U 5.5 (`nba-hou-cha-2026-02-19-rebounds-grant-williams-5pt5`) | `No` | 0.0005 | 2666026.46 | 11635.79 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 19 | Tari Eason: Points O/U 11.5 (`nba-hou-cha-2026-02-19-points-tari-eason-11pt5`) | `Yes` | 0.0005 | 2666026.46 | 11593.63 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 20 | Tari Eason: Points O/U 11.5 (`nba-hou-cha-2026-02-19-points-tari-eason-11pt5`) | `No` | 0.9995 | 2666026.46 | 11593.63 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 21 | Amen Thompson: Assists O/U 4.5 (`nba-hou-cha-2026-02-19-assists-amen-thompson-4pt5`) | `Yes` | 0.0005 | 2666026.46 | 11552.77 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 22 | Amen Thompson: Assists O/U 4.5 (`nba-hou-cha-2026-02-19-assists-amen-thompson-4pt5`) | `No` | 0.9995 | 2666026.46 | 11552.77 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 23 | Tari Eason: Rebounds O/U 5.5 (`nba-hou-cha-2026-02-19-rebounds-tari-eason-5pt5`) | `Yes` | 0.0005 | 2666026.46 | 11547.14 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 24 | Tari Eason: Rebounds O/U 5.5 (`nba-hou-cha-2026-02-19-rebounds-tari-eason-5pt5`) | `No` | 0.9995 | 2666026.46 | 11547.14 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 25 | Grant Williams: Assists O/U 2.5 (`nba-hou-cha-2026-02-19-assists-grant-williams-2pt5`) | `Yes` | 0.0005 | 2666026.46 | 11538.14 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 26 | Grant Williams: Assists O/U 2.5 (`nba-hou-cha-2026-02-19-assists-grant-williams-2pt5`) | `No` | 0.9995 | 2666026.46 | 11538.14 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 27 | Ryan Kalkbrenner: Rebounds O/U 6.5 (`nba-hou-cha-2026-02-19-rebounds-ryan-kalkbrenner-6pt5`) | `Yes` | 0.0005 | 2666026.46 | 11526.51 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 28 | Ryan Kalkbrenner: Rebounds O/U 6.5 (`nba-hou-cha-2026-02-19-rebounds-ryan-kalkbrenner-6pt5`) | `No` | 0.9995 | 2666026.46 | 11526.51 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 29 | Will Giannis Antetokounmpo win the 2025–2026 NBA MVP? (`will-giannis-antetokounmpo-win-the-20252026-nba-mvp`) | `Yes` | 0.0005 | 1079799.24 | 130137.09 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
+| 30 | Will Giannis Antetokounmpo win the 2025–2026 NBA MVP? (`will-giannis-antetokounmpo-win-the-20252026-nba-mvp`) | `No` | 0.9995 | 1079799.24 | 130137.09 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
+| 31 | Amen Thompson: Assists O/U 5.5 (`nba-hou-cha-2026-02-19-assists-amen-thompson-5pt5`) | `Yes` | 0.0005 | 2666026.46 | 9550.60 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 32 | Amen Thompson: Assists O/U 5.5 (`nba-hou-cha-2026-02-19-assists-amen-thompson-5pt5`) | `No` | 0.9995 | 2666026.46 | 9550.60 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 33 | Kon Knueppel: Rebounds O/U 5.5 (`nba-hou-cha-2026-02-19-rebounds-kon-knueppel-5pt5`) | `Yes` | 0.0005 | 2666026.46 | 8920.43 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 34 | Kon Knueppel: Rebounds O/U 5.5 (`nba-hou-cha-2026-02-19-rebounds-kon-knueppel-5pt5`) | `No` | 0.9995 | 2666026.46 | 8920.43 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 35 | Will Manchester City win the 2025–26 English Premier League? (`will-manchester-city-win-the-202526-english-premier-league`) | `Yes` | 0.3950 | 731625.16 | 291150.97 | `sports, soccer, epl` | `2026-05-27T00:00:00Z` |
+| 36 | Will Manchester City win the 2025–26 English Premier League? (`will-manchester-city-win-the-202526-english-premier-league`) | `No` | 0.6050 | 731625.16 | 291150.97 | `sports, soccer, epl` | `2026-05-27T00:00:00Z` |
+| 37 | Will the Colorado Avalanche win the 2026 NHL Stanley Cup? (`will-the-colorado-avalanche-win-the-2026-nhl-stanley-cup`) | `Yes` | 0.2290 | 1052198.33 | 100080.50 | `sports, hockey, nhl, stanley-cup` | `2026-06-30T00:00:00Z` |
+| 38 | Will the Colorado Avalanche win the 2026 NHL Stanley Cup? (`will-the-colorado-avalanche-win-the-2026-nhl-stanley-cup`) | `No` | 0.7710 | 1052198.33 | 100080.50 | `sports, hockey, nhl, stanley-cup` | `2026-06-30T00:00:00Z` |
+| 39 | Raptors vs. Bulls (`nba-tor-chi-2026-02-19`) | `Raptors` | 0.9995 | 565443.29 | 567059.43 | `sports, nba, games, basketball` | `2026-02-20T01:00:00Z` |
+| 40 | Raptors vs. Bulls (`nba-tor-chi-2026-02-19`) | `Bulls` | 0.0005 | 565443.29 | 567059.43 | `sports, nba, games, basketball` | `2026-02-20T01:00:00Z` |
+| 41 | Onyeka Okongwu: Points O/U 14.5 (`nba-atl-phi-2026-02-19-points-onyeka-okongwu-14pt5`) | `Yes` | 0.0005 | 2232314.91 | 11687.70 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 42 | Onyeka Okongwu: Points O/U 14.5 (`nba-atl-phi-2026-02-19-points-onyeka-okongwu-14pt5`) | `No` | 0.9995 | 2232314.91 | 11687.70 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 43 | Nickeil Alexander-Walker: Points O/U 18.5 (`nba-atl-phi-2026-02-19-points-nickeil-alexander-walker-18pt5`) | `Yes` | 0.0005 | 2232314.91 | 11652.90 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 44 | Nickeil Alexander-Walker: Points O/U 18.5 (`nba-atl-phi-2026-02-19-points-nickeil-alexander-walker-18pt5`) | `No` | 0.9995 | 2232314.91 | 11652.90 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 45 | Quentin Grimes: Assists O/U 2.5 (`nba-atl-phi-2026-02-19-assists-quentin-grimes-2pt5`) | `Yes` | 0.0005 | 2232314.91 | 11630.08 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 46 | Quentin Grimes: Assists O/U 2.5 (`nba-atl-phi-2026-02-19-assists-quentin-grimes-2pt5`) | `No` | 0.9995 | 2232314.91 | 11630.08 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 47 | Quentin Grimes: Assists O/U 3.5 (`nba-atl-phi-2026-02-19-assists-quentin-grimes-3pt5`) | `Yes` | 0.0005 | 2232314.91 | 11613.01 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 48 | Quentin Grimes: Assists O/U 3.5 (`nba-atl-phi-2026-02-19-assists-quentin-grimes-3pt5`) | `No` | 0.9995 | 2232314.91 | 11613.01 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 49 | Quentin Grimes: Points O/U 9.5 (`nba-atl-phi-2026-02-19-points-quentin-grimes-9pt5`) | `Yes` | 0.9995 | 2232314.91 | 11483.75 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 50 | Quentin Grimes: Points O/U 9.5 (`nba-atl-phi-2026-02-19-points-quentin-grimes-9pt5`) | `No` | 0.0005 | 2232314.91 | 11483.75 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 51 | Dyson Daniels: Points O/U 10.5 (`nba-atl-phi-2026-02-19-points-dyson-daniels-10pt5`) | `Yes` | 0.9995 | 2232314.91 | 11449.48 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 52 | Dyson Daniels: Points O/U 10.5 (`nba-atl-phi-2026-02-19-points-dyson-daniels-10pt5`) | `No` | 0.0005 | 2232314.91 | 11449.48 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 53 | CJ McCollum: Points O/U 16.5 (`nba-atl-phi-2026-02-19-points-cj-mccollum-16pt5`) | `Yes` | 0.9995 | 2232314.91 | 11445.46 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 54 | CJ McCollum: Points O/U 16.5 (`nba-atl-phi-2026-02-19-points-cj-mccollum-16pt5`) | `No` | 0.0005 | 2232314.91 | 11445.46 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 55 | VJ Edgecombe: Points O/U 14.5 (`nba-atl-phi-2026-02-19-points-vj-edgecombe-14pt5`) | `Yes` | 0.9995 | 2232314.91 | 11335.13 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 56 | VJ Edgecombe: Points O/U 14.5 (`nba-atl-phi-2026-02-19-points-vj-edgecombe-14pt5`) | `No` | 0.0005 | 2232314.91 | 11335.13 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 57 | CJ McCollum: Assists O/U 3.5 (`nba-atl-phi-2026-02-19-assists-cj-mccollum-3pt5`) | `Yes` | 0.9995 | 2232314.91 | 11300.15 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 58 | CJ McCollum: Assists O/U 3.5 (`nba-atl-phi-2026-02-19-assists-cj-mccollum-3pt5`) | `No` | 0.0005 | 2232314.91 | 11300.15 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 59 | Dominick Barlow: Rebounds O/U 5.5 (`nba-atl-phi-2026-02-19-rebounds-dominick-barlow-5pt5`) | `Yes` | 0.0005 | 2232314.91 | 11256.94 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 60 | Dominick Barlow: Rebounds O/U 5.5 (`nba-atl-phi-2026-02-19-rebounds-dominick-barlow-5pt5`) | `No` | 0.9995 | 2232314.91 | 11256.94 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
