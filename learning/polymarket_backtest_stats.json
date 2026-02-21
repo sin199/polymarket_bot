@@ -1,4 +1,38 @@
 {
-  "ok": false,
-  "error": "insufficient_history"
+  "ok": true,
+  "generated_at_utc": "2026-02-21T04:10:12.695843+00:00",
+  "params": {
+    "lookback_days": 7,
+    "edge_threshold": 0.03,
+    "min_liquidity": 50.0,
+    "min_volume24h": 50.0,
+    "top_k_per_day": 5
+  },
+  "period": {
+    "days_total": 9,
+    "start": "2026-02-14",
+    "end": "2026-02-21"
+  },
+  "trades": {
+    "count": 5,
+    "wins": 0,
+    "losses": 5,
+    "win_rate": 0.0,
+    "avg_return": 0.0,
+    "median_return": 0.0,
+    "skipped_no_exit": 0
+  },
+  "equity": {
+    "start": 1.0,
+    "end": 1.0,
+    "max_drawdown": 0.0
+  },
+  "best_day": {
+    "date": "2026-02-21",
+    "return": 0.0
+  },
+  "worst_day": {
+    "date": "2026-02-21",
+    "return": 0.0
+  }
 }

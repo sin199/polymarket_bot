@@ -1,69 +1,69 @@
 # Polymarket Filtered Markets (for Signals/Backtest)
 
-- Tokens: `1156`
-- Markets: `578`
+- Tokens: `1038`
+- Markets: `519`
 
 ## Top Tokens (by score)
 
 | # | Market | Outcome | Price | Vol24h | Liquidity | Tags | End |
 |---:|---|---|---:|---:|---:|---|---|
-| 1 | Rockets vs. Hornets (`nba-hou-cha-2026-02-19`) | `Rockets` | 0.9995 | 1631748.70 | 822185.98 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 2 | Rockets vs. Hornets (`nba-hou-cha-2026-02-19`) | `Hornets` | 0.0005 | 1631748.70 | 822185.98 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 3 | Suns vs. Spurs (`nba-phx-sas-2026-02-19`) | `Suns` | 0.0005 | 1431236.74 | 501397.89 | `sports, nba, games, basketball` | `2026-02-20T01:30:00Z` |
-| 4 | Suns vs. Spurs (`nba-phx-sas-2026-02-19`) | `Spurs` | 0.9995 | 1431236.74 | 501397.89 | `sports, nba, games, basketball` | `2026-02-20T01:30:00Z` |
-| 5 | Pistons vs. Knicks (`nba-det-nyk-2026-02-19`) | `Pistons` | 0.9995 | 1340619.41 | 588410.97 | `sports, nba, games, basketball` | `2026-02-20T00:30:00Z` |
-| 6 | Pistons vs. Knicks (`nba-det-nyk-2026-02-19`) | `Knicks` | 0.0005 | 1340619.41 | 588410.97 | `sports, nba, games, basketball` | `2026-02-20T00:30:00Z` |
-| 7 | Hawks vs. 76ers (`nba-atl-phi-2026-02-19`) | `Hawks` | 0.9995 | 1330850.01 | 361019.98 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 8 | Hawks vs. 76ers (`nba-atl-phi-2026-02-19`) | `76ers` | 0.0005 | 1330850.01 | 361019.98 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 9 | Nets vs. Cavaliers (`nba-bkn-cle-2026-02-19`) | `Nets` | 0.0005 | 1117300.88 | 408853.92 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 10 | Nets vs. Cavaliers (`nba-bkn-cle-2026-02-19`) | `Cavaliers` | 0.9995 | 1117300.88 | 408853.92 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 11 | Will Tottenham win the 2025–26 Champions League? (`will-tottenham-win-the-202526-champions-league`) | `Yes` | 0.0245 | 1055835.15 | 362966.68 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
-| 12 | Will Tottenham win the 2025–26 Champions League? (`will-tottenham-win-the-202526-champions-league`) | `No` | 0.9755 | 1055835.15 | 362966.68 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
-| 13 | Brandon Miller: Assists O/U 3.5 (`nba-hou-cha-2026-02-19-assists-brandon-miller-3pt5`) | `Yes` | 0.9995 | 2666026.46 | 21545.32 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 14 | Brandon Miller: Assists O/U 3.5 (`nba-hou-cha-2026-02-19-assists-brandon-miller-3pt5`) | `No` | 0.0005 | 2666026.46 | 21545.32 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 15 | LaMelo Ball: Rebounds O/U 4.5 (`nba-hou-cha-2026-02-19-rebounds-lamelo-ball-4pt5`) | `Yes` | 0.9995 | 2666026.46 | 11691.57 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 16 | LaMelo Ball: Rebounds O/U 4.5 (`nba-hou-cha-2026-02-19-rebounds-lamelo-ball-4pt5`) | `No` | 0.0005 | 2666026.46 | 11691.57 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 17 | Grant Williams: Rebounds O/U 5.5 (`nba-hou-cha-2026-02-19-rebounds-grant-williams-5pt5`) | `Yes` | 0.9995 | 2666026.46 | 11635.79 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 18 | Grant Williams: Rebounds O/U 5.5 (`nba-hou-cha-2026-02-19-rebounds-grant-williams-5pt5`) | `No` | 0.0005 | 2666026.46 | 11635.79 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 19 | Tari Eason: Points O/U 11.5 (`nba-hou-cha-2026-02-19-points-tari-eason-11pt5`) | `Yes` | 0.0005 | 2666026.46 | 11593.63 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 20 | Tari Eason: Points O/U 11.5 (`nba-hou-cha-2026-02-19-points-tari-eason-11pt5`) | `No` | 0.9995 | 2666026.46 | 11593.63 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 21 | Amen Thompson: Assists O/U 4.5 (`nba-hou-cha-2026-02-19-assists-amen-thompson-4pt5`) | `Yes` | 0.0005 | 2666026.46 | 11552.77 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 22 | Amen Thompson: Assists O/U 4.5 (`nba-hou-cha-2026-02-19-assists-amen-thompson-4pt5`) | `No` | 0.9995 | 2666026.46 | 11552.77 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 23 | Tari Eason: Rebounds O/U 5.5 (`nba-hou-cha-2026-02-19-rebounds-tari-eason-5pt5`) | `Yes` | 0.0005 | 2666026.46 | 11547.14 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 24 | Tari Eason: Rebounds O/U 5.5 (`nba-hou-cha-2026-02-19-rebounds-tari-eason-5pt5`) | `No` | 0.9995 | 2666026.46 | 11547.14 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 25 | Grant Williams: Assists O/U 2.5 (`nba-hou-cha-2026-02-19-assists-grant-williams-2pt5`) | `Yes` | 0.0005 | 2666026.46 | 11538.14 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 26 | Grant Williams: Assists O/U 2.5 (`nba-hou-cha-2026-02-19-assists-grant-williams-2pt5`) | `No` | 0.9995 | 2666026.46 | 11538.14 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 27 | Ryan Kalkbrenner: Rebounds O/U 6.5 (`nba-hou-cha-2026-02-19-rebounds-ryan-kalkbrenner-6pt5`) | `Yes` | 0.0005 | 2666026.46 | 11526.51 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 28 | Ryan Kalkbrenner: Rebounds O/U 6.5 (`nba-hou-cha-2026-02-19-rebounds-ryan-kalkbrenner-6pt5`) | `No` | 0.9995 | 2666026.46 | 11526.51 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 29 | Will Giannis Antetokounmpo win the 2025–2026 NBA MVP? (`will-giannis-antetokounmpo-win-the-20252026-nba-mvp`) | `Yes` | 0.0005 | 1079799.24 | 130137.09 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 30 | Will Giannis Antetokounmpo win the 2025–2026 NBA MVP? (`will-giannis-antetokounmpo-win-the-20252026-nba-mvp`) | `No` | 0.9995 | 1079799.24 | 130137.09 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
-| 31 | Amen Thompson: Assists O/U 5.5 (`nba-hou-cha-2026-02-19-assists-amen-thompson-5pt5`) | `Yes` | 0.0005 | 2666026.46 | 9550.60 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 32 | Amen Thompson: Assists O/U 5.5 (`nba-hou-cha-2026-02-19-assists-amen-thompson-5pt5`) | `No` | 0.9995 | 2666026.46 | 9550.60 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 33 | Kon Knueppel: Rebounds O/U 5.5 (`nba-hou-cha-2026-02-19-rebounds-kon-knueppel-5pt5`) | `Yes` | 0.0005 | 2666026.46 | 8920.43 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 34 | Kon Knueppel: Rebounds O/U 5.5 (`nba-hou-cha-2026-02-19-rebounds-kon-knueppel-5pt5`) | `No` | 0.9995 | 2666026.46 | 8920.43 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 35 | Will Manchester City win the 2025–26 English Premier League? (`will-manchester-city-win-the-202526-english-premier-league`) | `Yes` | 0.3950 | 731625.16 | 291150.97 | `sports, soccer, epl` | `2026-05-27T00:00:00Z` |
-| 36 | Will Manchester City win the 2025–26 English Premier League? (`will-manchester-city-win-the-202526-english-premier-league`) | `No` | 0.6050 | 731625.16 | 291150.97 | `sports, soccer, epl` | `2026-05-27T00:00:00Z` |
-| 37 | Will the Colorado Avalanche win the 2026 NHL Stanley Cup? (`will-the-colorado-avalanche-win-the-2026-nhl-stanley-cup`) | `Yes` | 0.2290 | 1052198.33 | 100080.50 | `sports, hockey, nhl, stanley-cup` | `2026-06-30T00:00:00Z` |
-| 38 | Will the Colorado Avalanche win the 2026 NHL Stanley Cup? (`will-the-colorado-avalanche-win-the-2026-nhl-stanley-cup`) | `No` | 0.7710 | 1052198.33 | 100080.50 | `sports, hockey, nhl, stanley-cup` | `2026-06-30T00:00:00Z` |
-| 39 | Raptors vs. Bulls (`nba-tor-chi-2026-02-19`) | `Raptors` | 0.9995 | 565443.29 | 567059.43 | `sports, nba, games, basketball` | `2026-02-20T01:00:00Z` |
-| 40 | Raptors vs. Bulls (`nba-tor-chi-2026-02-19`) | `Bulls` | 0.0005 | 565443.29 | 567059.43 | `sports, nba, games, basketball` | `2026-02-20T01:00:00Z` |
-| 41 | Onyeka Okongwu: Points O/U 14.5 (`nba-atl-phi-2026-02-19-points-onyeka-okongwu-14pt5`) | `Yes` | 0.0005 | 2232314.91 | 11687.70 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 42 | Onyeka Okongwu: Points O/U 14.5 (`nba-atl-phi-2026-02-19-points-onyeka-okongwu-14pt5`) | `No` | 0.9995 | 2232314.91 | 11687.70 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 43 | Nickeil Alexander-Walker: Points O/U 18.5 (`nba-atl-phi-2026-02-19-points-nickeil-alexander-walker-18pt5`) | `Yes` | 0.0005 | 2232314.91 | 11652.90 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 44 | Nickeil Alexander-Walker: Points O/U 18.5 (`nba-atl-phi-2026-02-19-points-nickeil-alexander-walker-18pt5`) | `No` | 0.9995 | 2232314.91 | 11652.90 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 45 | Quentin Grimes: Assists O/U 2.5 (`nba-atl-phi-2026-02-19-assists-quentin-grimes-2pt5`) | `Yes` | 0.0005 | 2232314.91 | 11630.08 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 46 | Quentin Grimes: Assists O/U 2.5 (`nba-atl-phi-2026-02-19-assists-quentin-grimes-2pt5`) | `No` | 0.9995 | 2232314.91 | 11630.08 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 47 | Quentin Grimes: Assists O/U 3.5 (`nba-atl-phi-2026-02-19-assists-quentin-grimes-3pt5`) | `Yes` | 0.0005 | 2232314.91 | 11613.01 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 48 | Quentin Grimes: Assists O/U 3.5 (`nba-atl-phi-2026-02-19-assists-quentin-grimes-3pt5`) | `No` | 0.9995 | 2232314.91 | 11613.01 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 49 | Quentin Grimes: Points O/U 9.5 (`nba-atl-phi-2026-02-19-points-quentin-grimes-9pt5`) | `Yes` | 0.9995 | 2232314.91 | 11483.75 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 50 | Quentin Grimes: Points O/U 9.5 (`nba-atl-phi-2026-02-19-points-quentin-grimes-9pt5`) | `No` | 0.0005 | 2232314.91 | 11483.75 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 51 | Dyson Daniels: Points O/U 10.5 (`nba-atl-phi-2026-02-19-points-dyson-daniels-10pt5`) | `Yes` | 0.9995 | 2232314.91 | 11449.48 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 52 | Dyson Daniels: Points O/U 10.5 (`nba-atl-phi-2026-02-19-points-dyson-daniels-10pt5`) | `No` | 0.0005 | 2232314.91 | 11449.48 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 53 | CJ McCollum: Points O/U 16.5 (`nba-atl-phi-2026-02-19-points-cj-mccollum-16pt5`) | `Yes` | 0.9995 | 2232314.91 | 11445.46 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 54 | CJ McCollum: Points O/U 16.5 (`nba-atl-phi-2026-02-19-points-cj-mccollum-16pt5`) | `No` | 0.0005 | 2232314.91 | 11445.46 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 55 | VJ Edgecombe: Points O/U 14.5 (`nba-atl-phi-2026-02-19-points-vj-edgecombe-14pt5`) | `Yes` | 0.9995 | 2232314.91 | 11335.13 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 56 | VJ Edgecombe: Points O/U 14.5 (`nba-atl-phi-2026-02-19-points-vj-edgecombe-14pt5`) | `No` | 0.0005 | 2232314.91 | 11335.13 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 57 | CJ McCollum: Assists O/U 3.5 (`nba-atl-phi-2026-02-19-assists-cj-mccollum-3pt5`) | `Yes` | 0.9995 | 2232314.91 | 11300.15 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 58 | CJ McCollum: Assists O/U 3.5 (`nba-atl-phi-2026-02-19-assists-cj-mccollum-3pt5`) | `No` | 0.0005 | 2232314.91 | 11300.15 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 59 | Dominick Barlow: Rebounds O/U 5.5 (`nba-atl-phi-2026-02-19-rebounds-dominick-barlow-5pt5`) | `Yes` | 0.0005 | 2232314.91 | 11256.94 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
-| 60 | Dominick Barlow: Rebounds O/U 5.5 (`nba-atl-phi-2026-02-19-rebounds-dominick-barlow-5pt5`) | `No` | 0.9995 | 2232314.91 | 11256.94 | `sports, nba, games, basketball` | `2026-02-20T00:00:00Z` |
+| 1 | Will Oviedo win the 2025–26 La Liga? (`will-oviedo-win-the-202526-la-liga`) | `Yes` | 0.0005 | 4046697.15 | 350971.41 | `sports, soccer, la-liga` | `2026-05-30T00:00:00Z` |
+| 2 | Will Oviedo win the 2025–26 La Liga? (`will-oviedo-win-the-202526-la-liga`) | `No` | 0.9995 | 4046697.15 | 350971.41 | `sports, soccer, la-liga` | `2026-05-30T00:00:00Z` |
+| 3 | Jazz vs. Grizzlies (`nba-uta-mem-2026-02-20`) | `Jazz` | 0.0005 | 1977535.94 | 667090.91 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 4 | Jazz vs. Grizzlies (`nba-uta-mem-2026-02-20`) | `Grizzlies` | 0.9995 | 1977535.94 | 667090.91 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 5 | Cavaliers vs. Hornets (`nba-cle-cha-2026-02-20`) | `Cavaliers` | 0.9995 | 2289979.77 | 427766.31 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 6 | Cavaliers vs. Hornets (`nba-cle-cha-2026-02-20`) | `Hornets` | 0.0005 | 2289979.77 | 427766.31 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 7 | Bucks vs. Pelicans (`nba-mil-nop-2026-02-20`) | `Bucks` | 0.9995 | 1396572.48 | 751119.99 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 8 | Bucks vs. Pelicans (`nba-mil-nop-2026-02-20`) | `Pelicans` | 0.0005 | 1396572.48 | 751119.99 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 9 | Bucks vs. Pelicans: 1H Moneyline (`nba-mil-nop-2026-02-20-1h-moneyline`) | `Bucks` | 0.9995 | 1928836.06 | 274115.13 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 10 | Bucks vs. Pelicans: 1H Moneyline (`nba-mil-nop-2026-02-20-1h-moneyline`) | `Pelicans` | 0.0005 | 1928836.06 | 274115.13 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 11 | Bucks vs. Pelicans: 1H O/U 115.5 (`nba-mil-nop-2026-02-20-1h-total-115pt5`) | `Over` | 0.9995 | 1928836.06 | 267072.18 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 12 | Bucks vs. Pelicans: 1H O/U 115.5 (`nba-mil-nop-2026-02-20-1h-total-115pt5`) | `Under` | 0.0005 | 1928836.06 | 267072.18 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 13 | Pacers vs. Wizards (`nba-ind-was-2026-02-20`) | `Pacers` | 0.0005 | 1212337.46 | 528239.81 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 14 | Pacers vs. Wizards (`nba-ind-was-2026-02-20`) | `Wizards` | 0.9995 | 1212337.46 | 528239.81 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 15 | Josh Green: Points O/U 4.5 (`nba-cle-cha-2026-02-20-points-josh-green-4pt5`) | `Yes` | 0.9995 | 3653324.95 | 12974.99 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 16 | Josh Green: Points O/U 4.5 (`nba-cle-cha-2026-02-20-points-josh-green-4pt5`) | `No` | 0.0005 | 3653324.95 | 12974.99 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 17 | Brandon Miller: Rebounds O/U 4.5 (`nba-cle-cha-2026-02-20-rebounds-brandon-miller-4pt5`) | `Yes` | 0.0005 | 3653324.95 | 12951.60 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 18 | Brandon Miller: Rebounds O/U 4.5 (`nba-cle-cha-2026-02-20-rebounds-brandon-miller-4pt5`) | `No` | 0.9995 | 3653324.95 | 12951.60 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 19 | Sion James: Points O/U 4.5 (`nba-cle-cha-2026-02-20-points-sion-james-4pt5`) | `Yes` | 0.9995 | 3653324.95 | 10491.96 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 20 | Sion James: Points O/U 4.5 (`nba-cle-cha-2026-02-20-points-sion-james-4pt5`) | `No` | 0.0005 | 3653324.95 | 10491.96 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 21 | GG Jackson II: Points O/U 18.5 (`nba-uta-mem-2026-02-20-points-gg-jackson-ii-18pt5`) | `Yes` | 0.9995 | 3122946.97 | 15833.24 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 22 | GG Jackson II: Points O/U 18.5 (`nba-uta-mem-2026-02-20-points-gg-jackson-ii-18pt5`) | `No` | 0.0005 | 3122946.97 | 15833.24 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 23 | Cam Spencer: Points O/U 16.5 (`nba-uta-mem-2026-02-20-points-cam-spencer-16pt5`) | `Yes` | 0.0005 | 3122946.97 | 13054.62 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 24 | Cam Spencer: Points O/U 16.5 (`nba-uta-mem-2026-02-20-points-cam-spencer-16pt5`) | `No` | 0.9995 | 3122946.97 | 13054.62 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 25 | Isaiah Collier: Assists O/U 10.5 (`nba-uta-mem-2026-02-20-assists-isaiah-collier-10pt5`) | `Yes` | 0.0005 | 3122946.97 | 12980.47 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 26 | Isaiah Collier: Assists O/U 10.5 (`nba-uta-mem-2026-02-20-assists-isaiah-collier-10pt5`) | `No` | 0.9995 | 3122946.97 | 12980.47 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 27 | Isaiah Collier: Rebounds O/U 3.5 (`nba-uta-mem-2026-02-20-rebounds-isaiah-collier-3pt5`) | `Yes` | 0.0005 | 3122946.97 | 12894.45 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 28 | Isaiah Collier: Rebounds O/U 3.5 (`nba-uta-mem-2026-02-20-rebounds-isaiah-collier-3pt5`) | `No` | 0.9995 | 3122946.97 | 12894.45 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 29 | Cam Spencer: Assists O/U 8.5 (`nba-uta-mem-2026-02-20-assists-cam-spencer-8pt5`) | `Yes` | 0.9995 | 3122946.97 | 12855.18 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 30 | Cam Spencer: Assists O/U 8.5 (`nba-uta-mem-2026-02-20-assists-cam-spencer-8pt5`) | `No` | 0.0005 | 3122946.97 | 12855.18 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 31 | Ace Bailey: Points O/U 14.5 (`nba-uta-mem-2026-02-20-points-ace-bailey-14pt5`) | `Yes` | 0.9995 | 3122946.97 | 12762.47 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 32 | Ace Bailey: Points O/U 14.5 (`nba-uta-mem-2026-02-20-points-ace-bailey-14pt5`) | `No` | 0.0005 | 3122946.97 | 12762.47 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 33 | Nets vs. Thunder (`nba-bkn-okc-2026-02-20`) | `Nets` | 0.0005 | 674571.18 | 810384.15 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 34 | Nets vs. Thunder (`nba-bkn-okc-2026-02-20`) | `Thunder` | 0.9995 | 674571.18 | 810384.15 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 35 | Sion James: Assists O/U 2.5 (`nba-cle-cha-2026-02-20-assists-sion-james-2pt5`) | `Yes` | 0.9995 | 3653324.95 | 7011.44 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 36 | Sion James: Assists O/U 2.5 (`nba-cle-cha-2026-02-20-assists-sion-james-2pt5`) | `No` | 0.0005 | 3653324.95 | 7011.44 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 37 | Heat vs. Hawks (`nba-mia-atl-2026-02-20`) | `Heat` | 0.9995 | 752734.29 | 573935.07 | `sports, nba, games, basketball` | `2026-02-21T00:30:00Z` |
+| 38 | Heat vs. Hawks (`nba-mia-atl-2026-02-20`) | `Hawks` | 0.0005 | 752734.29 | 573935.07 | `sports, nba, games, basketball` | `2026-02-21T00:30:00Z` |
+| 39 | Spread: Cavaliers (-5.5) (`nba-cle-cha-2026-02-20-spread-away-5pt5`) | `Cavaliers` | 0.0005 | 914462.46 | 262691.41 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 40 | Spread: Cavaliers (-5.5) (`nba-cle-cha-2026-02-20-spread-away-5pt5`) | `Hornets` | 0.9995 | 914462.46 | 262691.41 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 41 | Kyle Anderson: Assists O/U 3.5 (`nba-uta-mem-2026-02-20-assists-kyle-anderson-3pt5`) | `Yes` | 0.0005 | 3122946.97 | 7333.90 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 42 | Kyle Anderson: Assists O/U 3.5 (`nba-uta-mem-2026-02-20-assists-kyle-anderson-3pt5`) | `No` | 0.9995 | 3122946.97 | 7333.90 | `sports, nba, games, basketball` | `2026-02-21T00:00:00Z` |
+| 43 | Mavericks vs. Timberwolves (`nba-dal-min-2026-02-20`) | `Mavericks` | 0.0005 | 575767.24 | 708400.17 | `sports, nba, games, basketball` | `2026-02-21T00:30:00Z` |
+| 44 | Mavericks vs. Timberwolves (`nba-dal-min-2026-02-20`) | `Timberwolves` | 0.9995 | 575767.24 | 708400.17 | `sports, nba, games, basketball` | `2026-02-21T00:30:00Z` |
+| 45 | Will the Sacramento Kings win the 2026 NBA Finals? (`will-the-sacramento-kings-win-the-2026-nba-finals`) | `Yes` | 0.0005 | 456720.08 | 1269081.15 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 46 | Will the Sacramento Kings win the 2026 NBA Finals? (`will-the-sacramento-kings-win-the-2026-nba-finals`) | `No` | 0.9995 | 456720.08 | 1269081.15 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 47 | Will Tottenham win the 2025–26 Champions League? (`will-tottenham-win-the-202526-champions-league`) | `Yes` | 0.0260 | 671767.07 | 375180.32 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
+| 48 | Will Tottenham win the 2025–26 Champions League? (`will-tottenham-win-the-202526-champions-league`) | `No` | 0.9740 | 671767.07 | 375180.32 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
+| 49 | Nuggets vs. Trail Blazers (`nba-den-por-2026-02-20`) | `Nuggets` | 0.9650 | 1204024.72 | 69155.31 | `sports, nba, games, basketball` | `2026-02-21T03:00:00Z` |
+| 50 | Nuggets vs. Trail Blazers (`nba-den-por-2026-02-20`) | `Trail Blazers` | 0.0350 | 1204024.72 | 69155.31 | `sports, nba, games, basketball` | `2026-02-21T03:00:00Z` |
+| 51 | Zion Williamson: Rebounds O/U 6.5 (`nba-mil-nop-2026-02-20-rebounds-zion-williamson-6pt5`) | `Yes` | 0.0005 | 1928836.06 | 13626.80 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 52 | Zion Williamson: Rebounds O/U 6.5 (`nba-mil-nop-2026-02-20-rebounds-zion-williamson-6pt5`) | `No` | 0.9995 | 1928836.06 | 13626.80 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 53 | Ryan Rollins: Rebounds O/U 4.5 (`nba-mil-nop-2026-02-20-rebounds-ryan-rollins-4pt5`) | `Yes` | 0.0005 | 1928836.06 | 13603.62 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 54 | Ryan Rollins: Rebounds O/U 4.5 (`nba-mil-nop-2026-02-20-rebounds-ryan-rollins-4pt5`) | `No` | 0.9995 | 1928836.06 | 13603.62 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 55 | Cam Thomas: Assists O/U 2.5 (`nba-mil-nop-2026-02-20-assists-cam-thomas-2pt5`) | `Yes` | 0.0005 | 1928836.06 | 13570.62 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 56 | Cam Thomas: Assists O/U 2.5 (`nba-mil-nop-2026-02-20-assists-cam-thomas-2pt5`) | `No` | 0.9995 | 1928836.06 | 13570.62 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 57 | Kevin Porter Jr.: Rebounds O/U 5.5 (`nba-mil-nop-2026-02-20-rebounds-kevin-porter-jr-5pt5`) | `Yes` | 0.0005 | 1928836.06 | 13569.31 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 58 | Kevin Porter Jr.: Rebounds O/U 5.5 (`nba-mil-nop-2026-02-20-rebounds-kevin-porter-jr-5pt5`) | `No` | 0.9995 | 1928836.06 | 13569.31 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 59 | Bobby Portis: Rebounds O/U 6.5 (`nba-mil-nop-2026-02-20-rebounds-bobby-portis-6pt5`) | `Yes` | 0.9995 | 1928836.06 | 13423.85 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
+| 60 | Bobby Portis: Rebounds O/U 6.5 (`nba-mil-nop-2026-02-20-rebounds-bobby-portis-6pt5`) | `No` | 0.0005 | 1928836.06 | 13423.85 | `sports, nba, games, basketball` | `2026-02-21T01:00:00Z` |
