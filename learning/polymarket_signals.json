@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-02-26",
-  "generated_at_utc": "2026-02-26T04:21:39.879831+00:00",
+  "date": "2026-02-27",
+  "generated_at_utc": "2026-02-27T04:17:38.967736+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,26 +9,5 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": [
-    {
-      "token_id": "12636035070565821048178968461063687179393834041535317885287743395873720755118",
-      "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
-      "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
-      "outcome": "No",
-      "price": 0.8545,
-      "fair": 0.895071,
-      "edge": 0.040571,
-      "z": -1.6801,
-      "liquidity": 189084.71893,
-      "volume24h": 45852.889753,
-      "tag_slugs": [
-        "sports",
-        "nba",
-        "nba-finals",
-        "basketball",
-        "nba-champion"
-      ],
-      "end_date": "2026-07-01T00:00:00Z"
-    }
-  ]
+  "signals": []
 }

@@ -1,69 +1,69 @@
 # Polymarket Filtered Markets (for Signals/Backtest)
 
-- Tokens: `890`
-- Markets: `445`
+- Tokens: `930`
+- Markets: `465`
 
 ## Top Tokens (by score)
 
 | # | Market | Outcome | Price | Vol24h | Liquidity | Tags | End |
 |---:|---|---|---:|---:|---:|---|---|
-| 1 | Will Uzbekistan win the 2026 FIFA World Cup? (`will-uzbekistan-win-the-2026-fifa-world-cup-773`) | `Yes` | 0.0015 | 4252169.00 | 1330569.57 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 2 | Will Uzbekistan win the 2026 FIFA World Cup? (`will-uzbekistan-win-the-2026-fifa-world-cup-773`) | `No` | 0.9985 | 4252169.00 | 1330569.57 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 3 | Will the Indiana Pacers win the 2026 NBA Finals? (`will-the-indiana-pacers-win-the-2026-nba-finals`) | `Yes` | 0.0010 | 8063783.11 | 143092.48 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
-| 4 | Will the Indiana Pacers win the 2026 NBA Finals? (`will-the-indiana-pacers-win-the-2026-nba-finals`) | `No` | 0.9990 | 8063783.11 | 143092.48 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
-| 5 | Thunder vs. Pistons (`nba-okc-det-2026-02-25`) | `Thunder` | 0.0005 | 3116110.71 | 844726.82 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 6 | Thunder vs. Pistons (`nba-okc-det-2026-02-25`) | `Pistons` | 0.9995 | 3116110.71 | 844726.82 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 7 | Spurs vs. Raptors (`nba-sas-tor-2026-02-25`) | `Spurs` | 0.9995 | 1803888.94 | 2065045.85 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 8 | Spurs vs. Raptors (`nba-sas-tor-2026-02-25`) | `Raptors` | 0.0005 | 1803888.94 | 2065045.85 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 9 | Cavaliers vs. Bucks (`nba-cle-mil-2026-02-25`) | `Cavaliers` | 0.0005 | 1869017.37 | 1314102.96 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 10 | Cavaliers vs. Bucks (`nba-cle-mil-2026-02-25`) | `Bucks` | 0.9995 | 1869017.37 | 1314102.96 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 11 | Thunder vs. Pistons: 1H O/U 107.5 (`nba-okc-det-2026-02-25-1h-total-107pt5`) | `Over` | 0.9995 | 4238587.56 | 130379.75 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 12 | Thunder vs. Pistons: 1H O/U 107.5 (`nba-okc-det-2026-02-25-1h-total-107pt5`) | `Under` | 0.0005 | 4238587.56 | 130379.75 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 13 | 1H Spread: Pistons (-5.5) (`nba-okc-det-2026-02-25-1h-spread-home-5pt5`) | `Pistons` | 0.9995 | 4238587.56 | 127016.13 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 14 | 1H Spread: Pistons (-5.5) (`nba-okc-det-2026-02-25-1h-spread-home-5pt5`) | `Thunder` | 0.0005 | 4238587.56 | 127016.13 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 15 | 1H Spread: Pistons (-6.5) (`nba-okc-det-2026-02-25-1h-spread-home-6pt5`) | `Pistons` | 0.0005 | 4238587.56 | 126653.56 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 16 | 1H Spread: Pistons (-6.5) (`nba-okc-det-2026-02-25-1h-spread-home-6pt5`) | `Thunder` | 0.9995 | 4238587.56 | 126653.56 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 17 | Kings vs. Rockets (`nba-sac-hou-2026-02-25`) | `Kings` | 0.0005 | 1761937.31 | 1030626.39 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 18 | Kings vs. Rockets (`nba-sac-hou-2026-02-25`) | `Rockets` | 0.9995 | 1761937.31 | 1030626.39 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 19 | Spread: Spurs (-5.5) (`nba-sas-tor-2026-02-25-spread-away-5pt5`) | `Spurs` | 0.0005 | 2342335.91 | 347227.13 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 20 | Spread: Spurs (-5.5) (`nba-sas-tor-2026-02-25-spread-away-5pt5`) | `Raptors` | 0.9995 | 2342335.91 | 347227.13 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 21 | Kings vs. Rockets: 1H O/U 114.5 (`nba-sac-hou-2026-02-25-1h-total-114pt5`) | `Over` | 0.9995 | 2977371.73 | 136113.90 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 22 | Kings vs. Rockets: 1H O/U 114.5 (`nba-sac-hou-2026-02-25-1h-total-114pt5`) | `Under` | 0.0005 | 2977371.73 | 136113.90 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 23 | Spread: Cavaliers (-2.5) (`nba-cle-mil-2026-02-25-spread-away-2pt5`) | `Cavaliers` | 0.0005 | 2602539.17 | 197877.04 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 24 | Spread: Cavaliers (-2.5) (`nba-cle-mil-2026-02-25-spread-away-2pt5`) | `Bucks` | 0.9995 | 2602539.17 | 197877.04 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 25 | Kings vs. Rockets: 1H Moneyline (`nba-sac-hou-2026-02-25-1h-moneyline`) | `Kings` | 0.0005 | 2977371.73 | 128311.73 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 26 | Kings vs. Rockets: 1H Moneyline (`nba-sac-hou-2026-02-25-1h-moneyline`) | `Rockets` | 0.9995 | 2977371.73 | 128311.73 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 27 | Will BV Borussia 09 Dortmund win on 2026-02-25? (`ucl-ata1-bvb-2026-02-25-bvb`) | `Yes` | 0.0005 | 1070931.82 | 1608378.24 | `sports, ucl, soccer, games` | `2026-02-25T17:45:00Z` |
-| 28 | Will BV Borussia 09 Dortmund win on 2026-02-25? (`ucl-ata1-bvb-2026-02-25-bvb`) | `No` | 0.9995 | 1070931.82 | 1608378.24 | `sports, ucl, soccer, games` | `2026-02-25T17:45:00Z` |
-| 29 | Cavaliers vs. Bucks: 1H O/U 108.5 (`nba-cle-mil-2026-02-25-1h-total-108pt5`) | `Over` | 0.9995 | 2602539.17 | 132353.62 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 30 | Cavaliers vs. Bucks: 1H O/U 108.5 (`nba-cle-mil-2026-02-25-1h-total-108pt5`) | `Under` | 0.0005 | 2602539.17 | 132353.62 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 31 | Cavaliers vs. Bucks: 1H O/U 107.5 (`nba-cle-mil-2026-02-25-1h-total-107pt5`) | `Over` | 0.9995 | 2602539.17 | 131886.52 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 32 | Cavaliers vs. Bucks: 1H O/U 107.5 (`nba-cle-mil-2026-02-25-1h-total-107pt5`) | `Under` | 0.0005 | 2602539.17 | 131886.52 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 33 | Cavaliers vs. Bucks: 1H O/U 110.5 (`nba-cle-mil-2026-02-25-1h-total-110pt5`) | `Over` | 0.9995 | 2602539.17 | 130629.72 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 34 | Cavaliers vs. Bucks: 1H O/U 110.5 (`nba-cle-mil-2026-02-25-1h-total-110pt5`) | `Under` | 0.0005 | 2602539.17 | 130629.72 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 35 | 1H Spread: Cavaliers (-5.5) (`nba-cle-mil-2026-02-25-1h-spread-away-5pt5`) | `Cavaliers` | 0.0005 | 2602539.17 | 128722.08 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 36 | 1H Spread: Cavaliers (-5.5) (`nba-cle-mil-2026-02-25-1h-spread-away-5pt5`) | `Bucks` | 0.9995 | 2602539.17 | 128722.08 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 37 | 1H Spread: Cavaliers (-2.5) (`nba-cle-mil-2026-02-25-1h-spread-away-2pt5`) | `Cavaliers` | 0.0005 | 2602539.17 | 127664.74 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 38 | 1H Spread: Cavaliers (-2.5) (`nba-cle-mil-2026-02-25-1h-spread-away-2pt5`) | `Bucks` | 0.9995 | 2602539.17 | 127664.74 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 39 | 1H Spread: Cavaliers (-1.5) (`nba-cle-mil-2026-02-25-1h-spread-away-1pt5`) | `Cavaliers` | 0.0005 | 2602539.17 | 127644.52 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 40 | 1H Spread: Cavaliers (-1.5) (`nba-cle-mil-2026-02-25-1h-spread-away-1pt5`) | `Bucks` | 0.9995 | 2602539.17 | 127644.52 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 41 | Warriors vs. Grizzlies: 1H O/U 111.5 (`nba-gsw-mem-2026-02-25-1h-total-111pt5`) | `Over` | 0.9995 | 2194488.51 | 128648.31 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 42 | Warriors vs. Grizzlies: 1H O/U 111.5 (`nba-gsw-mem-2026-02-25-1h-total-111pt5`) | `Under` | 0.0005 | 2194488.51 | 128648.31 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 43 | Warriors vs. Grizzlies: 1H O/U 109.5 (`nba-gsw-mem-2026-02-25-1h-total-109pt5`) | `Over` | 0.9995 | 2194488.51 | 128476.36 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 44 | Warriors vs. Grizzlies: 1H O/U 109.5 (`nba-gsw-mem-2026-02-25-1h-total-109pt5`) | `Under` | 0.0005 | 2194488.51 | 128476.36 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 45 | Warriors vs. Grizzlies (`nba-gsw-mem-2026-02-25`) | `Warriors` | 0.9995 | 1016328.40 | 885375.62 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 46 | Warriors vs. Grizzlies (`nba-gsw-mem-2026-02-25`) | `Grizzlies` | 0.0005 | 1016328.40 | 885375.62 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 47 | Cavaliers vs. Bucks: O/U 220.5 (`nba-cle-mil-2026-02-25-total-220pt5`) | `Over` | 0.9995 | 2602539.17 | 54503.90 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 48 | Cavaliers vs. Bucks: O/U 220.5 (`nba-cle-mil-2026-02-25-total-220pt5`) | `Under` | 0.0005 | 2602539.17 | 54503.90 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 49 | Will Atalanta BC win on 2026-02-25? (`ucl-ata1-bvb-2026-02-25-ata1`) | `Yes` | 0.9995 | 777261.98 | 1516681.53 | `sports, ucl, soccer, games` | `2026-02-25T17:45:00Z` |
-| 50 | Will Atalanta BC win on 2026-02-25? (`ucl-ata1-bvb-2026-02-25-ata1`) | `No` | 0.0005 | 777261.98 | 1516681.53 | `sports, ucl, soccer, games` | `2026-02-25T17:45:00Z` |
-| 51 | Isaiah Joe: Rebounds O/U 3.5 (`nba-okc-det-2026-02-25-rebounds-isaiah-joe-3pt5`) | `Yes` | 0.0005 | 4238587.56 | 10835.49 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 52 | Isaiah Joe: Rebounds O/U 3.5 (`nba-okc-det-2026-02-25-rebounds-isaiah-joe-3pt5`) | `No` | 0.9995 | 4238587.56 | 10835.49 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 53 | Ausar Thompson: Assists O/U 2.5 (`nba-okc-det-2026-02-25-assists-ausar-thompson-2pt5`) | `Yes` | 0.9995 | 4238587.56 | 10797.50 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 54 | Ausar Thompson: Assists O/U 2.5 (`nba-okc-det-2026-02-25-assists-ausar-thompson-2pt5`) | `No` | 0.0005 | 4238587.56 | 10797.50 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 55 | Tobias Harris: Points O/U 13.5 (`nba-okc-det-2026-02-25-points-tobias-harris-13pt5`) | `Yes` | 0.0005 | 4238587.56 | 10776.24 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 56 | Tobias Harris: Points O/U 13.5 (`nba-okc-det-2026-02-25-points-tobias-harris-13pt5`) | `No` | 0.9995 | 4238587.56 | 10776.24 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 57 | Cavaliers vs. Bucks: O/U 219.5 (`nba-cle-mil-2026-02-25-total-219pt5`) | `Over` | 0.9995 | 2602539.17 | 33766.77 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 58 | Cavaliers vs. Bucks: O/U 219.5 (`nba-cle-mil-2026-02-25-total-219pt5`) | `Under` | 0.0005 | 2602539.17 | 33766.77 | `sports, nba, games, basketball` | `2026-02-26T01:00:00Z` |
-| 59 | Cade Cunningham: Assists O/U 8.5 (`nba-okc-det-2026-02-25-assists-cade-cunningham-8pt5`) | `Yes` | 0.9960 | 4238587.56 | 8257.88 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
-| 60 | Cade Cunningham: Assists O/U 8.5 (`nba-okc-det-2026-02-25-assists-cade-cunningham-8pt5`) | `No` | 0.0040 | 4238587.56 | 8257.88 | `sports, nba, games, basketball` | `2026-02-26T00:30:00Z` |
+| 1 | Will Uzbekistan win the 2026 FIFA World Cup? (`will-uzbekistan-win-the-2026-fifa-world-cup-773`) | `Yes` | 0.0015 | 7221308.03 | 1145585.59 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 2 | Will Uzbekistan win the 2026 FIFA World Cup? (`will-uzbekistan-win-the-2026-fifa-world-cup-773`) | `No` | 0.9985 | 7221308.03 | 1145585.59 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 3 | Will the Indiana Pacers win the 2026 NBA Finals? (`will-the-indiana-pacers-win-the-2026-nba-finals`) | `Yes` | 0.0005 | 6772608.88 | 388493.17 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 4 | Will the Indiana Pacers win the 2026 NBA Finals? (`will-the-indiana-pacers-win-the-2026-nba-finals`) | `No` | 0.9995 | 6772608.88 | 388493.17 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 5 | Heat vs. 76ers (`nba-mia-phi-2026-02-26`) | `Heat` | 0.0005 | 2138535.28 | 960807.73 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 6 | Heat vs. 76ers (`nba-mia-phi-2026-02-26`) | `76ers` | 0.9995 | 2138535.28 | 960807.73 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 7 | Will the Dallas Mavericks win the 2026 NBA Finals? (`will-the-dallas-mavericks-win-the-2026-nba-finals`) | `Yes` | 0.0005 | 2151863.75 | 825336.69 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 8 | Will the Dallas Mavericks win the 2026 NBA Finals? (`will-the-dallas-mavericks-win-the-2026-nba-finals`) | `No` | 0.9995 | 2151863.75 | 825336.69 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 9 | Hornets vs. Pacers (`nba-cha-ind-2026-02-26`) | `Hornets` | 0.9995 | 1652393.81 | 882905.11 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 10 | Hornets vs. Pacers (`nba-cha-ind-2026-02-26`) | `Pacers` | 0.0005 | 1652393.81 | 882905.11 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 11 | Rockets vs. Magic (`nba-hou-orl-2026-02-26`) | `Rockets` | 0.9995 | 1275278.72 | 982954.77 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 12 | Rockets vs. Magic (`nba-hou-orl-2026-02-26`) | `Magic` | 0.0005 | 1275278.72 | 982954.77 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 13 | Will Chelsea win the 2025–26 English Premier League? (`will-chelsea-win-the-202526-english-premier-league`) | `Yes` | 0.0005 | 1203196.26 | 913519.55 | `sports, soccer, epl` | `2026-05-27T00:00:00Z` |
+| 14 | Will Chelsea win the 2025–26 English Premier League? (`will-chelsea-win-the-202526-english-premier-league`) | `No` | 0.9995 | 1203196.26 | 913519.55 | `sports, soccer, epl` | `2026-05-27T00:00:00Z` |
+| 15 | Spurs vs. Nets (`nba-sas-bkn-2026-02-26`) | `Spurs` | 0.9995 | 1101475.57 | 972505.36 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 16 | Spurs vs. Nets (`nba-sas-bkn-2026-02-26`) | `Nets` | 0.0005 | 1101475.57 | 972505.36 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 17 | Rockets vs. Magic: 1H O/U 103.5 (`nba-hou-orl-2026-02-26-1h-total-103pt5`) | `Over` | 0.0005 | 1723352.88 | 212246.30 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 18 | Rockets vs. Magic: 1H O/U 103.5 (`nba-hou-orl-2026-02-26-1h-total-103pt5`) | `Under` | 0.9995 | 1723352.88 | 212246.30 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 19 | Wizards vs. Hawks (`nba-was-atl-2026-02-26`) | `Wizards` | 0.0005 | 772263.09 | 943491.35 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 20 | Wizards vs. Hawks (`nba-was-atl-2026-02-26`) | `Hawks` | 0.9995 | 772263.09 | 943491.35 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 21 | Pelle Larsson: Assists O/U 3.5 (`nba-mia-phi-2026-02-26-assists-pelle-larsson-3pt5`) | `Yes` | 0.9995 | 2711403.02 | 14283.50 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 22 | Pelle Larsson: Assists O/U 3.5 (`nba-mia-phi-2026-02-26-assists-pelle-larsson-3pt5`) | `No` | 0.0005 | 2711403.02 | 14283.50 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 23 | Will Trae Young win the 2025–2026 NBA MVP? (`will-trae-young-win-the-20252026-nba-mvp`) | `Yes` | 0.0005 | 1672539.37 | 52937.76 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
+| 24 | Will Trae Young win the 2025–2026 NBA MVP? (`will-trae-young-win-the-20252026-nba-mvp`) | `No` | 0.9995 | 1672539.37 | 52937.76 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
+| 25 | Bam Adebayo: Points O/U 16.5 (`nba-mia-phi-2026-02-26-points-bam-adebayo-16pt5`) | `Yes` | 0.9995 | 2711403.02 | 13072.41 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 26 | Bam Adebayo: Points O/U 16.5 (`nba-mia-phi-2026-02-26-points-bam-adebayo-16pt5`) | `No` | 0.0005 | 2711403.02 | 13072.41 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 27 | Dominick Barlow: Rebounds O/U 5.5 (`nba-mia-phi-2026-02-26-rebounds-dominick-barlow-5pt5`) | `Yes` | 0.0005 | 2711403.02 | 12851.81 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 28 | Dominick Barlow: Rebounds O/U 5.5 (`nba-mia-phi-2026-02-26-rebounds-dominick-barlow-5pt5`) | `No` | 0.9995 | 2711403.02 | 12851.81 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 29 | Jaime Jaquez Jr.: Assists O/U 3.5 (`nba-mia-phi-2026-02-26-assists-jaime-jaquez-jr-3pt5`) | `Yes` | 0.0005 | 2711403.02 | 12839.14 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 30 | Jaime Jaquez Jr.: Assists O/U 3.5 (`nba-mia-phi-2026-02-26-assists-jaime-jaquez-jr-3pt5`) | `No` | 0.9995 | 2711403.02 | 12839.14 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 31 | Brandon Miller: Rebounds O/U 4.5 (`nba-cha-ind-2026-02-26-rebounds-brandon-miller-4pt5`) | `Yes` | 0.9995 | 2649778.20 | 13461.30 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 32 | Brandon Miller: Rebounds O/U 4.5 (`nba-cha-ind-2026-02-26-rebounds-brandon-miller-4pt5`) | `No` | 0.0005 | 2649778.20 | 13461.30 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 33 | Pelle Larsson: Rebounds O/U 4.5 (`nba-mia-phi-2026-02-26-rebounds-pelle-larsson-4pt5`) | `Yes` | 0.0005 | 2711403.02 | 12513.77 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 34 | Pelle Larsson: Rebounds O/U 4.5 (`nba-mia-phi-2026-02-26-rebounds-pelle-larsson-4pt5`) | `No` | 0.9995 | 2711403.02 | 12513.77 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 35 | Brandon Miller: Points O/U 21.5 (`nba-cha-ind-2026-02-26-points-brandon-miller-21pt5`) | `Yes` | 0.9995 | 2649778.20 | 13162.91 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 36 | Brandon Miller: Points O/U 21.5 (`nba-cha-ind-2026-02-26-points-brandon-miller-21pt5`) | `No` | 0.0005 | 2649778.20 | 13162.91 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 37 | Jarace Walker: Rebounds O/U 7.5 (`nba-cha-ind-2026-02-26-rebounds-jarace-walker-7pt5`) | `Yes` | 0.0005 | 2649778.20 | 13081.79 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 38 | Jarace Walker: Rebounds O/U 7.5 (`nba-cha-ind-2026-02-26-rebounds-jarace-walker-7pt5`) | `No` | 0.9995 | 2649778.20 | 13081.79 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 39 | Kam Jones: Assists O/U 3.5 (`nba-cha-ind-2026-02-26-assists-kam-jones-3pt5`) | `Yes` | 0.0005 | 2649778.20 | 13034.43 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 40 | Kam Jones: Assists O/U 3.5 (`nba-cha-ind-2026-02-26-assists-kam-jones-3pt5`) | `No` | 0.9995 | 2649778.20 | 13034.43 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 41 | Kon Knueppel: Assists O/U 3.5 (`nba-cha-ind-2026-02-26-assists-kon-knueppel-3pt5`) | `Yes` | 0.0005 | 2649778.20 | 13034.30 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 42 | Kon Knueppel: Assists O/U 3.5 (`nba-cha-ind-2026-02-26-assists-kon-knueppel-3pt5`) | `No` | 0.9995 | 2649778.20 | 13034.30 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 43 | Kon Knueppel: Rebounds O/U 5.5 (`nba-cha-ind-2026-02-26-rebounds-kon-knueppel-5pt5`) | `Yes` | 0.0005 | 2649778.20 | 12981.82 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 44 | Kon Knueppel: Rebounds O/U 5.5 (`nba-cha-ind-2026-02-26-rebounds-kon-knueppel-5pt5`) | `No` | 0.9995 | 2649778.20 | 12981.82 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 45 | Jarace Walker: Assists O/U 3.5 (`nba-cha-ind-2026-02-26-assists-jarace-walker-3pt5`) | `Yes` | 0.0005 | 2649778.20 | 12980.44 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 46 | Jarace Walker: Assists O/U 3.5 (`nba-cha-ind-2026-02-26-assists-jarace-walker-3pt5`) | `No` | 0.9995 | 2649778.20 | 12980.44 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 47 | Moussa Diabaté: Rebounds O/U 9.5 (`nba-cha-ind-2026-02-26-rebounds-moussa-diabate-9pt5`) | `Yes` | 0.9995 | 2649778.20 | 11120.38 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 48 | Moussa Diabaté: Rebounds O/U 9.5 (`nba-cha-ind-2026-02-26-rebounds-moussa-diabate-9pt5`) | `No` | 0.0005 | 2649778.20 | 11120.38 | `sports, nba, games, basketball` | `2026-02-27T00:00:00Z` |
+| 49 | Devils vs. Penguins (`nhl-nj-pit-2026-02-26`) | `Devils` | 0.0005 | 569464.09 | 806380.28 | `sports, nhl, games, hockey` | `2026-02-27T00:00:00Z` |
+| 50 | Devils vs. Penguins (`nhl-nj-pit-2026-02-26`) | `Penguins` | 0.9995 | 569464.09 | 806380.28 | `sports, nhl, games, hockey` | `2026-02-27T00:00:00Z` |
+| 51 | Trail Blazers vs. Bulls (`nba-por-chi-2026-02-26`) | `Trail Blazers` | 0.9995 | 517768.02 | 949808.57 | `sports, games, nba, basketball` | `2026-02-27T01:00:00Z` |
+| 52 | Trail Blazers vs. Bulls (`nba-por-chi-2026-02-26`) | `Bulls` | 0.0005 | 517768.02 | 949808.57 | `sports, games, nba, basketball` | `2026-02-27T01:00:00Z` |
+| 53 | Day'Ron Sharpe: Rebounds O/U 6.5 (`nba-sas-bkn-2026-02-26-rebounds-dayron-sharpe-6pt5`) | `Yes` | 0.9995 | 2312954.93 | 13914.55 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 54 | Day'Ron Sharpe: Rebounds O/U 6.5 (`nba-sas-bkn-2026-02-26-rebounds-dayron-sharpe-6pt5`) | `No` | 0.0005 | 2312954.93 | 13914.55 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 55 | Devin Vassell: Rebounds O/U 3.5 (`nba-sas-bkn-2026-02-26-rebounds-devin-vassell-3pt5`) | `Yes` | 0.9995 | 2312954.93 | 13630.32 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 56 | Devin Vassell: Rebounds O/U 3.5 (`nba-sas-bkn-2026-02-26-rebounds-devin-vassell-3pt5`) | `No` | 0.0005 | 2312954.93 | 13630.32 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 57 | De'Aaron Fox: Rebounds O/U 3.5 (`nba-sas-bkn-2026-02-26-rebounds-deaaron-fox-3pt5`) | `Yes` | 0.0005 | 2312954.93 | 13441.38 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 58 | De'Aaron Fox: Rebounds O/U 3.5 (`nba-sas-bkn-2026-02-26-rebounds-deaaron-fox-3pt5`) | `No` | 0.9995 | 2312954.93 | 13441.38 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 59 | Egor Demin: Assists O/U 3.5 (`nba-sas-bkn-2026-02-26-assists-egor-demin-3pt5`) | `Yes` | 0.9995 | 2312954.93 | 12897.24 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
+| 60 | Egor Demin: Assists O/U 3.5 (`nba-sas-bkn-2026-02-26-assists-egor-demin-3pt5`) | `No` | 0.0005 | 2312954.93 | 12897.24 | `sports, nba, games, basketball` | `2026-02-27T00:30:00Z` |
