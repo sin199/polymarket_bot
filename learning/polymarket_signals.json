@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-02-27",
-  "generated_at_utc": "2026-02-27T04:17:38.967736+00:00",
+  "date": "2026-02-28",
+  "generated_at_utc": "2026-02-28T03:58:53.444261+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,5 +9,24 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": []
+  "signals": [
+    {
+      "token_id": "106893482875330829332347425550558141013488263650384566003078374608472351519383",
+      "market_slug": "will-lens-win-the-202526-french-ligue-1",
+      "question": "Will Lens win the 2025\u201326 French Ligue 1?",
+      "outcome": "Yes",
+      "price": 0.072,
+      "fair": 0.106929,
+      "edge": 0.034929,
+      "z": -1.9953,
+      "liquidity": 19081.62787,
+      "volume24h": 147795.473513,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "ligue-1"
+      ],
+      "end_date": "2026-05-30T00:00:00Z"
+    }
+  ]
 }
