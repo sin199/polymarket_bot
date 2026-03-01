@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-02-28",
-  "generated_at_utc": "2026-02-28T03:58:53.444261+00:00",
+  "date": "2026-03-01",
+  "generated_at_utc": "2026-03-01T04:26:16.762780+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -15,18 +15,38 @@
       "market_slug": "will-lens-win-the-202526-french-ligue-1",
       "question": "Will Lens win the 2025\u201326 French Ligue 1?",
       "outcome": "Yes",
-      "price": 0.072,
-      "fair": 0.106929,
-      "edge": 0.034929,
-      "z": -1.9953,
-      "liquidity": 19081.62787,
-      "volume24h": 147795.473513,
+      "price": 0.0435,
+      "fair": 0.099214,
+      "edge": 0.055714,
+      "z": -1.8647,
+      "liquidity": 20477.75088,
+      "volume24h": 200751.099185,
       "tag_slugs": [
         "sports",
         "soccer",
         "ligue-1"
       ],
       "end_date": "2026-05-30T00:00:00Z"
+    },
+    {
+      "token_id": "34119601935291220616728117106690337057964105103638371147174952394298971933530",
+      "market_slug": "will-cade-cunningham-win-the-20252026-nba-mvp",
+      "question": "Will Cade Cunningham win the 2025\u20132026 NBA MVP?",
+      "outcome": "Yes",
+      "price": 0.0695,
+      "fair": 0.114357,
+      "edge": 0.044857,
+      "z": -1.3156,
+      "liquidity": 35872.83225,
+      "volume24h": 26817.253481,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "mvp",
+        "awards",
+        "hide-from-new"
+      ],
+      "end_date": "2026-06-10T00:00:00Z"
     }
   ]
 }
