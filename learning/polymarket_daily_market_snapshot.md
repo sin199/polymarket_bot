@@ -1,53 +1,53 @@
 # Polymarket Daily Market Snapshot (Top Tradable Markets)
 
-- Snapshot UTC: `2026-03-01T04:26:16.128974+00:00`
-- Active events scanned: `8046`
-- Tradable events: `7992`
-- Tradable markets: `34168`
+- Snapshot UTC: `2026-03-02T04:19:49.359245+00:00`
+- Active events scanned: `7770`
+- Tradable events: `7716`
+- Tradable markets: `32255`
 - Top markets stored: `1000`
-- Tags in top set: `243`
+- Tags in top set: `218`
 
 ## Top Markets (by score)
 
 | # | Market | End | Tags | Vol24h | Liquidity | Score |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Khamenei out as Supreme Leader of Iran by February 28? (`khamenei-out-as-supreme-leader-of-iran-by-february-28`) | `2026-02-28T00:00:00Z` | `geopolitics, middle-east, iran, world` | 44772820.496907 | 2588495.03367 | 16.023625 |
-| 2 | Khamenei out as Supreme Leader of Iran by March 31? (`khamenei-out-as-supreme-leader-of-iran-by-march-31`) | `2026-03-31T00:00:00Z` | `politics, middle-east, geopolitics, world` | 19926355.308977 | 1335890.17152 | 15.291565 |
-| 3 | Will South Africa win the 2026 FIFA World Cup? (`will-south-africa-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 5809558.604 | 950544.87661 | 14.343709 |
-| 4 | Will Trump nominate Judy Shelton as the next Fed chair? (`will-trump-nominate-judy-shelton-as-the-next-fed-chair`) | `2026-12-31T00:00:00Z` | `jerome-powell, politics, trump-presidency, trump` | 3310122.039003 | 896476.68648 | 13.935304 |
-| 5 | Will the Fed decrease interest rates by 50+ bps after the March 2026 meeting? (`will-the-fed-decrease-interest-rates-by-50-bps-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 2469247.141763 | 1482478.28722 | 13.855904 |
-| 6 | Will Richard Grenell be the leader of Venezuela end of 2026? (`will-richard-grenell-be-the-leader-of-venezuela-end-of-2026`) | `2026-12-31T00:00:00Z` | `trump-machado, venezuela, trump, politics` | 5188689.0 | 131227.79516 | 13.769569 |
-| 7 | Will the Iranian regime fall by March 31? (`will-the-iranian-regime-fall-by-march-31`) | `2026-03-31T00:00:00Z` | `israel, politics, world, middle-east` | 3821045.990493 | 224288.21136 | 13.689397 |
-| 8 | Will the Fed increase interest rates by 25+ bps after the March 2026 meeting? (`will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 1403473.534618 | 1623854.05564 | 13.483201 |
-| 9 | Will Jesus Christ return before 2027? (`will-jesus-christ-return-before-2027`) | `2026-12-31T00:00:00Z` | `pop-culture, parent-for-derivative` | 1048196.052471 | 2316802.9744 | 13.367732 |
-| 10 | Will Phạm Minh Chính be the next President of Vietnam? (`will-phm-minh-chnh-be-the-next-president-of-vietnam`) | `2026-01-25T00:00:00Z` | `global-elections, vietnam, elections, politics` | 3296700.01 | 85003.666 | 13.343518 |
-| 11 | Will there be no change in Fed interest rates after the March 2026 meeting? (`will-there-be-no-change-in-fed-interest-rates-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 1688157.226712 | 503070.14015 | 13.319526 |
-| 12 | Will Bitcoin dip to $60,000 in February? (`will-bitcoin-dip-to-60000-in-february-694`) | `2026-03-01T05:00:00Z` | `bitcoin, monthly, crypto-prices, hit-price` | 1779774.039957 | 354910.80903 | 13.269304 |
-| 13 | Lakers vs. Warriors (`nba-lal-gsw-2026-02-28`) | `2026-03-01T01:30:00Z` | `sports, nba, games, basketball` | 1346574.146614 | 678187.82458 | 13.235948 |
-| 14 | Raptors vs. Wizards (`nba-tor-was-2026-02-28`) | `2026-03-01T00:00:00Z` | `sports, nba, games, basketball` | 1217165.527499 | 668425.15107 | 13.161596 |
-| 15 | Will the Fed decrease interest rates by 25 bps after the March 2026 meeting? (`will-the-fed-decrease-interest-rates-by-25-bps-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 1403783.509708 | 392665.60993 | 13.128457 |
-| 16 | Will the US confirm that aliens exist before 2027? (`will-the-us-confirm-that-aliens-exist-before-2027`) | `2026-12-31T00:00:00Z` | `pop-culture, politics, science, aliens` | 954649.27928 | 767891.2902 | 13.026221 |
-| 17 | RJ Barrett: Points O/U 16.5 (`nba-tor-was-2026-02-28-points-rj-barrett-16pt5`) | `2026-03-01T00:00:00Z` | `sports, nba, games, basketball` | 2534925.655595 | 48078.44284 | 13.017125 |
-| 18 | Will Kim Kardashian win the 2028 US Presidential Election? (`will-kim-kardashian-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, us-presidential-election, elections` | 952257.531696 | 714541.06131 | 13.006464 |
-| 19 | Sandro Mamukelashvili: Points O/U 10.5 (`nba-tor-was-2026-02-28-points-sandro-mamukelashvili-10pt5`) | `2026-03-01T00:00:00Z` | `sports, nba, games, basketball` | 2534925.655595 | 43423.26635 | 12.991666 |
-| 20 | Scottie Barnes: Assists O/U 5.5 (`nba-tor-was-2026-02-28-assists-scottie-barnes-5pt5`) | `2026-03-01T00:00:00Z` | `sports, nba, games, basketball` | 2534925.655595 | 43017.52365 | 12.989319 |
-| 21 | Will Cory Booker win the 2028 Democratic presidential nomination? (`will-corey-booker-win-the-2028-democratic-presidential-nomination-125`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 925167.203302 | 524717.0889 | 12.909066 |
-| 22 | Will Vivek Ramaswamy win the 2028 US Presidential Election? (`will-vivek-ramaswamy-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, us-presidential-election, elections` | 970718.062893 | 420037.26314 | 12.88708 |
-| 23 | Will Qatar win the 2026 FIFA World Cup? (`will-qatar-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 602455.7095 | 1362078.82677 | 12.847271 |
-| 24 | Brandin Podziemski: Assists O/U 4.5 (`nba-lal-gsw-2026-02-28-assists-brandin-podziemski-4pt5`) | `2026-03-01T01:30:00Z` | `sports, nba, games, basketball` | 2077759.335041 | 38932.27322 | 12.825162 |
-| 25 | De'Anthony Melton: Rebounds O/U 3.5 (`nba-lal-gsw-2026-02-28-rebounds-deanthony-melton-3pt5`) | `2026-03-01T01:30:00Z` | `sports, nba, games, basketball` | 2077759.335041 | 38860.1339 | 12.824698 |
-| 26 | Will Rayo Vallecano win the 2025–26 La Liga? (`will-rayo-vallecano-win-the-202526-la-liga`) | `2026-05-30T00:00:00Z` | `sports, soccer, la-liga` | 881920.91742 | 394533.18538 | 12.804266 |
-| 27 | Lakers vs. Warriors: 1H O/U 115.5 (`nba-lal-gsw-2026-02-28-1h-total-115pt5`) | `2026-03-01T01:30:00Z` | `sports, nba, games, basketball` | 2077759.335041 | 33950.73555 | 12.790935 |
-| 28 | Will Tunisia win the 2026 FIFA World Cup? (`will-tunisia-win-the-2026-fifa-world-cup-165`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 590341.2235 | 1079281.99749 | 12.774872 |
-| 29 | Will Trump nominate Kevin Warsh as the next Fed chair? (`will-trump-nominate-kevin-warsh-as-the-next-fed-chair`) | `2026-12-31T00:00:00Z` | `jerome-powell, politics, trump-presidency, trump` | 772454.646316 | 461425.4146 | 12.75065 |
-| 30 | Will Saudi Arabia win the 2026 FIFA World Cup? (`will-saudi-arabia-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 521116.085333 | 1236311.5033 | 12.721522 |
-| 31 | Will the US next strike Iran on February 27, 2026 (ET)? (`will-the-us-next-strike-iran-on-february-27-2026-et`) | `2026-02-28T00:00:00Z` | `israel, iran, world, middle-east` | 1379006.935092 | 78046.49657 | 12.712081 |
-| 32 | Will Bitcoin dip to $55,000 in February? (`will-bitcoin-dip-to-55k-in-february-2026-644-513-935`) | `2026-03-01T05:00:00Z` | `bitcoin, monthly, crypto-prices, hit-price` | 1128663.212039 | 132036.67722 | 12.703292 |
-| 33 | Will the Iranian regime fall before 2027? (`will-the-iranian-regime-fall-by-the-end-of-2026`) | `2026-12-31T00:00:00Z` | `israel, iran, trump, world` | 986394.985125 | 182699.5534 | 12.69017 |
-| 34 | Will the US next strike Iran on February 28, 2026 (ET)? (`will-the-us-next-strike-iran-on-february-28-2026-et`) | `2026-02-28T00:00:00Z` | `israel, iran, world, middle-east` | 1609641.653752 | 40281.00324 | 12.654981 |
-| 35 | Will the Iranian regime fall by June 30? (`will-the-iranian-regime-fall-by-june-30`) | `2026-06-30T00:00:00Z` | `iran, israel, middle-east, geopolitics` | 934089.007252 | 177257.4278 | 12.644471 |
-| 36 | Sabres vs. Lightning: O/U 6.5 (`nhl-buf-tb-2026-02-28-total-6pt5`) | `2026-03-01T00:00:00Z` | `sports, nhl, games, hockey` | 830433.566508 | 214755.31885 | 12.610108 |
-| 37 | Will Trump nominate Michelle Bowman as the next Fed chair? (`will-trump-nominate-michelle-bowman-as-the-next-fed-chair`) | `2026-12-31T00:00:00Z` | `jerome-powell, politics, trump-presidency, trump` | 790372.043694 | 218512.78762 | 12.579833 |
-| 38 | Will Bitcoin reach $75,000 in February? (`will-bitcoin-reach-75000-in-february-858-936`) | `2026-03-01T05:00:00Z` | `bitcoin, monthly, crypto-prices, hit-price` | 1165606.940876 | 72164.19949 | 12.574806 |
-| 39 | Sabres vs. Lightning (`nhl-buf-tb-2026-02-28`) | `2026-03-01T00:00:00Z` | `sports, nhl, games, hockey` | 625063.117386 | 400653.58679 | 12.56714 |
-| 40 | Will Rand Paul win the 2028 Republican presidential nomination? (`will-rand-paul-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 475807.354405 | 751582.70142 | 12.533424 |
+| 1 | Khamenei out as Supreme Leader of Iran by February 28? (`khamenei-out-as-supreme-leader-of-iran-by-february-28`) | `2026-02-28T00:00:00Z` | `geopolitics, middle-east, iran, world` | 36397256.44696 | 3432394.83113 | 15.949195 |
+| 2 | Khamenei out as Supreme Leader of Iran by March 31? (`khamenei-out-as-supreme-leader-of-iran-by-march-31`) | `2026-03-31T00:00:00Z` | `politics, middle-east, geopolitics, world` | 15856486.312054 | 3602172.79825 | 15.379625 |
+| 3 | Will the Fed increase interest rates by 25+ bps after the March 2026 meeting? (`will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 1983417.442972 | 1611509.73385 | 13.723403 |
+| 4 | Will Paraguay win the 2026 FIFA World Cup? (`will-paraguay-win-the-2026-fifa-world-cup-967`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 2125953.388484 | 1259320.7852 | 13.710333 |
+| 5 | Will the Iranian regime fall by March 31? (`will-the-iranian-regime-fall-by-march-31`) | `2026-03-31T00:00:00Z` | `israel, politics, world, middle-east` | 2707561.221253 | 423836.93541 | 13.607368 |
+| 6 | Pistons vs. Magic: O/U 209.5 (`nba-det-orl-2026-03-01-total-209pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2760412.822641 | 224551.36898 | 13.46209 |
+| 7 | Pistons vs. Magic: O/U 208.5 (`nba-det-orl-2026-03-01-total-208pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2760412.822641 | 223898.53298 | 13.461362 |
+| 8 | Pistons vs. Magic: O/U 210.5 (`nba-det-orl-2026-03-01-total-210pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2760412.822641 | 223757.44498 | 13.461204 |
+| 9 | Pistons vs. Magic: O/U 206.5 (`nba-det-orl-2026-03-01-total-206pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2760412.822641 | 223043.92498 | 13.460406 |
+| 10 | Pistons vs. Magic: O/U 202.5 (`nba-det-orl-2026-03-01-total-202pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2760412.822641 | 222611.90898 | 13.459921 |
+| 11 | Will the Fed decrease interest rates by 50+ bps after the March 2026 meeting? (`will-the-fed-decrease-interest-rates-by-50-bps-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 1336098.841225 | 1655691.47474 | 13.453618 |
+| 12 | Spread: Hawks (-15.5) (`nba-por-atl-2026-03-01-spread-home-15pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 241480.10316 | 13.298737 |
+| 13 | Spread: Hawks (-7.5) (`nba-por-atl-2026-03-01-spread-home-7pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 233182.2881 | 13.289995 |
+| 14 | Spread: Hawks (-8.5) (`nba-por-atl-2026-03-01-spread-home-8pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 233163.74209 | 13.289975 |
+| 15 | Spread: Hawks (-9.5) (`nba-por-atl-2026-03-01-spread-home-9pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 232770.0896 | 13.289553 |
+| 16 | Spread: Hawks (-18.5) (`nba-por-atl-2026-03-01-spread-home-18pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 232622.82306 | 13.289395 |
+| 17 | Spread: Hawks (-14.5) (`nba-por-atl-2026-03-01-spread-home-14pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 223308.26088 | 13.279178 |
+| 18 | Spread: Hawks (-13.5) (`nba-por-atl-2026-03-01-spread-home-13pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 223182.01998 | 13.279037 |
+| 19 | Spread: Hawks (-19.5) (`nba-por-atl-2026-03-01-spread-home-19pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 223169.68998 | 13.279023 |
+| 20 | Spread: Hawks (-11.5) (`nba-por-atl-2026-03-01-spread-home-11pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 223098.27399 | 13.278943 |
+| 21 | Spread: Hawks (-16.5) (`nba-por-atl-2026-03-01-spread-home-16pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 222864.11798 | 13.278681 |
+| 22 | Spread: Hawks (-27.5) (`nba-por-atl-2026-03-01-spread-home-27pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 222718.46888 | 13.278517 |
+| 23 | Spread: Hawks (-32.5) (`nba-por-atl-2026-03-01-spread-home-32pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 222630.39598 | 13.278418 |
+| 24 | Spread: Hawks (-30.5) (`nba-por-atl-2026-03-01-spread-home-30pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 222580.71298 | 13.278363 |
+| 25 | Spread: Hawks (-22.5) (`nba-por-atl-2026-03-01-spread-home-22pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 222363.67298 | 13.278119 |
+| 26 | Spread: Hawks (-24.5) (`nba-por-atl-2026-03-01-spread-home-24pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 221757.70098 | 13.277437 |
+| 27 | Will Bitcoin reach $150,000 in March? (`will-bitcoin-reach-150k-in-march-2026`) | `2026-04-01T04:00:00Z` | `bitcoin, monthly, hit-price, crypto` | 1242649.689716 | 956647.21658 | 13.265728 |
+| 28 | Will Trump nominate Judy Shelton as the next Fed chair? (`will-trump-nominate-judy-shelton-as-the-next-fed-chair`) | `2026-12-31T00:00:00Z` | `jerome-powell, politics, trump-presidency, trump` | 1187632.493848 | 809106.29748 | 13.192153 |
+| 29 | Will Jesus Christ return before 2027? (`will-jesus-christ-return-before-2027`) | `2026-12-31T00:00:00Z` | `pop-culture, parent-for-derivative` | 783714.732885 | 2219055.57837 | 13.153409 |
+| 30 | Will Atletico Madrid win the 2025–26 La Liga? (`will-atletico-madrid-win-the-202526-la-liga`) | `2026-05-30T00:00:00Z` | `sports, soccer, la-liga` | 2429062.732532 | 79872.70425 | 13.114162 |
+| 31 | Will the Iranian regime fall by June 30? (`will-the-iranian-regime-fall-by-june-30`) | `2026-06-30T00:00:00Z` | `iran, israel, middle-east, geopolitics` | 1094802.536414 | 512183.9976 | 13.02087 |
+| 32 | Will Tim Walz win the 2028 Democratic presidential nomination? (`will-tim-walz-win-the-2028-democratic-presidential-nomination-475`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 727087.111375 | 1561305.26049 | 13.01302 |
+| 33 | US x Iran ceasefire by March 2? (`us-x-iran-ceasefire-by-march-2`) | `` | `geopolitics, politics, trump, middle-east` | 1480118.645788 | 184150.25918 | 12.976222 |
+| 34 | Will Uzbekistan win the 2026 FIFA World Cup? (`will-uzbekistan-win-the-2026-fifa-world-cup-773`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 709389.1225 | 1245426.66471 | 12.93926 |
+| 35 | Thunder vs. Mavericks (`nba-okc-dal-2026-03-01`) | `2026-03-02T01:00:00Z` | `sports, nba, games, basketball` | 687571.111494 | 1013289.20866 | 12.865824 |
+| 36 | Will there be no change in Fed interest rates after the March 2026 meeting? (`will-there-be-no-change-in-fed-interest-rates-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 798546.106806 | 644476.8381 | 12.857433 |
+| 37 | Trail Blazers vs. Hawks: O/U 242.5 (`nba-por-atl-2026-03-01-total-242pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 33813.87249 | 12.807264 |
+| 38 | Will Iran close the Strait of Hormuz by March 31? (`will-iran-close-the-strait-of-hormuz-by-march-31`) | `2026-12-31T00:00:00Z` | `foreign-policy, iran, world, politics` | 1546774.196274 | 80624.9631 | 12.800572 |
+| 39 | Panthers vs. Islanders (`nhl-fla-nyi-2026-03-01`) | `2026-03-01T23:30:00Z` | `sports, nhl, games, hockey` | 678161.757943 | 705436.95407 | 12.765643 |
+| 40 | Trail Blazers vs. Hawks: O/U 248.5 (`nba-por-atl-2026-03-01-total-248pt5`) | `2026-03-01T23:00:00Z` | `sports, nba, games, basketball` | 2129869.658084 | 26159.99861 | 12.743107 |
