@@ -1,69 +1,69 @@
 # Polymarket Filtered Markets (for Signals/Backtest)
 
-- Tokens: `760`
-- Markets: `380`
+- Tokens: `820`
+- Markets: `410`
 
 ## Top Tokens (by score)
 
 | # | Market | Outcome | Price | Vol24h | Liquidity | Tags | End |
 |---:|---|---|---:|---:|---:|---|---|
-| 1 | Will Paraguay win the 2026 FIFA World Cup? (`will-paraguay-win-the-2026-fifa-world-cup-967`) | `Yes` | 0.0025 | 2125953.39 | 1259320.79 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 2 | Will Paraguay win the 2026 FIFA World Cup? (`will-paraguay-win-the-2026-fifa-world-cup-967`) | `No` | 0.9975 | 2125953.39 | 1259320.79 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 3 | Pistons vs. Magic: O/U 209.5 (`nba-det-orl-2026-03-01-total-209pt5`) | `Over` | 0.0005 | 2760412.82 | 224551.37 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 4 | Pistons vs. Magic: O/U 209.5 (`nba-det-orl-2026-03-01-total-209pt5`) | `Under` | 0.9995 | 2760412.82 | 224551.37 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 5 | Pistons vs. Magic: O/U 208.5 (`nba-det-orl-2026-03-01-total-208pt5`) | `Over` | 0.0005 | 2760412.82 | 223898.53 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 6 | Pistons vs. Magic: O/U 208.5 (`nba-det-orl-2026-03-01-total-208pt5`) | `Under` | 0.9995 | 2760412.82 | 223898.53 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 7 | Pistons vs. Magic: O/U 210.5 (`nba-det-orl-2026-03-01-total-210pt5`) | `Over` | 0.0005 | 2760412.82 | 223757.44 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 8 | Pistons vs. Magic: O/U 210.5 (`nba-det-orl-2026-03-01-total-210pt5`) | `Under` | 0.9995 | 2760412.82 | 223757.44 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 9 | Pistons vs. Magic: O/U 206.5 (`nba-det-orl-2026-03-01-total-206pt5`) | `Over` | 0.0005 | 2760412.82 | 223043.92 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 10 | Pistons vs. Magic: O/U 206.5 (`nba-det-orl-2026-03-01-total-206pt5`) | `Under` | 0.9995 | 2760412.82 | 223043.92 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 11 | Pistons vs. Magic: O/U 202.5 (`nba-det-orl-2026-03-01-total-202pt5`) | `Over` | 0.0005 | 2760412.82 | 222611.91 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 12 | Pistons vs. Magic: O/U 202.5 (`nba-det-orl-2026-03-01-total-202pt5`) | `Under` | 0.9995 | 2760412.82 | 222611.91 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 13 | Spread: Hawks (-15.5) (`nba-por-atl-2026-03-01-spread-home-15pt5`) | `Hawks` | 0.9995 | 2129869.66 | 241480.10 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 14 | Spread: Hawks (-15.5) (`nba-por-atl-2026-03-01-spread-home-15pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 241480.10 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 15 | Spread: Hawks (-7.5) (`nba-por-atl-2026-03-01-spread-home-7pt5`) | `Hawks` | 0.9995 | 2129869.66 | 233182.29 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 16 | Spread: Hawks (-7.5) (`nba-por-atl-2026-03-01-spread-home-7pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 233182.29 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 17 | Spread: Hawks (-8.5) (`nba-por-atl-2026-03-01-spread-home-8pt5`) | `Hawks` | 0.9995 | 2129869.66 | 233163.74 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 18 | Spread: Hawks (-8.5) (`nba-por-atl-2026-03-01-spread-home-8pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 233163.74 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 19 | Spread: Hawks (-9.5) (`nba-por-atl-2026-03-01-spread-home-9pt5`) | `Hawks` | 0.9995 | 2129869.66 | 232770.09 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 20 | Spread: Hawks (-9.5) (`nba-por-atl-2026-03-01-spread-home-9pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 232770.09 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 21 | Spread: Hawks (-18.5) (`nba-por-atl-2026-03-01-spread-home-18pt5`) | `Hawks` | 0.9995 | 2129869.66 | 232622.82 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 22 | Spread: Hawks (-18.5) (`nba-por-atl-2026-03-01-spread-home-18pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 232622.82 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 23 | Spread: Hawks (-14.5) (`nba-por-atl-2026-03-01-spread-home-14pt5`) | `Hawks` | 0.9995 | 2129869.66 | 223308.26 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 24 | Spread: Hawks (-14.5) (`nba-por-atl-2026-03-01-spread-home-14pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 223308.26 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 25 | Spread: Hawks (-13.5) (`nba-por-atl-2026-03-01-spread-home-13pt5`) | `Hawks` | 0.9995 | 2129869.66 | 223182.02 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 26 | Spread: Hawks (-13.5) (`nba-por-atl-2026-03-01-spread-home-13pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 223182.02 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 27 | Spread: Hawks (-19.5) (`nba-por-atl-2026-03-01-spread-home-19pt5`) | `Hawks` | 0.9995 | 2129869.66 | 223169.69 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 28 | Spread: Hawks (-19.5) (`nba-por-atl-2026-03-01-spread-home-19pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 223169.69 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 29 | Spread: Hawks (-11.5) (`nba-por-atl-2026-03-01-spread-home-11pt5`) | `Hawks` | 0.9995 | 2129869.66 | 223098.27 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 30 | Spread: Hawks (-11.5) (`nba-por-atl-2026-03-01-spread-home-11pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 223098.27 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 31 | Spread: Hawks (-16.5) (`nba-por-atl-2026-03-01-spread-home-16pt5`) | `Hawks` | 0.9995 | 2129869.66 | 222864.12 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 32 | Spread: Hawks (-16.5) (`nba-por-atl-2026-03-01-spread-home-16pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 222864.12 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 33 | Spread: Hawks (-27.5) (`nba-por-atl-2026-03-01-spread-home-27pt5`) | `Hawks` | 0.9995 | 2129869.66 | 222718.47 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 34 | Spread: Hawks (-27.5) (`nba-por-atl-2026-03-01-spread-home-27pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 222718.47 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 35 | Spread: Hawks (-32.5) (`nba-por-atl-2026-03-01-spread-home-32pt5`) | `Hawks` | 0.9995 | 2129869.66 | 222630.40 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 36 | Spread: Hawks (-32.5) (`nba-por-atl-2026-03-01-spread-home-32pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 222630.40 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 37 | Spread: Hawks (-30.5) (`nba-por-atl-2026-03-01-spread-home-30pt5`) | `Hawks` | 0.9995 | 2129869.66 | 222580.71 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 38 | Spread: Hawks (-30.5) (`nba-por-atl-2026-03-01-spread-home-30pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 222580.71 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 39 | Spread: Hawks (-22.5) (`nba-por-atl-2026-03-01-spread-home-22pt5`) | `Hawks` | 0.9995 | 2129869.66 | 222363.67 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 40 | Spread: Hawks (-22.5) (`nba-por-atl-2026-03-01-spread-home-22pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 222363.67 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 41 | Spread: Hawks (-24.5) (`nba-por-atl-2026-03-01-spread-home-24pt5`) | `Hawks` | 0.9995 | 2129869.66 | 221757.70 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 42 | Spread: Hawks (-24.5) (`nba-por-atl-2026-03-01-spread-home-24pt5`) | `Trail Blazers` | 0.0005 | 2129869.66 | 221757.70 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 43 | Will Atletico Madrid win the 2025–26 La Liga? (`will-atletico-madrid-win-the-202526-la-liga`) | `Yes` | 0.0035 | 2429062.73 | 79872.70 | `sports, soccer, la-liga` | `2026-05-30T00:00:00Z` |
-| 44 | Will Atletico Madrid win the 2025–26 La Liga? (`will-atletico-madrid-win-the-202526-la-liga`) | `No` | 0.9965 | 2429062.73 | 79872.70 | `sports, soccer, la-liga` | `2026-05-30T00:00:00Z` |
-| 45 | Will Uzbekistan win the 2026 FIFA World Cup? (`will-uzbekistan-win-the-2026-fifa-world-cup-773`) | `Yes` | 0.0015 | 709389.12 | 1245426.66 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 46 | Will Uzbekistan win the 2026 FIFA World Cup? (`will-uzbekistan-win-the-2026-fifa-world-cup-773`) | `No` | 0.9985 | 709389.12 | 1245426.66 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 47 | Thunder vs. Mavericks (`nba-okc-dal-2026-03-01`) | `Thunder` | 0.9995 | 687571.11 | 1013289.21 | `sports, nba, games, basketball` | `2026-03-02T01:00:00Z` |
-| 48 | Thunder vs. Mavericks (`nba-okc-dal-2026-03-01`) | `Mavericks` | 0.0005 | 687571.11 | 1013289.21 | `sports, nba, games, basketball` | `2026-03-02T01:00:00Z` |
-| 49 | Trail Blazers vs. Hawks: O/U 242.5 (`nba-por-atl-2026-03-01-total-242pt5`) | `Over` | 0.0005 | 2129869.66 | 33813.87 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 50 | Trail Blazers vs. Hawks: O/U 242.5 (`nba-por-atl-2026-03-01-total-242pt5`) | `Under` | 0.9995 | 2129869.66 | 33813.87 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 51 | Panthers vs. Islanders (`nhl-fla-nyi-2026-03-01`) | `Panthers` | 0.0005 | 678161.76 | 705436.95 | `sports, nhl, games, hockey` | `2026-03-01T23:30:00Z` |
-| 52 | Panthers vs. Islanders (`nhl-fla-nyi-2026-03-01`) | `Islanders` | 0.9995 | 678161.76 | 705436.95 | `sports, nhl, games, hockey` | `2026-03-01T23:30:00Z` |
-| 53 | Trail Blazers vs. Hawks: O/U 248.5 (`nba-por-atl-2026-03-01-total-248pt5`) | `Over` | 0.0005 | 2129869.66 | 26160.00 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 54 | Trail Blazers vs. Hawks: O/U 248.5 (`nba-por-atl-2026-03-01-total-248pt5`) | `Under` | 0.9995 | 2129869.66 | 26160.00 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 55 | Trail Blazers vs. Hawks: O/U 240.5 (`nba-por-atl-2026-03-01-total-240pt5`) | `Over` | 0.0005 | 2129869.66 | 24504.05 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 56 | Trail Blazers vs. Hawks: O/U 240.5 (`nba-por-atl-2026-03-01-total-240pt5`) | `Under` | 0.9995 | 2129869.66 | 24504.05 | `sports, nba, games, basketball` | `2026-03-01T23:00:00Z` |
-| 57 | Will New Zealand win the 2026 FIFA World Cup? (`will-new-zealand-win-the-2026-fifa-world-cup-635`) | `Yes` | 0.0015 | 493037.22 | 1384124.08 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 58 | Will New Zealand win the 2026 FIFA World Cup? (`will-new-zealand-win-the-2026-fifa-world-cup-635`) | `No` | 0.9985 | 493037.22 | 1384124.08 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 59 | Thunder vs. Mavericks: 1H O/U 119.5 (`nba-okc-dal-2026-03-01-1h-total-119pt5`) | `Over` | 0.0005 | 893210.68 | 227936.28 | `sports, nba, games, basketball` | `2026-03-02T01:00:00Z` |
-| 60 | Thunder vs. Mavericks: 1H O/U 119.5 (`nba-okc-dal-2026-03-01-1h-total-119pt5`) | `Under` | 0.9995 | 893210.68 | 227936.28 | `sports, nba, games, basketball` | `2026-03-02T01:00:00Z` |
+| 1 | Will the Indiana Pacers win the 2026 NBA Finals? (`will-the-indiana-pacers-win-the-2026-nba-finals`) | `Yes` | 0.0005 | 12179867.24 | 299284.44 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 2 | Will the Indiana Pacers win the 2026 NBA Finals? (`will-the-indiana-pacers-win-the-2026-nba-finals`) | `No` | 0.9995 | 12179867.24 | 299284.44 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 3 | Celtics vs. Bucks (`nba-bos-mil-2026-03-02`) | `Celtics` | 0.9995 | 3567652.98 | 941588.70 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 4 | Celtics vs. Bucks (`nba-bos-mil-2026-03-02`) | `Bucks` | 0.0005 | 3567652.98 | 941588.70 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 5 | Will Atletico Madrid win the 2025–26 La Liga? (`will-atletico-madrid-win-the-202526-la-liga`) | `Yes` | 0.0070 | 4401155.91 | 77946.24 | `sports, soccer, la-liga` | `2026-05-30T00:00:00Z` |
+| 6 | Will Atletico Madrid win the 2025–26 La Liga? (`will-atletico-madrid-win-the-202526-la-liga`) | `No` | 0.9930 | 4401155.91 | 77946.24 | `sports, soccer, la-liga` | `2026-05-30T00:00:00Z` |
+| 7 | Will the Charlotte Hornets win the 2026 NBA Finals? (`will-the-charlotte-hornets-win-the-2026-nba-finals`) | `Yes` | 0.0075 | 2035157.46 | 654953.33 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 8 | Will the Charlotte Hornets win the 2026 NBA Finals? (`will-the-charlotte-hornets-win-the-2026-nba-finals`) | `No` | 0.9925 | 2035157.46 | 654953.33 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 9 | Rockets vs. Wizards (`nba-hou-was-2026-03-02`) | `Rockets` | 0.9995 | 1631050.11 | 833030.35 | `sports, nba, games, basketball` | `2026-03-03T00:00:00Z` |
+| 10 | Rockets vs. Wizards (`nba-hou-was-2026-03-02`) | `Wizards` | 0.0005 | 1631050.11 | 833030.35 | `sports, nba, games, basketball` | `2026-03-03T00:00:00Z` |
+| 11 | Myles Turner: Points O/U 11.5 (`nba-bos-mil-2026-03-02-points-myles-turner-11pt5`) | `Yes` | 0.0005 | 5814192.45 | 20763.73 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 12 | Myles Turner: Points O/U 11.5 (`nba-bos-mil-2026-03-02-points-myles-turner-11pt5`) | `No` | 0.9995 | 5814192.45 | 20763.73 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 13 | Kevin Porter Jr.: Rebounds O/U 5.5 (`nba-bos-mil-2026-03-02-rebounds-kevin-porter-jr-5pt5`) | `Yes` | 0.0005 | 5814192.45 | 20313.13 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 14 | Kevin Porter Jr.: Rebounds O/U 5.5 (`nba-bos-mil-2026-03-02-rebounds-kevin-porter-jr-5pt5`) | `No` | 0.9995 | 5814192.45 | 20313.13 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 15 | Kevin Porter Jr.: Assists O/U 6.5 (`nba-bos-mil-2026-03-02-assists-kevin-porter-jr-6pt5`) | `Yes` | 0.0005 | 5814192.45 | 20169.73 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 16 | Kevin Porter Jr.: Assists O/U 6.5 (`nba-bos-mil-2026-03-02-assists-kevin-porter-jr-6pt5`) | `No` | 0.9995 | 5814192.45 | 20169.73 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 17 | Payton Pritchard: Assists O/U 6.5 (`nba-bos-mil-2026-03-02-assists-payton-pritchard-6pt5`) | `Yes` | 0.9995 | 5814192.45 | 18436.76 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 18 | Payton Pritchard: Assists O/U 6.5 (`nba-bos-mil-2026-03-02-assists-payton-pritchard-6pt5`) | `No` | 0.0005 | 5814192.45 | 18436.76 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 19 | Derrick White: Assists O/U 6.5 (`nba-bos-mil-2026-03-02-assists-derrick-white-6pt5`) | `Yes` | 0.9995 | 5814192.45 | 18134.66 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 20 | Derrick White: Assists O/U 6.5 (`nba-bos-mil-2026-03-02-assists-derrick-white-6pt5`) | `No` | 0.0005 | 5814192.45 | 18134.66 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 21 | Clippers vs. Warriors (`nba-lac-gsw-2026-03-02`) | `Clippers` | 0.1850 | 1804937.03 | 169739.41 | `sports, nba, games, basketball` | `2026-03-03T03:00:00Z` |
+| 22 | Clippers vs. Warriors (`nba-lac-gsw-2026-03-02`) | `Warriors` | 0.8150 | 1804937.03 | 169739.41 | `sports, nba, games, basketball` | `2026-03-03T03:00:00Z` |
+| 23 | Blue Jackets vs. Rangers (`nhl-cbj-nyr-2026-03-02`) | `Blue Jackets` | 0.9995 | 1052829.54 | 717954.55 | `sports, nhl, games, hockey` | `2026-03-03T00:00:00Z` |
+| 24 | Blue Jackets vs. Rangers (`nhl-cbj-nyr-2026-03-02`) | `Rangers` | 0.0005 | 1052829.54 | 717954.55 | `sports, nhl, games, hockey` | `2026-03-03T00:00:00Z` |
+| 25 | Bub Carrington: Assists O/U 4.5 (`nba-hou-was-2026-03-02-assists-bub-carrington-4pt5`) | `Yes` | 0.0005 | 3427211.68 | 21656.91 | `sports, nba, games, basketball` | `2026-03-03T00:00:00Z` |
+| 26 | Bub Carrington: Assists O/U 4.5 (`nba-hou-was-2026-03-02-assists-bub-carrington-4pt5`) | `No` | 0.9995 | 3427211.68 | 21656.91 | `sports, nba, games, basketball` | `2026-03-03T00:00:00Z` |
+| 27 | Clint Capela: Rebounds O/U 4.5 (`nba-hou-was-2026-03-02-rebounds-clint-capela-4pt5`) | `Yes` | 0.9995 | 3427211.68 | 20223.27 | `sports, nba, games, basketball` | `2026-03-03T00:00:00Z` |
+| 28 | Clint Capela: Rebounds O/U 4.5 (`nba-hou-was-2026-03-02-rebounds-clint-capela-4pt5`) | `No` | 0.0005 | 3427211.68 | 20223.27 | `sports, nba, games, basketball` | `2026-03-03T00:00:00Z` |
+| 29 | Bub Carrington: Rebounds O/U 2.5 (`nba-hou-was-2026-03-02-rebounds-bub-carrington-2pt5`) | `Yes` | 0.9995 | 3427211.68 | 20217.66 | `sports, nba, games, basketball` | `2026-03-03T00:00:00Z` |
+| 30 | Bub Carrington: Rebounds O/U 2.5 (`nba-hou-was-2026-03-02-rebounds-bub-carrington-2pt5`) | `No` | 0.0005 | 3427211.68 | 20217.66 | `sports, nba, games, basketball` | `2026-03-03T00:00:00Z` |
+| 31 | Spread: Celtics (-2.5) (`nba-bos-mil-2026-03-02-spread-away-2pt5`) | `Celtics` | 0.9995 | 1068918.32 | 481286.17 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 32 | Spread: Celtics (-2.5) (`nba-bos-mil-2026-03-02-spread-away-2pt5`) | `Bucks` | 0.0005 | 1068918.32 | 481286.17 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 33 | Bub Carrington: Points O/U 9.5 (`nba-hou-was-2026-03-02-points-bub-carrington-9pt5`) | `Yes` | 0.9995 | 3427211.68 | 18207.51 | `sports, nba, games, basketball` | `2026-03-03T00:00:00Z` |
+| 34 | Bub Carrington: Points O/U 9.5 (`nba-hou-was-2026-03-02-points-bub-carrington-9pt5`) | `No` | 0.0005 | 3427211.68 | 18207.51 | `sports, nba, games, basketball` | `2026-03-03T00:00:00Z` |
+| 35 | Rockets vs. Wizards: O/U 225.5 (`nba-hou-was-2026-03-02-total-225pt5`) | `Over` | 0.9995 | 1018210.83 | 263593.56 | `sports, nba, games, basketball` | `2026-03-03T00:00:00Z` |
+| 36 | Rockets vs. Wizards: O/U 225.5 (`nba-hou-was-2026-03-02-total-225pt5`) | `Under` | 0.0005 | 1018210.83 | 263593.56 | `sports, nba, games, basketball` | `2026-03-03T00:00:00Z` |
+| 37 | Clippers vs. Warriors: 1H O/U 104.5 (`nba-lac-gsw-2026-03-02-1h-total-104pt5`) | `Over` | 0.0005 | 2126474.68 | 29140.53 | `sports, nba, games, basketball` | `2026-03-03T03:00:00Z` |
+| 38 | Clippers vs. Warriors: 1H O/U 104.5 (`nba-lac-gsw-2026-03-02-1h-total-104pt5`) | `Under` | 0.9995 | 2126474.68 | 29140.53 | `sports, nba, games, basketball` | `2026-03-03T03:00:00Z` |
+| 39 | Will Jordan win the 2026 FIFA World Cup? (`will-jordan-win-the-2026-fifa-world-cup-233`) | `Yes` | 0.0015 | 525519.99 | 1353613.85 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 40 | Will Jordan win the 2026 FIFA World Cup? (`will-jordan-win-the-2026-fifa-world-cup-233`) | `No` | 0.9985 | 525519.99 | 1353613.85 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 41 | Will Egypt win the 2026 FIFA World Cup? (`will-egypt-win-the-2026-fifa-world-cup`) | `Yes` | 0.0045 | 408616.74 | 1300605.93 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 42 | Will Egypt win the 2026 FIFA World Cup? (`will-egypt-win-the-2026-fifa-world-cup`) | `No` | 0.9955 | 408616.74 | 1300605.93 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 43 | Will the Colorado Avalanche win the 2026 NHL Stanley Cup? (`will-the-colorado-avalanche-win-the-2026-nhl-stanley-cup`) | `Yes` | 0.2075 | 968834.45 | 105097.77 | `sports, hockey, nhl, stanley-cup` | `2026-06-30T00:00:00Z` |
+| 44 | Will the Colorado Avalanche win the 2026 NHL Stanley Cup? (`will-the-colorado-avalanche-win-the-2026-nhl-stanley-cup`) | `No` | 0.7925 | 968834.45 | 105097.77 | `sports, hockey, nhl, stanley-cup` | `2026-06-30T00:00:00Z` |
+| 45 | Will Iran win the 2026 FIFA World Cup? (`will-iran-win-the-2026-fifa-world-cup-788`) | `Yes` | 0.0025 | 397687.34 | 1183659.79 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 46 | Will Iran win the 2026 FIFA World Cup? (`will-iran-win-the-2026-fifa-world-cup-788`) | `No` | 0.9975 | 397687.34 | 1183659.79 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 47 | Will the Milwaukee Bucks win the 2026 NBA Finals? (`will-the-milwaukee-bucks-win-the-2026-nba-finals`) | `Yes` | 0.0015 | 441201.91 | 858895.04 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 48 | Will the Milwaukee Bucks win the 2026 NBA Finals? (`will-the-milwaukee-bucks-win-the-2026-nba-finals`) | `No` | 0.9985 | 441201.91 | 858895.04 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 49 | Nuggets vs. Jazz: 1H O/U 119.5 (`nba-den-uta-2026-03-02-1h-total-119pt5`) | `Over` | 0.9995 | 1541649.73 | 24882.99 | `sports, nba, games, basketball` | `2026-03-03T02:00:00Z` |
+| 50 | Nuggets vs. Jazz: 1H O/U 119.5 (`nba-den-uta-2026-03-02-1h-total-119pt5`) | `Under` | 0.0005 | 1541649.73 | 24882.99 | `sports, nba, games, basketball` | `2026-03-03T02:00:00Z` |
+| 51 | Will Haiti win the 2026 FIFA World Cup? (`will-haiti-win-the-2026-fifa-world-cup`) | `Yes` | 0.0015 | 343192.48 | 1547012.42 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 52 | Will Haiti win the 2026 FIFA World Cup? (`will-haiti-win-the-2026-fifa-world-cup`) | `No` | 0.9985 | 343192.48 | 1547012.42 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 53 | Celtics vs. Bucks: O/U 216.5 (`nba-bos-mil-2026-03-02-total-216pt5`) | `Over` | 0.0005 | 684626.86 | 198001.85 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 54 | Celtics vs. Bucks: O/U 216.5 (`nba-bos-mil-2026-03-02-total-216pt5`) | `Under` | 0.9995 | 684626.86 | 198001.85 | `sports, nba, games, basketball` | `2026-03-03T00:30:00Z` |
+| 55 | Nuggets vs. Jazz (`nba-den-uta-2026-03-02`) | `Nuggets` | 0.7850 | 824207.13 | 69244.84 | `sports, nba, games, basketball` | `2026-03-03T02:00:00Z` |
+| 56 | Nuggets vs. Jazz (`nba-den-uta-2026-03-02`) | `Jazz` | 0.2150 | 824207.13 | 69244.84 | `sports, nba, games, basketball` | `2026-03-03T02:00:00Z` |
+| 57 | Will Villarreal win the 2025–26 La Liga? (`will-villarreal-win-the-202526-la-liga`) | `Yes` | 0.0025 | 605017.06 | 159346.67 | `sports, soccer, la-liga` | `2026-05-30T00:00:00Z` |
+| 58 | Will Villarreal win the 2025–26 La Liga? (`will-villarreal-win-the-202526-la-liga`) | `No` | 0.9975 | 605017.06 | 159346.67 | `sports, soccer, la-liga` | `2026-05-30T00:00:00Z` |
+| 59 | Will the Atlanta Hawks win the 2026 NBA Finals? (`will-the-atlanta-hawks-win-the-2026-nba-finals`) | `Yes` | 0.0035 | 337147.80 | 733002.19 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 60 | Will the Atlanta Hawks win the 2026 NBA Finals? (`will-the-atlanta-hawks-win-the-2026-nba-finals`) | `No` | 0.9965 | 337147.80 | 733002.19 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
