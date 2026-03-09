@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-08",
-  "generated_at_utc": "2026-03-08T04:16:06.265228+00:00",
+  "date": "2026-03-09",
+  "generated_at_utc": "2026-03-09T04:22:37.425313+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -15,12 +15,12 @@
       "market_slug": "will-lens-win-the-202526-french-ligue-1",
       "question": "Will Lens win the 2025\u201326 French Ligue 1?",
       "outcome": "No",
-      "price": 0.858,
-      "fair": 0.929214,
-      "edge": 0.071214,
-      "z": -1.6305,
-      "liquidity": 16486.88175,
-      "volume24h": 55042.973752,
+      "price": 0.85,
+      "fair": 0.9145,
+      "edge": 0.0645,
+      "z": -1.2633,
+      "liquidity": 16357.9368,
+      "volume24h": 84467.898619,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -34,11 +34,11 @@
       "question": "Will Manchester City win the 2025\u201326 English Premier League?",
       "outcome": "Yes",
       "price": 0.185,
-      "fair": 0.248571,
-      "edge": 0.063571,
-      "z": -0.7706,
-      "liquidity": 883526.3677,
-      "volume24h": 48137.897259,
+      "fair": 0.226429,
+      "edge": 0.041429,
+      "z": -0.5579,
+      "liquidity": 930511.1442,
+      "volume24h": 21846.695615,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -52,11 +52,11 @@
       "question": "Will Arsenal win the 2025\u201326 English Premier League?",
       "outcome": "No",
       "price": 0.195,
-      "fair": 0.255714,
-      "edge": 0.060714,
-      "z": -0.7264,
-      "liquidity": 722117.4595,
-      "volume24h": 43139.496328,
+      "fair": 0.234286,
+      "edge": 0.039286,
+      "z": -0.5187,
+      "liquidity": 750929.4533,
+      "volume24h": 57051.885352,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -65,22 +65,24 @@
       "end_date": "2026-05-27T00:00:00Z"
     },
     {
-      "token_id": "69833456690136644541052533876758499587133457040620330400923606566331654948227",
-      "market_slug": "will-lewis-hamilton-be-the-2026-f1-drivers-champion",
-      "question": "Will Lewis Hamilton be the 2026 F1 Drivers' Champion?",
+      "token_id": "34119601935291220616728117106690337057964105103638371147174952394298971933530",
+      "market_slug": "will-cade-cunningham-win-the-20252026-nba-mvp",
+      "question": "Will Cade Cunningham win the 2025\u20132026 NBA MVP?",
       "outcome": "Yes",
-      "price": 0.05,
-      "fair": 0.085786,
-      "edge": 0.035786,
-      "z": -2.059,
-      "liquidity": 90836.06521,
-      "volume24h": 138166.79526,
+      "price": 0.0265,
+      "fair": 0.056786,
+      "edge": 0.030286,
+      "z": -1.825,
+      "liquidity": 39946.37167,
+      "volume24h": 27688.660743,
       "tag_slugs": [
         "sports",
-        "formula1",
-        "f1"
+        "nba",
+        "mvp",
+        "awards",
+        "hide-from-new"
       ],
-      "end_date": "2026-12-06T00:00:00Z"
+      "end_date": "2026-06-10T00:00:00Z"
     }
   ]
 }
