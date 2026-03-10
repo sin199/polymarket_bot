@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-09",
-  "generated_at_utc": "2026-03-09T04:22:37.425313+00:00",
+  "date": "2026-03-10",
+  "generated_at_utc": "2026-03-10T04:13:47.067307+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,78 +11,24 @@
   },
   "signals": [
     {
-      "token_id": "32562890083332327801535125145831767630420757200775626196821202901319165279557",
-      "market_slug": "will-lens-win-the-202526-french-ligue-1",
-      "question": "Will Lens win the 2025\u201326 French Ligue 1?",
+      "token_id": "68988781087071608596579516085819336301201525599500826069950065091990393143710",
+      "market_slug": "will-the-boston-celtics-win-the-2026-nba-finals",
+      "question": "Will the Boston Celtics win the 2026 NBA Finals?",
       "outcome": "No",
-      "price": 0.85,
-      "fair": 0.9145,
-      "edge": 0.0645,
-      "z": -1.2633,
-      "liquidity": 16357.9368,
-      "volume24h": 84467.898619,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "ligue-1"
-      ],
-      "end_date": "2026-05-30T00:00:00Z"
-    },
-    {
-      "token_id": "78140458432174397862436707256368409182467606418188760097873260862383336868084",
-      "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
-      "question": "Will Manchester City win the 2025\u201326 English Premier League?",
-      "outcome": "Yes",
-      "price": 0.185,
-      "fair": 0.226429,
-      "edge": 0.041429,
-      "z": -0.5579,
-      "liquidity": 930511.1442,
-      "volume24h": 21846.695615,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "epl"
-      ],
-      "end_date": "2026-05-27T00:00:00Z"
-    },
-    {
-      "token_id": "110702402419434606997240498590139657923776420245193392095489394526960556962226",
-      "market_slug": "will-arsenal-win-the-202526-english-premier-league",
-      "question": "Will Arsenal win the 2025\u201326 English Premier League?",
-      "outcome": "No",
-      "price": 0.195,
-      "fair": 0.234286,
-      "edge": 0.039286,
-      "z": -0.5187,
-      "liquidity": 750929.4533,
-      "volume24h": 57051.885352,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "epl"
-      ],
-      "end_date": "2026-05-27T00:00:00Z"
-    },
-    {
-      "token_id": "34119601935291220616728117106690337057964105103638371147174952394298971933530",
-      "market_slug": "will-cade-cunningham-win-the-20252026-nba-mvp",
-      "question": "Will Cade Cunningham win the 2025\u20132026 NBA MVP?",
-      "outcome": "Yes",
-      "price": 0.0265,
-      "fair": 0.056786,
-      "edge": 0.030286,
-      "z": -1.825,
-      "liquidity": 39946.37167,
-      "volume24h": 27688.660743,
+      "price": 0.8705,
+      "fair": 0.900857,
+      "edge": 0.030357,
+      "z": -1.6942,
+      "liquidity": 182431.58316,
+      "volume24h": 68225.873558,
       "tag_slugs": [
         "sports",
         "nba",
-        "mvp",
-        "awards",
-        "hide-from-new"
+        "nba-finals",
+        "basketball",
+        "nba-champion"
       ],
-      "end_date": "2026-06-10T00:00:00Z"
+      "end_date": "2026-07-01T00:00:00Z"
     }
   ]
 }
