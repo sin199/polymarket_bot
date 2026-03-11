@@ -1,53 +1,53 @@
 # Polymarket Daily Market Snapshot (Top Tradable Markets)
 
-- Snapshot UTC: `2026-03-10T04:13:46.358413+00:00`
-- Active events scanned: `7923`
-- Tradable events: `7869`
-- Tradable markets: `34798`
+- Snapshot UTC: `2026-03-11T04:14:06.017880+00:00`
+- Active events scanned: `8097`
+- Tradable events: `8043`
+- Tradable markets: `35701`
 - Top markets stored: `1000`
-- Tags in top set: `259`
+- Tags in top set: `239`
 
 ## Top Markets (by score)
 
 | # | Market | End | Tags | Vol24h | Liquidity | Score |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Will the Fed increase interest rates by 25+ bps after the March 2026 meeting? (`will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 8073123.025141 | 2290048.07865 | 14.793857 |
-| 2 | Nuggets vs. Thunder (`nba-den-okc-2026-03-09`) | `2026-03-09T23:30:00Z` | `sports, nba, games, basketball` | 7101121.739434 | 3118070.99588 | 14.781216 |
-| 3 | Will the Fed decrease interest rates by 50+ bps after the March 2026 meeting? (`will-the-fed-decrease-interest-rates-by-50-bps-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 4811067.894769 | 4988523.82945 | 14.626164 |
-| 4 | Will Chelsea win the 2025–26 English Premier League? (`will-chelsea-win-the-202526-english-premier-league`) | `2026-05-27T00:00:00Z` | `sports, soccer, epl` | 5099577.8 | 439226.43676 | 14.059461 |
-| 5 | Warriors vs. Jazz (`nba-gsw-uta-2026-03-09`) | `2026-03-10T01:00:00Z` | `sports, nba, games, basketball` | 3050031.268567 | 1751962.41439 | 14.045526 |
-| 6 | Grizzlies vs. Nets (`nba-mem-bkn-2026-03-09`) | `2026-03-09T23:30:00Z` | `sports, nba, games, basketball` | 2428365.088064 | 1498021.68911 | 13.846825 |
-| 7 | Will the Fed decrease interest rates by 25 bps after the March 2026 meeting? (`will-the-fed-decrease-interest-rates-by-25-bps-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 2533901.060502 | 1068748.5689 | 13.79219 |
-| 8 | Will Iran strike Israel on March 4? (`will-iran-strike-israel-on-march-4`) | `` | `politics, iran, geopolitics, world` | 1213277.3 | 4169613.83192 | 13.617019 |
-| 9 | Will the Iranian regime fall by March 31? (`will-the-iranian-regime-fall-by-march-31`) | `2026-03-31T00:00:00Z` | `israel, politics, world, middle-east` | 1837310.283024 | 1080324.96724 | 13.569863 |
-| 10 | Will there be no change in Fed interest rates after the March 2026 meeting? (`will-there-be-no-change-in-fed-interest-rates-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 1508781.723024 | 1456989.31677 | 13.50674 |
-| 11 | Will Iran close the Strait of Hormuz by March 31? (`will-iran-close-the-strait-of-hormuz-by-march-31`) | `2026-12-31T00:00:00Z` | `foreign-policy, iran, world, politics` | 2087488.248949 | 321713.83328 | 13.356386 |
-| 12 | Will Jesus Christ return before 2027? (`will-jesus-christ-return-before-2027`) | `2026-12-31T00:00:00Z` | `pop-culture, parent-for-derivative` | 1056530.8465 | 1768088.53747 | 13.305704 |
-| 13 | Will the Iranian regime fall by June 30? (`will-the-iranian-regime-fall-by-june-30`) | `2026-06-30T00:00:00Z` | `iran, israel, middle-east, geopolitics` | 1407730.893454 | 775954.1599 | 13.300706 |
-| 14 | Knicks vs. Clippers (`nba-nyk-lac-2026-03-09`) | `2026-03-10T02:00:00Z` | `sports, nba, games, basketball` | 3182893.434727 | 78026.0205 | 13.297514 |
-| 15 | Senators vs. Canucks (`nhl-ott-van-2026-03-09`) | `2026-03-10T01:00:00Z` | `sports, nhl, games, hockey` | 1096267.572701 | 759283.18799 | 13.120229 |
-| 16 | Will Bitcoin reach $150,000 in March? (`will-bitcoin-reach-150k-in-march-2026`) | `2026-04-01T04:00:00Z` | `bitcoin, monthly, hit-price, crypto` | 733151.894053 | 2179177.58905 | 13.102191 |
-| 17 | Will Trump say "Jesus" this week? (March 8) (`will-trump-say-jesus-this-week-march-8`) | `2026-03-08T00:00:00Z` | `mention-markets, politics, trump` | 886017.434316 | 1266142.78761 | 13.099017 |
-| 18 | US x Iran ceasefire by March 15? (`us-x-iran-ceasefire-by-march-15`) | `` | `geopolitics, politics, trump, middle-east` | 1359714.571096 | 268561.7144 | 13.01116 |
-| 19 | Will Crude Oil (CL) hit (HIGH) $200 by end of March? (`will-crude-oil-cl-hit-high-200-by-end-of-march-926`) | `2026-03-31T00:00:00Z` | `nymex-crude-oil-futures, commodities, oil, iran` | 995190.08409 | 546957.68138 | 12.970515 |
-| 20 | US forces enter Iran by March 14? (`us-forces-enter-iran-by-march-14-337`) | `2026-03-01T00:00:00Z` | `trump, geopolitics, iran, military-strikes` | 1447572.690914 | 181223.0895 | 12.956652 |
-| 21 | Will Phạm Thị Thanh Trà be the next Prime Minister of Vietnam? (`will-phm-th-thanh-tr-be-the-next-prime-minister-of-vietnam`) | `2026-01-25T00:00:00Z` | `vietnam, elections, global-elections, world` | 3301453.424439 | 16970.42801 | 12.941733 |
-| 22 | Will Australia win the 2026 FIFA World Cup? (`will-australia-win-the-2026-fifa-world-cup-816`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 1139114.209329 | 250834.12411 | 12.870171 |
-| 23 | BNP Paribas Open: Carlos Alcaraz vs Arthur Rinderknech (`atp-alcaraz-rinderk-2026-03-09`) | `2026-03-16T18:00:00Z` | `tennis, sports, games` | 995835.747901 | 341730.31719 | 12.853382 |
-| 24 | Will FC Barcelona win on 2026-03-10? (`ucl-new-fcb1-2026-03-10-fcb1`) | `2026-03-10T20:00:00Z` | `sports, ucl, soccer, games` | 692274.851376 | 756793.1658 | 12.797629 |
-| 25 | Spread: Grizzlies (-2.5) (`nba-mem-bkn-2026-03-09-spread-away-2pt5`) | `2026-03-09T23:30:00Z` | `sports, nba, games, basketball` | 689599.684038 | 762708.36424 | 12.796866 |
-| 26 | US x Iran ceasefire by March 31? (`us-x-iran-ceasefire-by-march-31`) | `` | `geopolitics, politics, trump, middle-east` | 1127694.082606 | 160100.3327 | 12.750871 |
-| 27 | Will Gavin Newsom win the 2028 Democratic presidential nomination? (`will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 660699.740855 | 672168.67515 | 12.735306 |
-| 28 | US forces enter Iran by March 31? (`us-forces-enter-iran-by-march-31-222-191-243-517-878-439-519`) | `2026-03-01T00:00:00Z` | `trump, geopolitics, iran, military-strikes` | 1015988.344937 | 191768.3043 | 12.722973 |
-| 29 | Will Wes Moore win the 2028 Democratic presidential nomination? (`will-wes-moore-win-the-2028-democratic-presidential-nomination-714`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 760433.868994 | 412641.35361 | 12.711736 |
-| 30 | Will Andy Beshear win the 2028 US Presidential Election? (`will-andy-beshear-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, us-presidential-election, elections` | 754863.878905 | 401464.52493 | 12.699725 |
-| 31 | Will Saudi Arabia win the 2026 FIFA World Cup? (`will-saudi-arabia-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 469082.675 | 1518513.50443 | 12.699286 |
-| 32 | Will Crude Oil (CL) hit (HIGH) $100 by end of March? (`will-crude-oil-cl-hit-high-100-by-end-of-march-658-396-769-971`) | `2026-03-31T00:00:00Z` | `nymex-crude-oil-futures, commodities, oil, iran` | 1491314.461681 | 57798.95814 | 12.691804 |
-| 33 | Will the Iranian regime fall by April 30? (`will-the-iranian-regime-fall-by-april-30`) | `2026-04-30T00:00:00Z` | `reza-pahlavi, politics, israel, geopolitics` | 647370.650054 | 547974.3201 | 12.669969 |
-| 34 | Spread: Warriors (-7.5) (`nba-gsw-uta-2026-03-09-spread-away-7pt5`) | `2026-03-10T01:00:00Z` | `sports, nba, games, basketball` | 679111.696843 | 379690.25466 | 12.611758 |
-| 35 | Will Kim Kardashian win the 2028 US Presidential Election? (`will-kim-kardashian-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, us-presidential-election, elections` | 399676.865552 | 1505381.26907 | 12.585029 |
-| 36 | Utah vs. Blackhawks (`nhl-utah-chi-2026-03-09`) | `2026-03-10T00:30:00Z` | `sports, nhl, games, hockey` | 459988.444036 | 961584.23284 | 12.571356 |
-| 37 | Will Iran strike Israel on March 6? (`will-iran-strike-israel-on-march-6`) | `` | `politics, iran, geopolitics, world` | 864657.730438 | 155561.25487 | 12.557763 |
-| 38 | Will Stephen A. Smith win the 2028 Democratic presidential nomination? (`will-stephen-a-smith-win-the-2028-democratic-presidential-nomination-914`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 578269.722599 | 470628.54311 | 12.552915 |
-| 39 | Spread: Warriors (-6.5) (`nba-gsw-uta-2026-03-09-spread-away-6pt5`) | `2026-03-10T01:00:00Z` | `sports, nba, games, basketball` | 638024.989253 | 354071.92376 | 12.550609 |
-| 40 | Will Ethereum reach $4,000 in March? (`will-ethereum-reach-4000-in-march-2026`) | `2026-04-01T04:00:00Z` | `ethereum, monthly, hit-price, crypto` | 452934.397702 | 736945.71023 | 12.494021 |
+| 1 | Will Iran strike Israel on March 6? (`will-iran-strike-israel-on-march-6`) | `` | `politics, iran, geopolitics, world` | 6155161.935208 | 4170005.49111 | 14.753818 |
+| 2 | Will Iran close the Strait of Hormuz by March 31? (`will-iran-close-the-strait-of-hormuz-by-march-31`) | `2026-12-31T00:00:00Z` | `foreign-policy, iran, world, politics` | 7240621.677638 | 1441647.0318 | 14.601977 |
+| 3 | Celtics vs. Spurs (`nba-bos-sas-2026-03-10`) | `2026-03-11T00:00:00Z` | `sports, nba, games, basketball` | 4228135.070647 | 1509443.43342 | 14.236903 |
+| 4 | Will Chelsea win the 2025–26 English Premier League? (`will-chelsea-win-the-202526-english-premier-league`) | `2026-05-27T00:00:00Z` | `sports, soccer, epl` | 4198755.134 | 1257040.15297 | 14.186277 |
+| 5 | Will Trump say "Jesus" this week? (March 8) (`will-trump-say-jesus-this-week-march-8`) | `2026-03-08T00:00:00Z` | `mention-markets, politics, trump` | 3065405.764146 | 2171788.72438 | 14.102749 |
+| 6 | Will Crude Oil (CL) hit (LOW) $85 by end of March? (`will-crude-oil-cl-hit-low-85-by-end-of-march-728`) | `2026-03-31T00:00:00Z` | `nymex-crude-oil-futures, commodities, oil, iran` | 4559131.982359 | 309133.80884 | 13.893233 |
+| 7 | Will the Fed increase interest rates by 25+ bps after the March 2026 meeting? (`will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 1579183.949294 | 5205780.43579 | 13.857014 |
+| 8 | Will the Fed decrease interest rates by 50+ bps after the March 2026 meeting? (`will-the-fed-decrease-interest-rates-by-50-bps-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 1372197.922468 | 6040991.29883 | 13.795867 |
+| 9 | Will there be no change in Fed interest rates after the March 2026 meeting? (`will-there-be-no-change-in-fed-interest-rates-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 2217836.805295 | 1430709.16645 | 13.771851 |
+| 10 | Mavericks vs. Hawks (`nba-dal-atl-2026-03-10`) | `2026-03-10T23:30:00Z` | `sports, nba, games, basketball` | 2062068.866799 | 1142206.38255 | 13.664573 |
+| 11 | Suns vs. Bucks (`nba-phx-mil-2026-03-10`) | `2026-03-11T00:00:00Z` | `sports, nba, games, basketball` | 2687830.834981 | 508348.20083 | 13.647703 |
+| 12 | Will Atalanta win the 2025–26 Champions League? (`will-atalanta-win-the-202526-champions-league`) | `2026-05-31T00:00:00Z` | `soccer, champions-league, sports, ucl` | 1443337.150698 | 1359833.6954 | 13.458447 |
+| 13 | Pistons vs. Nets (`nba-det-bkn-2026-03-10`) | `2026-03-10T23:30:00Z` | `sports, nba, games, basketball` | 1611114.413949 | 937829.68715 | 13.442537 |
+| 14 | Will Jesus Christ return before 2027? (`will-jesus-christ-return-before-2027`) | `2026-12-31T00:00:00Z` | `pop-culture, parent-for-derivative` | 1167549.638905 | 2051933.45998 | 13.412866 |
+| 15 | Will Ghana win the 2026 FIFA World Cup? (`will-ghana-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 1374010.452999 | 1146652.49644 | 13.381361 |
+| 16 | Timberwolves vs. Lakers (`nba-min-lal-2026-03-10`) | `2026-03-11T03:00:00Z` | `sports, nba, games, basketball` | 2627200.69069 | 176937.8413 | 13.367891 |
+| 17 | Will the Iranian regime fall by March 31? (`will-the-iranian-regime-fall-by-march-31`) | `2026-03-31T00:00:00Z` | `israel, politics, world, middle-east` | 1466510.439272 | 818583.18994 | 13.342711 |
+| 18 | Will the Fed decrease interest rates by 25 bps after the March 2026 meeting? (`will-the-fed-decrease-interest-rates-by-25-bps-after-the-march-2026-meeting`) | `2026-03-18T00:00:00Z` | `economy, fed-rates, jerome-powell, economic-policy` | 1169030.988551 | 1246470.1425 | 13.289137 |
+| 19 | Spread: Hawks (-10.5) (`nba-dal-atl-2026-03-10-spread-home-10pt5`) | `2026-03-10T23:30:00Z` | `sports, nba, games, basketball` | 1195710.766401 | 934115.39184 | 13.232816 |
+| 20 | Will the US confirm that aliens exist before 2027? (`will-the-us-confirm-that-aliens-exist-before-2027`) | `2026-12-31T00:00:00Z` | `pop-culture, politics, science, aliens` | 921877.509512 | 1760324.7251 | 13.20917 |
+| 21 | Will Iran close the Strait of Hormuz by June 30? (`will-iran-close-the-strait-of-hormuz-by-june-30`) | `2026-06-30T00:00:00Z` | `foreign-policy, iran, world, politics` | 974280.124767 | 916928.15696 | 13.084815 |
+| 22 | Will Iran close the Strait of Hormuz before 2027? (`will-iran-close-the-strait-of-hormuz-by-2027-969-911-654-431-667`) | `2026-12-31T00:00:00Z` | `foreign-policy, iran, world, politics` | 1002112.173959 | 766193.04776 | 13.059633 |
+| 23 | Wizards vs. Heat (`nba-was-mia-2026-03-10`) | `2026-03-10T23:30:00Z` | `sports, nba, games, basketball` | 1052612.494711 | 604775.1398 | 13.034904 |
+| 24 | Raptors vs. Rockets (`nba-tor-hou-2026-03-10`) | `2026-03-11T00:00:00Z` | `sports, nba, games, basketball` | 1004873.585323 | 628148.23775 | 13.011895 |
+| 25 | Will the Iranian regime fall by June 30? (`will-the-iranian-regime-fall-by-june-30`) | `2026-06-30T00:00:00Z` | `iran, israel, middle-east, geopolitics` | 909361.226915 | 704335.426 | 12.970602 |
+| 26 | Will Tottenham win the 2025–26 Champions League? (`will-tottenham-win-the-202526-champions-league`) | `2026-05-31T00:00:00Z` | `soccer, champions-league, sports, ucl` | 978913.226872 | 552376.7102 | 12.961436 |
+| 27 | Spread: Pistons (-14.5) (`nba-det-bkn-2026-03-10-spread-away-14pt5`) | `2026-03-10T23:30:00Z` | `sports, nba, games, basketball` | 1286013.951257 | 246586.65044 | 12.950809 |
+| 28 | Will Colombia win the 2026 FIFA World Cup? (`will-colombia-win-the-2026-fifa-world-cup-734`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 673725.960385 | 1348390.21625 | 12.923012 |
+| 29 | Pistons vs. Nets: O/U 217.5 (`nba-det-bkn-2026-03-10-total-217pt5`) | `2026-03-10T23:30:00Z` | `sports, nba, games, basketball` | 856499.842383 | 496546.37854 | 12.841286 |
+| 30 | Hornets vs. Trail Blazers (`nba-cha-por-2026-03-10`) | `2026-03-11T02:00:00Z` | `sports, nba, games, basketball` | 2892391.503644 | 14138.6671 | 12.803501 |
+| 31 | Kings vs. Bruins (`nhl-lak-bos-2026-03-10`) | `2026-03-10T23:00:00Z` | `sports, nhl, games, hockey` | 636558.992229 | 933771.30411 | 12.791431 |
+| 32 | Bulls vs. Warriors (`nba-chi-gsw-2026-03-10`) | `2026-03-11T02:00:00Z` | `sports, nba, games, basketball` | 1289564.055442 | 98743.2066 | 12.723943 |
+| 33 | Blue Jackets vs. Lightning (`nhl-cbj-tb-2026-03-10`) | `2026-03-10T23:00:00Z` | `sports, nhl, games, hockey` | 592319.177502 | 823291.66107 | 12.709529 |
+| 34 | US x Iran ceasefire by March 15? (`us-x-iran-ceasefire-by-march-15`) | `` | `geopolitics, politics, trump, middle-east` | 865457.676309 | 277926.0011 | 12.703489 |
+| 35 | Will Crude Oil (CL) hit (HIGH) $200 by end of March? (`will-crude-oil-cl-hit-high-200-by-end-of-march-926`) | `2026-03-31T00:00:00Z` | `nymex-crude-oil-futures, commodities, oil, iran` | 720441.408693 | 462362.59029 | 12.702361 |
+| 36 | Will Bodo Glimt win the 2025–26 Champions League? (`will-bodo-glimt-win-the-202526-champions-league`) | `2026-05-31T00:00:00Z` | `soccer, champions-league, sports, ucl` | 683228.757913 | 466378.8167 | 12.667399 |
+| 37 | Spread: Suns (-1.5) (`nba-phx-mil-2026-03-10-spread-away-1pt5`) | `2026-03-11T00:00:00Z` | `sports, nba, games, basketball` | 911046.555967 | 202177.09943 | 12.659871 |
+| 38 | US forces enter Iran by March 14? (`us-forces-enter-iran-by-march-14-337`) | `2026-03-01T00:00:00Z` | `trump, geopolitics, iran, military-strikes` | 873222.338209 | 222047.5405 | 12.653625 |
+| 39 | US x Iran ceasefire by March 31? (`us-x-iran-ceasefire-by-march-31`) | `` | `geopolitics, politics, trump, middle-east` | 739743.605355 | 309196.7917 | 12.620276 |
+| 40 | Will Judy Shelton be confirmed as Fed Chair? (`will-judy-shelton-be-confirmed-as-fed-chair`) | `2026-10-31T00:00:00Z` | `trump, politics, fed-rates, jerome-powell` | 496148.38559 | 939888.35986 | 12.618622 |

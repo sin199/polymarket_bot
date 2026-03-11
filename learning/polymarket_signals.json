@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-10",
-  "generated_at_utc": "2026-03-10T04:13:47.067307+00:00",
+  "date": "2026-03-11",
+  "generated_at_utc": "2026-03-11T04:14:06.718376+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,26 +9,5 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": [
-    {
-      "token_id": "68988781087071608596579516085819336301201525599500826069950065091990393143710",
-      "market_slug": "will-the-boston-celtics-win-the-2026-nba-finals",
-      "question": "Will the Boston Celtics win the 2026 NBA Finals?",
-      "outcome": "No",
-      "price": 0.8705,
-      "fair": 0.900857,
-      "edge": 0.030357,
-      "z": -1.6942,
-      "liquidity": 182431.58316,
-      "volume24h": 68225.873558,
-      "tag_slugs": [
-        "sports",
-        "nba",
-        "nba-finals",
-        "basketball",
-        "nba-champion"
-      ],
-      "end_date": "2026-07-01T00:00:00Z"
-    }
-  ]
+  "signals": []
 }
