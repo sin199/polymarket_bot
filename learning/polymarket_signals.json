@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-12",
-  "generated_at_utc": "2026-03-12T04:19:00.798169+00:00",
+  "date": "2026-03-13",
+  "generated_at_utc": "2026-03-13T04:17:04.823956+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,5 +9,25 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": []
+  "signals": [
+    {
+      "token_id": "12905796939799815677187294753823746821359945387637800747970148392857538825639",
+      "market_slug": "will-real-madrid-win-the-202526-champions-league",
+      "question": "Will Real Madrid win the 2025\u201326 Champions League?",
+      "outcome": "No",
+      "price": 0.905,
+      "fair": 0.936429,
+      "edge": 0.031429,
+      "z": -1.4331,
+      "liquidity": 317773.628,
+      "volume24h": 107799.391074,
+      "tag_slugs": [
+        "soccer",
+        "champions-league",
+        "sports",
+        "ucl"
+      ],
+      "end_date": "2026-05-31T00:00:00Z"
+    }
+  ]
 }
