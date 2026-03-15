@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-14",
-  "generated_at_utc": "2026-03-14T04:14:51.925226+00:00",
+  "date": "2026-03-15",
+  "generated_at_utc": "2026-03-15T04:36:16.443886+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,5 +9,64 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": []
+  "signals": [
+    {
+      "token_id": "78140458432174397862436707256368409182467606418188760097873260862383336868084",
+      "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
+      "question": "Will Manchester City win the 2025\u201326 English Premier League?",
+      "outcome": "Yes",
+      "price": 0.095,
+      "fair": 0.170714,
+      "edge": 0.075714,
+      "z": -2.2538,
+      "liquidity": 536220.0174,
+      "volume24h": 148323.412697,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "epl"
+      ],
+      "end_date": "2026-05-27T00:00:00Z"
+    },
+    {
+      "token_id": "110702402419434606997240498590139657923776420245193392095489394526960556962226",
+      "market_slug": "will-arsenal-win-the-202526-english-premier-league",
+      "question": "Will Arsenal win the 2025\u201326 English Premier League?",
+      "outcome": "No",
+      "price": 0.105,
+      "fair": 0.179286,
+      "edge": 0.074286,
+      "z": -2.2447,
+      "liquidity": 320631.3498,
+      "volume24h": 113593.304614,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "epl"
+      ],
+      "end_date": "2026-05-27T00:00:00Z"
+    },
+    {
+      "token_id": "5402088109426940796288700334077902002743545043903480899733902132483973918923",
+      "market_slug": "will-italy-win-the-2026-world-baseball-classic",
+      "question": "Will Italy win the 2026 World Baseball Classic?",
+      "outcome": "No",
+      "price": 0.9375,
+      "fair": 0.974857,
+      "edge": 0.037357,
+      "z": -1.7783,
+      "liquidity": 30936.86215,
+      "volume24h": 35203.632235,
+      "tag_slugs": [
+        "lmb",
+        "wbc",
+        "sports",
+        "kbo",
+        "baseball",
+        "mlb",
+        "world-baseball-classic"
+      ],
+      "end_date": "2026-03-17T23:55:00Z"
+    }
+  ]
 }
