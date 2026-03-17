@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-16",
-  "generated_at_utc": "2026-03-16T04:43:46.164886+00:00",
+  "date": "2026-03-17",
+  "generated_at_utc": "2026-03-17T04:23:24.577541+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,34 +11,16 @@
   },
   "signals": [
     {
-      "token_id": "113530594522634794165460425612745976368792987948987062860518413913599754643814",
-      "market_slug": "will-kimi-antonelli-be-the-2026-f1-drivers-champion",
-      "question": "Will Kimi Antonelli be the 2026 F1 Drivers' Champion?",
-      "outcome": "No",
-      "price": 0.803,
-      "fair": 0.8885,
-      "edge": 0.0855,
-      "z": -2.1742,
-      "liquidity": 122240.76967,
-      "volume24h": 89638.559047,
-      "tag_slugs": [
-        "sports",
-        "formula1",
-        "f1"
-      ],
-      "end_date": "2026-12-06T00:00:00Z"
-    },
-    {
       "token_id": "78140458432174397862436707256368409182467606418188760097873260862383336868084",
       "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
       "question": "Will Manchester City win the 2025\u201326 English Premier League?",
       "outcome": "Yes",
-      "price": 0.095,
-      "fair": 0.157857,
-      "edge": 0.062857,
-      "z": -1.4586,
-      "liquidity": 335846.6136,
-      "volume24h": 32653.667837,
+      "price": 0.09,
+      "fair": 0.144286,
+      "edge": 0.054286,
+      "z": -1.1352,
+      "liquidity": 368814.5323,
+      "volume24h": 71773.82876,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -52,11 +34,11 @@
       "question": "Will Arsenal win the 2025\u201326 English Premier League?",
       "outcome": "No",
       "price": 0.105,
-      "fair": 0.166429,
-      "edge": 0.061429,
-      "z": -1.4556,
-      "liquidity": 937309.6272,
-      "volume24h": 41891.409671,
+      "fair": 0.153571,
+      "edge": 0.048571,
+      "z": -1.0648,
+      "liquidity": 1020867.2396,
+      "volume24h": 77638.578011,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -65,26 +47,22 @@
       "end_date": "2026-05-27T00:00:00Z"
     },
     {
-      "token_id": "5402088109426940796288700334077902002743545043903480899733902132483973918923",
-      "market_slug": "will-italy-win-the-2026-world-baseball-classic",
-      "question": "Will Italy win the 2026 World Baseball Classic?",
-      "outcome": "No",
-      "price": 0.9145,
-      "fair": 0.963214,
-      "edge": 0.048714,
-      "z": -1.7055,
-      "liquidity": 26283.4755,
-      "volume24h": 84931.900561,
+      "token_id": "106893482875330829332347425550558141013488263650384566003078374608472351519383",
+      "market_slug": "will-lens-win-the-202526-french-ligue-1",
+      "question": "Will Lens win the 2025\u201326 French Ligue 1?",
+      "outcome": "Yes",
+      "price": 0.0685,
+      "fair": 0.104286,
+      "edge": 0.035786,
+      "z": -1.8734,
+      "liquidity": 17660.99573,
+      "volume24h": 39706.313144,
       "tag_slugs": [
-        "lmb",
-        "wbc",
         "sports",
-        "kbo",
-        "baseball",
-        "mlb",
-        "world-baseball-classic"
+        "soccer",
+        "ligue-1"
       ],
-      "end_date": "2026-03-17T23:55:00Z"
+      "end_date": "2026-05-30T00:00:00Z"
     }
   ]
 }
