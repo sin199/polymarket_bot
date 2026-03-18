@@ -1,69 +1,69 @@
 # Polymarket Filtered Markets (for Signals/Backtest)
 
-- Tokens: `902`
-- Markets: `451`
+- Tokens: `898`
+- Markets: `449`
 
 ## Top Tokens (by score)
 
 | # | Market | Outcome | Price | Vol24h | Liquidity | Tags | End |
 |---:|---|---|---:|---:|---:|---|---|
-| 1 | Lakers vs. Rockets (`nba-lal-hou-2026-03-16`) | `Lakers` | 0.9995 | 4452380.70 | 3510483.58 | `sports, nba, games, basketball` | `2026-03-17T01:30:00Z` |
-| 2 | Lakers vs. Rockets (`nba-lal-hou-2026-03-16`) | `Rockets` | 0.0005 | 4452380.70 | 3510483.58 | `sports, nba, games, basketball` | `2026-03-17T01:30:00Z` |
-| 3 | Magic vs. Hawks (`nba-orl-atl-2026-03-16`) | `Magic` | 0.0005 | 3404599.06 | 1156599.21 | `sports, nba, games, basketball` | `2026-03-16T23:00:00Z` |
-| 4 | Magic vs. Hawks (`nba-orl-atl-2026-03-16`) | `Hawks` | 0.9995 | 3404599.06 | 1156599.21 | `sports, nba, games, basketball` | `2026-03-16T23:00:00Z` |
-| 5 | Spurs vs. Clippers (`nba-sas-lac-2026-03-16`) | `Spurs` | 0.9440 | 3627477.73 | 109343.68 | `sports, nba, games, basketball` | `2026-03-17T02:00:00Z` |
-| 6 | Spurs vs. Clippers (`nba-sas-lac-2026-03-16`) | `Clippers` | 0.0560 | 3627477.73 | 109343.68 | `sports, nba, games, basketball` | `2026-03-17T02:00:00Z` |
-| 7 | Will South Korea win the 2026 FIFA World Cup? (`will-south-korea-win-the-2026-fifa-world-cup-485`) | `Yes` | 0.0045 | 1468598.56 | 979622.74 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 8 | Will South Korea win the 2026 FIFA World Cup? (`will-south-korea-win-the-2026-fifa-world-cup-485`) | `No` | 0.9955 | 1468598.56 | 979622.74 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 9 | Will Tunisia win the 2026 FIFA World Cup? (`will-tunisia-win-the-2026-fifa-world-cup-165`) | `Yes` | 0.0025 | 1256749.35 | 1397376.98 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 10 | Will Tunisia win the 2026 FIFA World Cup? (`will-tunisia-win-the-2026-fifa-world-cup-165`) | `No` | 0.9975 | 1256749.35 | 1397376.98 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 11 | Mavericks vs. Pelicans (`nba-dal-nop-2026-03-16`) | `Mavericks` | 0.0005 | 1655340.56 | 597848.28 | `sports, nba, games, basketball` | `2026-03-17T00:00:00Z` |
-| 12 | Mavericks vs. Pelicans (`nba-dal-nop-2026-03-16`) | `Pelicans` | 0.9995 | 1655340.56 | 597848.28 | `sports, nba, games, basketball` | `2026-03-17T00:00:00Z` |
-| 13 | Spread: Hawks (-3.5) (`nba-orl-atl-2026-03-16-spread-home-3pt5`) | `Hawks` | 0.9995 | 1533510.71 | 675403.28 | `sports, nba, games, basketball` | `2026-03-16T23:00:00Z` |
-| 14 | Spread: Hawks (-3.5) (`nba-orl-atl-2026-03-16-spread-home-3pt5`) | `Magic` | 0.0005 | 1533510.71 | 675403.28 | `sports, nba, games, basketball` | `2026-03-16T23:00:00Z` |
-| 15 | Will Saudi Arabia win the 2026 FIFA World Cup? (`will-saudi-arabia-win-the-2026-fifa-world-cup`) | `Yes` | 0.0015 | 1272782.12 | 1013178.40 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 16 | Will Saudi Arabia win the 2026 FIFA World Cup? (`will-saudi-arabia-win-the-2026-fifa-world-cup`) | `No` | 0.9985 | 1272782.12 | 1013178.40 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 17 | Bruins vs. Devils (`nhl-bos-nj-2026-03-16`) | `Bruins` | 0.0005 | 1363171.32 | 631498.60 | `sports, nhl, games, hockey` | `2026-03-16T23:00:00Z` |
-| 18 | Bruins vs. Devils (`nhl-bos-nj-2026-03-16`) | `Devils` | 0.9995 | 1363171.32 | 631498.60 | `sports, nhl, games, hockey` | `2026-03-16T23:00:00Z` |
-| 19 | Will Algeria win the 2026 FIFA World Cup? (`will-algeria-win-the-2026-fifa-world-cup`) | `Yes` | 0.0025 | 969751.07 | 1635236.72 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 20 | Will Algeria win the 2026 FIFA World Cup? (`will-algeria-win-the-2026-fifa-world-cup`) | `No` | 0.9975 | 969751.07 | 1635236.72 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 21 | Will Ecuador win the 2026 FIFA World Cup? (`will-ecuador-win-the-2026-fifa-world-cup-986`) | `Yes` | 0.0085 | 1161186.21 | 776937.23 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 22 | Will Ecuador win the 2026 FIFA World Cup? (`will-ecuador-win-the-2026-fifa-world-cup-986`) | `No` | 0.9915 | 1161186.21 | 776937.23 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 23 | Will the Atlanta Hawks win the 2026 NBA Finals? (`will-the-atlanta-hawks-win-the-2026-nba-finals`) | `Yes` | 0.0055 | 1397230.33 | 439163.20 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
-| 24 | Will the Atlanta Hawks win the 2026 NBA Finals? (`will-the-atlanta-hawks-win-the-2026-nba-finals`) | `No` | 0.9945 | 1397230.33 | 439163.20 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
-| 25 | Spread: Rockets (-1.5) (`nba-lal-hou-2026-03-16-spread-home-1pt5`) | `Rockets` | 0.0005 | 935963.90 | 750972.60 | `sports, nba, games, basketball` | `2026-03-17T01:30:00Z` |
-| 26 | Spread: Rockets (-1.5) (`nba-lal-hou-2026-03-16-spread-home-1pt5`) | `Lakers` | 0.9995 | 935963.90 | 750972.60 | `sports, nba, games, basketball` | `2026-03-17T01:30:00Z` |
-| 27 | Spread: Pelicans (-8.5) (`nba-dal-nop-2026-03-16-spread-home-8pt5`) | `Pelicans` | 0.9995 | 1047637.80 | 428411.99 | `sports, nba, games, basketball` | `2026-03-17T00:00:00Z` |
-| 28 | Spread: Pelicans (-8.5) (`nba-dal-nop-2026-03-16-spread-home-8pt5`) | `Mavericks` | 0.0005 | 1047637.80 | 428411.99 | `sports, nba, games, basketball` | `2026-03-17T00:00:00Z` |
-| 29 | Grizzlies vs. Bulls (`nba-mem-chi-2026-03-16`) | `Grizzlies` | 0.0005 | 869823.62 | 553956.30 | `sports, nba, games, basketball` | `2026-03-17T00:00:00Z` |
-| 30 | Grizzlies vs. Bulls (`nba-mem-chi-2026-03-16`) | `Bulls` | 0.9995 | 869823.62 | 553956.30 | `sports, nba, games, basketball` | `2026-03-17T00:00:00Z` |
-| 31 | Final Stage: Italy vs. Venezuela (`wbc-ita-ven-2026-03-16`) | `Italy` | 0.0005 | 709116.85 | 871462.30 | `sports, games, baseball, wbc` | `2026-03-24T00:00:00Z` |
-| 32 | Final Stage: Italy vs. Venezuela (`wbc-ita-ven-2026-03-16`) | `Venezuela` | 0.9995 | 709116.85 | 871462.30 | `sports, games, baseball, wbc` | `2026-03-24T00:00:00Z` |
-| 33 | Utah vs. Stars (`nhl-utah-dal-2026-03-16`) | `Utah` | 0.9995 | 960231.19 | 345320.16 | `sports, nhl, games, hockey` | `2026-03-17T00:00:00Z` |
-| 34 | Utah vs. Stars (`nhl-utah-dal-2026-03-16`) | `Stars` | 0.0005 | 960231.19 | 345320.16 | `sports, nhl, games, hockey` | `2026-03-17T00:00:00Z` |
-| 35 | Spread: Trail Blazers (-10.5) (`nba-por-bkn-2026-03-16-spread-away-10pt5`) | `Trail Blazers` | 0.9995 | 715500.15 | 601983.71 | `sports, nba, games, basketball` | `2026-03-16T23:30:00Z` |
-| 36 | Spread: Trail Blazers (-10.5) (`nba-por-bkn-2026-03-16-spread-away-10pt5`) | `Nets` | 0.0005 | 715500.15 | 601983.71 | `sports, nba, games, basketball` | `2026-03-16T23:30:00Z` |
-| 37 | LoL: Gen.G vs JD Gaming (BO5) - First Stand Group B (`lol-gen-jdg-2026-03-17`) | `Gen.G` | 0.8950 | 668918.20 | 630334.63 | `esports, league-of-legends, games, sports` | `2026-03-17T19:00:00Z` |
-| 38 | LoL: Gen.G vs JD Gaming (BO5) - First Stand Group B (`lol-gen-jdg-2026-03-17`) | `JD Gaming` | 0.1050 | 668918.20 | 630334.63 | `esports, league-of-legends, games, sports` | `2026-03-17T19:00:00Z` |
-| 39 | Will the highest temperature in Tel Aviv be 19°C on March 16? (`highest-temperature-in-tel-aviv-on-march-16-2026-19c`) | `Yes` | 0.9975 | 800963.87 | 326518.59 | `weather, temperature, hide-from-new, tel-aviv` | `2026-03-16T12:00:00Z` |
-| 40 | Will the highest temperature in Tel Aviv be 19°C on March 16? (`highest-temperature-in-tel-aviv-on-march-16-2026-19c`) | `No` | 0.0025 | 800963.87 | 326518.59 | `weather, temperature, hide-from-new, tel-aviv` | `2026-03-16T12:00:00Z` |
-| 41 | Magic vs. Hawks: O/U 229.5 (`nba-orl-atl-2026-03-16-total-229pt5`) | `Over` | 0.9995 | 514866.50 | 1000752.16 | `sports, nba, games, basketball` | `2026-03-16T23:00:00Z` |
-| 42 | Magic vs. Hawks: O/U 229.5 (`nba-orl-atl-2026-03-16-total-229pt5`) | `Under` | 0.0005 | 514866.50 | 1000752.16 | `sports, nba, games, basketball` | `2026-03-16T23:00:00Z` |
-| 43 | Will Real Madrid CF win on 2026-03-17? (`ucl-mnc1-rma1-2026-03-17-rma1`) | `Yes` | 0.1650 | 627934.94 | 534189.60 | `sports, games, soccer, ucl` | `2026-03-17T20:00:00Z` |
-| 44 | Will Real Madrid CF win on 2026-03-17? (`ucl-mnc1-rma1-2026-03-17-rma1`) | `No` | 0.8350 | 627934.94 | 534189.60 | `sports, games, soccer, ucl` | `2026-03-17T20:00:00Z` |
-| 45 | Will Italy win the 2026 FIFA World Cup? (`will-italy-win-the-2026-fifa-world-cup-813`) | `Yes` | 0.0185 | 622315.81 | 474732.28 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 46 | Will Italy win the 2026 FIFA World Cup? (`will-italy-win-the-2026-fifa-world-cup-813`) | `No` | 0.9815 | 622315.81 | 474732.28 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 47 | Will Croatia win the 2026 FIFA World Cup? (`will-croatia-win-the-2026-fifa-world-cup`) | `Yes` | 0.0115 | 578884.59 | 510794.20 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 48 | Will Croatia win the 2026 FIFA World Cup? (`will-croatia-win-the-2026-fifa-world-cup`) | `No` | 0.9885 | 578884.59 | 510794.20 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 49 | Will the highest temperature in Tel Aviv be 20°C on March 16? (`highest-temperature-in-tel-aviv-on-march-16-2026-20c`) | `Yes` | 0.0025 | 600751.76 | 431412.68 | `weather, temperature, hide-from-new, tel-aviv` | `2026-03-16T12:00:00Z` |
-| 50 | Will the highest temperature in Tel Aviv be 20°C on March 16? (`highest-temperature-in-tel-aviv-on-march-16-2026-20c`) | `No` | 0.9975 | 600751.76 | 431412.68 | `weather, temperature, hide-from-new, tel-aviv` | `2026-03-16T12:00:00Z` |
-| 51 | Will Sporting win the 2025–26 Champions League? (`will-sporting-win-the-202526-champions-league`) | `Yes` | 0.0025 | 466108.66 | 762889.30 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
-| 52 | Will Sporting win the 2025–26 Champions League? (`will-sporting-win-the-202526-champions-league`) | `No` | 0.9975 | 466108.66 | 762889.30 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
-| 53 | Will Villarreal win the 2025–26 La Liga? (`will-villarreal-win-the-202526-la-liga`) | `Yes` | 0.0015 | 524233.04 | 514148.82 | `sports, soccer, la-liga` | `2026-05-30T00:00:00Z` |
-| 54 | Will Villarreal win the 2025–26 La Liga? (`will-villarreal-win-the-202526-la-liga`) | `No` | 0.9985 | 524233.04 | 514148.82 | `sports, soccer, la-liga` | `2026-05-30T00:00:00Z` |
-| 55 | Spread: Bulls (-7.5) (`nba-mem-chi-2026-03-16-spread-home-7pt5`) | `Bulls` | 0.9995 | 586820.70 | 341936.49 | `sports, nba, games, basketball` | `2026-03-17T00:00:00Z` |
-| 56 | Spread: Bulls (-7.5) (`nba-mem-chi-2026-03-16-spread-home-7pt5`) | `Grizzlies` | 0.0005 | 586820.70 | 341936.49 | `sports, nba, games, basketball` | `2026-03-17T00:00:00Z` |
-| 57 | Spread: Bulls (-6.5) (`nba-mem-chi-2026-03-16-spread-home-6pt5`) | `Bulls` | 0.9995 | 587934.44 | 304937.95 | `sports, nba, games, basketball` | `2026-03-17T00:00:00Z` |
-| 58 | Spread: Bulls (-6.5) (`nba-mem-chi-2026-03-16-spread-home-6pt5`) | `Grizzlies` | 0.0005 | 587934.44 | 304937.95 | `sports, nba, games, basketball` | `2026-03-17T00:00:00Z` |
-| 59 | Spread: Rockets (-2.5) (`nba-lal-hou-2026-03-16-spread-home-2pt5`) | `Rockets` | 0.0005 | 365027.68 | 1058006.57 | `sports, nba, games, basketball` | `2026-03-17T01:30:00Z` |
-| 60 | Spread: Rockets (-2.5) (`nba-lal-hou-2026-03-16-spread-home-2pt5`) | `Lakers` | 0.9995 | 365027.68 | 1058006.57 | `sports, nba, games, basketball` | `2026-03-17T01:30:00Z` |
+| 1 | Will Atalanta win the 2025–26 Champions League? (`will-atalanta-win-the-202526-champions-league`) | `Yes` | 0.0005 | 2356066.65 | 3817571.12 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
+| 2 | Will Atalanta win the 2025–26 Champions League? (`will-atalanta-win-the-202526-champions-league`) | `No` | 0.9995 | 2356066.65 | 3817571.12 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
+| 3 | North Carolina State Wolfpack vs. Texas Longhorns (`cbb-ncst-tx-2026-03-17`) | `North Carolina State Wolfpack` | 0.0005 | 3038811.41 | 1292797.01 | `sports, basketball, ncaa, games` | `2026-03-17T04:00:00Z` |
+| 4 | North Carolina State Wolfpack vs. Texas Longhorns (`cbb-ncst-tx-2026-03-17`) | `Texas Longhorns` | 0.9995 | 3038811.41 | 1292797.01 | `sports, basketball, ncaa, games` | `2026-03-17T04:00:00Z` |
+| 5 | Suns vs. Timberwolves (`nba-phx-min-2026-03-17`) | `Suns` | 0.0005 | 3287067.16 | 564916.30 | `sports, nba, games, basketball` | `2026-03-18T00:00:00Z` |
+| 6 | Suns vs. Timberwolves (`nba-phx-min-2026-03-17`) | `Timberwolves` | 0.9995 | 3287067.16 | 564916.30 | `sports, nba, games, basketball` | `2026-03-18T00:00:00Z` |
+| 7 | Lehigh Mountain Hawks vs. Prairie View A&M Panthers (`cbb-lehi-pvam-2026-03-18`) | `Lehigh Mountain Hawks` | 0.5950 | 2056121.47 | 1232861.89 | `sports, basketball, ncaa, games` | `2026-03-18T04:00:00Z` |
+| 8 | Lehigh Mountain Hawks vs. Prairie View A&M Panthers (`cbb-lehi-pvam-2026-03-18`) | `Prairie View A&M Panthers` | 0.4050 | 2056121.47 | 1232861.89 | `sports, basketball, ncaa, games` | `2026-03-18T04:00:00Z` |
+| 9 | Cavaliers vs. Bucks (`nba-cle-mil-2026-03-17`) | `Cavaliers` | 0.9995 | 2309110.01 | 696300.41 | `sports, nba, games, basketball` | `2026-03-18T00:00:00Z` |
+| 10 | Cavaliers vs. Bucks (`nba-cle-mil-2026-03-17`) | `Bucks` | 0.0005 | 2309110.01 | 696300.41 | `sports, nba, games, basketball` | `2026-03-18T00:00:00Z` |
+| 11 | Spurs vs. Kings (`nba-sas-sac-2026-03-17`) | `Spurs` | 0.9995 | 1634602.60 | 1037271.05 | `sports, nba, games, basketball` | `2026-03-18T02:00:00Z` |
+| 12 | Spurs vs. Kings (`nba-sas-sac-2026-03-17`) | `Kings` | 0.0005 | 1634602.60 | 1037271.05 | `sports, nba, games, basketball` | `2026-03-18T02:00:00Z` |
+| 13 | Will Sporting win the 2025–26 Champions League? (`will-sporting-win-the-202526-champions-league`) | `Yes` | 0.0185 | 1523449.88 | 679227.85 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
+| 14 | Will Sporting win the 2025–26 Champions League? (`will-sporting-win-the-202526-champions-league`) | `No` | 0.9815 | 1523449.88 | 679227.85 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
+| 15 | Final Stage: USA vs. Venezuela (`wbc-usa-ven-2026-03-17`) | `USA` | 0.0005 | 1232853.03 | 1038076.05 | `sports, games, baseball, wbc` | `2026-03-25T00:00:00Z` |
+| 16 | Final Stage: USA vs. Venezuela (`wbc-usa-ven-2026-03-17`) | `Venezuela` | 0.9995 | 1232853.03 | 1038076.05 | `sports, games, baseball, wbc` | `2026-03-25T00:00:00Z` |
+| 17 | 76ers vs. Nuggets (`nba-phi-den-2026-03-17`) | `76ers` | 0.0005 | 1491629.71 | 447360.86 | `sports, nba, games, basketball` | `2026-03-18T02:00:00Z` |
+| 18 | 76ers vs. Nuggets (`nba-phi-den-2026-03-17`) | `Nuggets` | 0.9995 | 1491629.71 | 447360.86 | `sports, nba, games, basketball` | `2026-03-18T02:00:00Z` |
+| 19 | Sharks vs. Oilers (`nhl-sj-edm-2026-03-17`) | `Sharks` | 0.0005 | 933373.54 | 902433.43 | `sports, nhl, games, hockey` | `2026-03-18T01:00:00Z` |
+| 20 | Sharks vs. Oilers (`nhl-sj-edm-2026-03-17`) | `Oilers` | 0.9995 | 933373.54 | 902433.43 | `sports, nhl, games, hockey` | `2026-03-18T01:00:00Z` |
+| 21 | Will the highest temperature in Tel Aviv be 20°C on March 16? (`highest-temperature-in-tel-aviv-on-march-16-2026-20c`) | `Yes` | 0.0005 | 617766.96 | 616776.05 | `weather, temperature, hide-from-new, tel-aviv` | `2026-03-16T12:00:00Z` |
+| 22 | Will the highest temperature in Tel Aviv be 20°C on March 16? (`highest-temperature-in-tel-aviv-on-march-16-2026-20c`) | `No` | 0.9995 | 617766.96 | 616776.05 | `weather, temperature, hide-from-new, tel-aviv` | `2026-03-16T12:00:00Z` |
+| 23 | Bruins vs. Canadiens: O/U 6.5 (`nhl-bos-mon-2026-03-17-total-6pt5`) | `Over` | 0.0005 | 1191833.87 | 74022.66 | `sports, nhl, games, hockey` | `2026-03-17T23:00:00Z` |
+| 24 | Bruins vs. Canadiens: O/U 6.5 (`nhl-bos-mon-2026-03-17-total-6pt5`) | `Under` | 0.9995 | 1191833.87 | 74022.66 | `sports, nhl, games, hockey` | `2026-03-17T23:00:00Z` |
+| 25 | Spurs vs. Kings: O/U 233.5 (`nba-sas-sac-2026-03-17-total-233pt5`) | `Over` | 0.9995 | 750601.97 | 212470.90 | `sports, nba, games, basketball` | `2026-03-18T02:00:00Z` |
+| 26 | Spurs vs. Kings: O/U 233.5 (`nba-sas-sac-2026-03-17-total-233pt5`) | `Under` | 0.0005 | 750601.97 | 212470.90 | `sports, nba, games, basketball` | `2026-03-18T02:00:00Z` |
+| 27 | Will FC Barcelona win on 2026-03-18? (`ucl-fcb1-new-2026-03-18-fcb1`) | `Yes` | 0.6150 | 556603.54 | 480509.55 | `sports, games, soccer, ucl` | `2026-03-18T17:45:00Z` |
+| 28 | Will FC Barcelona win on 2026-03-18? (`ucl-fcb1-new-2026-03-18-fcb1`) | `No` | 0.3850 | 556603.54 | 480509.55 | `sports, games, soccer, ucl` | `2026-03-18T17:45:00Z` |
+| 29 | Predators vs. Jets (`nhl-nsh-wpg-2026-03-17`) | `Predators` | 0.9995 | 722079.54 | 178317.75 | `sports, nhl, games, hockey` | `2026-03-18T00:00:00Z` |
+| 30 | Predators vs. Jets (`nhl-nsh-wpg-2026-03-17`) | `Jets` | 0.0005 | 722079.54 | 178317.75 | `sports, nhl, games, hockey` | `2026-03-18T00:00:00Z` |
+| 31 | Pacers vs. Knicks: O/U 223.5 (`nba-ind-nyk-2026-03-17-total-223pt5`) | `Over` | 0.9995 | 683656.09 | 201078.37 | `sports, nba, games, basketball` | `2026-03-17T23:30:00Z` |
+| 32 | Pacers vs. Knicks: O/U 223.5 (`nba-ind-nyk-2026-03-17-total-223pt5`) | `Under` | 0.0005 | 683656.09 | 201078.37 | `sports, nba, games, basketball` | `2026-03-17T23:30:00Z` |
+| 33 | Will Japan win the 2026 FIFA World Cup? (`will-japan-win-the-2026-fifa-world-cup-112`) | `Yes` | 0.0145 | 471420.58 | 551054.96 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 34 | Will Japan win the 2026 FIFA World Cup? (`will-japan-win-the-2026-fifa-world-cup-112`) | `No` | 0.9855 | 471420.58 | 551054.96 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 35 | Spurs vs. Kings: O/U 234.5 (`nba-sas-sac-2026-03-17-total-234pt5`) | `Over` | 0.9995 | 584703.52 | 298509.78 | `sports, nba, games, basketball` | `2026-03-18T02:00:00Z` |
+| 36 | Spurs vs. Kings: O/U 234.5 (`nba-sas-sac-2026-03-17-total-234pt5`) | `Under` | 0.0005 | 584703.52 | 298509.78 | `sports, nba, games, basketball` | `2026-03-18T02:00:00Z` |
+| 37 | Will Tottenham win the 2025–26 Champions League? (`will-tottenham-win-the-202526-champions-league`) | `Yes` | 0.0015 | 368688.64 | 895639.70 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
+| 38 | Will Tottenham win the 2025–26 Champions League? (`will-tottenham-win-the-202526-champions-league`) | `No` | 0.9985 | 368688.64 | 895639.70 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
+| 39 | Bruins vs. Canadiens (`nhl-bos-mon-2026-03-17`) | `Bruins` | 0.0005 | 619452.09 | 176654.80 | `sports, nhl, games, hockey` | `2026-03-17T23:00:00Z` |
+| 40 | Bruins vs. Canadiens (`nhl-bos-mon-2026-03-17`) | `Canadiens` | 0.9995 | 619452.09 | 176654.80 | `sports, nhl, games, hockey` | `2026-03-17T23:00:00Z` |
+| 41 | Spread: Nuggets (-14.5) (`nba-phi-den-2026-03-17-spread-home-14pt5`) | `Nuggets` | 0.9995 | 549125.92 | 232761.27 | `sports, nba, games, basketball` | `2026-03-18T02:00:00Z` |
+| 42 | Spread: Nuggets (-14.5) (`nba-phi-den-2026-03-17-spread-home-14pt5`) | `76ers` | 0.0005 | 549125.92 | 232761.27 | `sports, nba, games, basketball` | `2026-03-18T02:00:00Z` |
+| 43 | Spread: Spurs (-13.5) (`nba-sas-sac-2026-03-17-spread-away-13pt5`) | `Spurs` | 0.9995 | 563951.77 | 199428.95 | `sports, nba, games, basketball` | `2026-03-18T02:00:00Z` |
+| 44 | Spread: Spurs (-13.5) (`nba-sas-sac-2026-03-17-spread-away-13pt5`) | `Kings` | 0.0005 | 563951.77 | 199428.95 | `sports, nba, games, basketball` | `2026-03-18T02:00:00Z` |
+| 45 | Will Paolo Banchero win the 2025–2026 NBA MVP? (`will-paolo-banchero-win-the-20252026-nba-mvp`) | `Yes` | 0.0005 | 999034.35 | 34155.23 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
+| 46 | Will Paolo Banchero win the 2025–2026 NBA MVP? (`will-paolo-banchero-win-the-20252026-nba-mvp`) | `No` | 0.9995 | 999034.35 | 34155.23 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
+| 47 | Will USA win the 2026 World Baseball Classic? (`will-usa-win-the-2026-world-baseball-classic`) | `Yes` | 0.0005 | 671910.57 | 97911.31 | `lmb, wbc, sports, kbo` | `2026-03-17T23:55:00Z` |
+| 48 | Will USA win the 2026 World Baseball Classic? (`will-usa-win-the-2026-world-baseball-classic`) | `No` | 0.9995 | 671910.57 | 97911.31 | `lmb, wbc, sports, kbo` | `2026-03-17T23:55:00Z` |
+| 49 | Will the highest temperature in Tel Aviv be 19°C on March 16? (`highest-temperature-in-tel-aviv-on-march-16-2026-19c`) | `Yes` | 0.9995 | 337471.51 | 625368.31 | `weather, temperature, hide-from-new, tel-aviv` | `2026-03-16T12:00:00Z` |
+| 50 | Will the highest temperature in Tel Aviv be 19°C on March 16? (`highest-temperature-in-tel-aviv-on-march-16-2026-19c`) | `No` | 0.0005 | 337471.51 | 625368.31 | `weather, temperature, hide-from-new, tel-aviv` | `2026-03-16T12:00:00Z` |
+| 51 | Will the Miami Heat win the 2026 NBA Finals? (`will-the-miami-heat-win-the-2026-nba-finals`) | `Yes` | 0.0105 | 425285.19 | 281265.62 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 52 | Will the Miami Heat win the 2026 NBA Finals? (`will-the-miami-heat-win-the-2026-nba-finals`) | `No` | 0.9895 | 425285.19 | 281265.62 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 53 | Will Iran win the 2026 FIFA World Cup? (`will-iran-win-the-2026-fifa-world-cup-788`) | `Yes` | 0.0015 | 221344.80 | 1631337.20 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 54 | Will Iran win the 2026 FIFA World Cup? (`will-iran-win-the-2026-fifa-world-cup-788`) | `No` | 0.9985 | 221344.80 | 1631337.20 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 55 | Will Saudi Arabia win the 2026 FIFA World Cup? (`will-saudi-arabia-win-the-2026-fifa-world-cup`) | `Yes` | 0.0015 | 244202.57 | 1139783.72 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 56 | Will Saudi Arabia win the 2026 FIFA World Cup? (`will-saudi-arabia-win-the-2026-fifa-world-cup`) | `No` | 0.9985 | 244202.57 | 1139783.72 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 57 | Will Venezuela win the 2026 World Baseball Classic? (`will-venezuela-win-the-2026-world-baseball-classic`) | `Yes` | 0.9995 | 632327.56 | 76446.69 | `lmb, wbc, sports, kbo` | `2026-03-17T23:55:00Z` |
+| 58 | Will Venezuela win the 2026 World Baseball Classic? (`will-venezuela-win-the-2026-world-baseball-classic`) | `No` | 0.0005 | 632327.56 | 76446.69 | `lmb, wbc, sports, kbo` | `2026-03-17T23:55:00Z` |
+| 59 | Spread: Timberwolves (-3.5) (`nba-phx-min-2026-03-17-spread-home-3pt5`) | `Timberwolves` | 0.9995 | 489489.13 | 145601.81 | `sports, nba, games, basketball` | `2026-03-18T00:00:00Z` |
+| 60 | Spread: Timberwolves (-3.5) (`nba-phx-min-2026-03-17-spread-home-3pt5`) | `Suns` | 0.0005 | 489489.13 | 145601.81 | `sports, nba, games, basketball` | `2026-03-18T00:00:00Z` |

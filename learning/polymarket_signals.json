@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-17",
-  "generated_at_utc": "2026-03-17T04:23:24.577541+00:00",
+  "date": "2026-03-18",
+  "generated_at_utc": "2026-03-18T04:28:25.475249+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -15,12 +15,12 @@
       "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
       "question": "Will Manchester City win the 2025\u201326 English Premier League?",
       "outcome": "Yes",
-      "price": 0.09,
-      "fair": 0.144286,
-      "edge": 0.054286,
-      "z": -1.1352,
-      "liquidity": 368814.5323,
-      "volume24h": 71773.82876,
+      "price": 0.085,
+      "fair": 0.13,
+      "edge": 0.045,
+      "z": -0.9266,
+      "liquidity": 337026.6123,
+      "volume24h": 70208.941087,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -34,35 +34,17 @@
       "question": "Will Arsenal win the 2025\u201326 English Premier League?",
       "outcome": "No",
       "price": 0.105,
-      "fair": 0.153571,
-      "edge": 0.048571,
-      "z": -1.0648,
-      "liquidity": 1020867.2396,
-      "volume24h": 77638.578011,
+      "fair": 0.140714,
+      "edge": 0.035714,
+      "z": -0.7995,
+      "liquidity": 792296.1444,
+      "volume24h": 61516.927922,
       "tag_slugs": [
         "sports",
         "soccer",
         "epl"
       ],
       "end_date": "2026-05-27T00:00:00Z"
-    },
-    {
-      "token_id": "106893482875330829332347425550558141013488263650384566003078374608472351519383",
-      "market_slug": "will-lens-win-the-202526-french-ligue-1",
-      "question": "Will Lens win the 2025\u201326 French Ligue 1?",
-      "outcome": "Yes",
-      "price": 0.0685,
-      "fair": 0.104286,
-      "edge": 0.035786,
-      "z": -1.8734,
-      "liquidity": 17660.99573,
-      "volume24h": 39706.313144,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "ligue-1"
-      ],
-      "end_date": "2026-05-30T00:00:00Z"
     }
   ]
 }
