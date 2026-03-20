@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-19",
-  "generated_at_utc": "2026-03-19T04:27:29.255131+00:00",
+  "date": "2026-03-20",
+  "generated_at_utc": "2026-03-20T04:19:31.411127+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,40 +11,24 @@
   },
   "signals": [
     {
-      "token_id": "110702402419434606997240498590139657923776420245193392095489394526960556962226",
-      "market_slug": "will-arsenal-win-the-202526-english-premier-league",
-      "question": "Will Arsenal win the 2025\u201326 English Premier League?",
+      "token_id": "101506943049053276934626391886226570064171431948041761918666910024462041911155",
+      "market_slug": "will-luka-doncic-win-the-20252026-nba-mvp",
+      "question": "Will Luka Doncic win the 2025\u20132026 NBA MVP?",
       "outcome": "No",
-      "price": 0.085,
-      "fair": 0.125,
-      "edge": 0.04,
-      "z": -0.9608,
-      "liquidity": 358453.3489,
-      "volume24h": 210228.090168,
+      "price": 0.9145,
+      "fair": 0.970071,
+      "edge": 0.055571,
+      "z": -2.1912,
+      "liquidity": 62775.70714,
+      "volume24h": 77419.48286,
       "tag_slugs": [
         "sports",
-        "soccer",
-        "epl"
+        "nba",
+        "mvp",
+        "awards",
+        "hide-from-new"
       ],
-      "end_date": "2026-05-27T00:00:00Z"
-    },
-    {
-      "token_id": "78140458432174397862436707256368409182467606418188760097873260862383336868084",
-      "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
-      "question": "Will Manchester City win the 2025\u201326 English Premier League?",
-      "outcome": "Yes",
-      "price": 0.085,
-      "fair": 0.117143,
-      "edge": 0.032143,
-      "z": -0.6907,
-      "liquidity": 386623.3428,
-      "volume24h": 501530.559522,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "epl"
-      ],
-      "end_date": "2026-05-27T00:00:00Z"
+      "end_date": "2026-06-10T00:00:00Z"
     }
   ]
 }

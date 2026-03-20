@@ -1,11 +1,10 @@
 # Polymarket Signals (Heuristic)
 
-- Date: `2026-03-19`
-- Generated UTC: `2026-03-19T04:27:29.255131+00:00`
+- Date: `2026-03-20`
+- Generated UTC: `2026-03-20T04:19:31.411127+00:00`
 - Lookback days: `7`
 - Edge threshold: `0.03`
 
 | # | Market | Outcome | Price | Fair | Edge | z | Liquidity | Vol24h | Tags | End |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 1 | Will Arsenal win the 2025–26 English Premier League? (`will-arsenal-win-the-202526-english-premier-league`) | `No` | 0.085 | 0.125 | 0.04 | -0.9608 | 358453.3489 | 210228.090168 | `sports, soccer, epl` | `2026-05-27T00:00:00Z` |
-| 2 | Will Manchester City win the 2025–26 English Premier League? (`will-manchester-city-win-the-202526-english-premier-league`) | `Yes` | 0.085 | 0.117143 | 0.032143 | -0.6907 | 386623.3428 | 501530.559522 | `sports, soccer, epl` | `2026-05-27T00:00:00Z` |
+| 1 | Will Luka Doncic win the 2025–2026 NBA MVP? (`will-luka-doncic-win-the-20252026-nba-mvp`) | `No` | 0.9145 | 0.970071 | 0.055571 | -2.1912 | 62775.70714 | 77419.48286 | `sports, nba, mvp, awards` | `2026-06-10T00:00:00Z` |
