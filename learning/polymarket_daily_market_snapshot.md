@@ -1,53 +1,53 @@
 # Polymarket Daily Market Snapshot (Top Tradable Markets)
 
-- Snapshot UTC: `2026-03-20T04:19:30.636564+00:00`
-- Active events scanned: `9096`
-- Tradable events: `9042`
-- Tradable markets: `37899`
+- Snapshot UTC: `2026-03-21T04:09:19.236223+00:00`
+- Active events scanned: `8980`
+- Tradable events: `8926`
+- Tradable markets: `36672`
 - Top markets stored: `1000`
-- Tags in top set: `250`
+- Tags in top set: `254`
 
 ## Top Markets (by score)
 
 | # | Market | End | Tags | Vol24h | Liquidity | Score |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Netanyahu out by March 31? (`netanyahu-out-by-march-31-854`) | `2026-03-31T00:00:00Z` | `world, geopolitics, middle-east, israel` | 9950460.804038 | 2483482.6493 | 14.960484 |
-| 2 | VCU Rams vs. North Carolina Tar Heels (`cbb-vcu-ncar-2026-03-19`) | `2026-03-19T04:00:00Z` | `sports, basketball, ncaa, games` | 5915816.817472 | 817226.27442 | 14.318616 |
-| 3 | Howard Bison vs. Michigan Wolverines (`cbb-howrd-mich-2026-03-19`) | `2026-03-19T23:10:00Z` | `sports, basketball, ncaa, games` | 4340309.490678 | 1311000.95222 | 14.219995 |
-| 4 | Will Chelsea win the 2025–26 English Premier League? (`will-chelsea-win-the-202526-english-premier-league`) | `2026-05-27T00:00:00Z` | `sports, soccer, epl` | 4995173.887333 | 338659.92392 | 13.979977 |
-| 5 | Will the Iranian regime fall by March 31? (`will-the-iranian-regime-fall-by-march-31`) | `2026-03-31T00:00:00Z` | `israel, politics, world, middle-east` | 2849875.720952 | 1309084.4746 | 13.92516 |
-| 6 | Magic vs. Hornets: O/U 238.5 (`nba-orl-cha-2026-03-19-total-238pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 189298.84084 | 13.913832 |
-| 7 | Hofstra Pride vs. Alabama Crimson Tide (`cbb-hofst-ala-2026-03-20`) | `2026-03-20T04:00:00Z` | `sports, basketball, ncaa, games` | 2093163.358058 | 2900252.7438 | 13.908008 |
-| 8 | Spread: Hornets (-7.5) (`nba-orl-cha-2026-03-19-spread-home-7pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180787.19474 | 13.902331 |
-| 9 | Spread: Hornets (-2.5) (`nba-orl-cha-2026-03-19-spread-home-2pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180761.09474 | 13.902295 |
-| 10 | Spread: Hornets (-10.5) (`nba-orl-cha-2026-03-19-spread-home-10pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180367.19474 | 13.901749 |
-| 11 | Spread: Hornets (-12.5) (`nba-orl-cha-2026-03-19-spread-home-12pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180367.19474 | 13.901749 |
-| 12 | Magic vs. Hornets: O/U 244.5 (`nba-orl-cha-2026-03-19-total-244pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180060.82584 | 13.901324 |
-| 13 | Magic vs. Hornets: O/U 240.5 (`nba-orl-cha-2026-03-19-total-240pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180053.88284 | 13.901315 |
-| 14 | Magic vs. Hornets: O/U 247.5 (`nba-orl-cha-2026-03-19-total-247pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180053.77284 | 13.901314 |
-| 15 | Spread: Hornets (-30.5) (`nba-orl-cha-2026-03-19-spread-home-30pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180052.06584 | 13.901312 |
-| 16 | Magic vs. Hornets: O/U 241.5 (`nba-orl-cha-2026-03-19-total-241pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180047.88884 | 13.901306 |
-| 17 | Spread: Hornets (-22.5) (`nba-orl-cha-2026-03-19-spread-home-22pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180045.02284 | 13.901302 |
-| 18 | Magic vs. Hornets: O/U 239.5 (`nba-orl-cha-2026-03-19-total-239pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180035.90084 | 13.90129 |
-| 19 | Spread: Hornets (-18.5) (`nba-orl-cha-2026-03-19-spread-home-18pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180035.03284 | 13.901288 |
-| 20 | Spread: Hornets (-29.5) (`nba-orl-cha-2026-03-19-spread-home-29pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180034.08384 | 13.901287 |
-| 21 | Spread: Hornets (-25.5) (`nba-orl-cha-2026-03-19-spread-home-25pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180033.03484 | 13.901286 |
-| 22 | Spread: Hornets (-26.5) (`nba-orl-cha-2026-03-19-spread-home-26pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180032.08584 | 13.901284 |
-| 23 | Spread: Hornets (-17.5) (`nba-orl-cha-2026-03-19-spread-home-17pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180031.03684 | 13.901283 |
-| 24 | Magic vs. Hornets: O/U 242.5 (`nba-orl-cha-2026-03-19-total-242pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180028.90784 | 13.90128 |
-| 25 | Spread: Hornets (-20.5) (`nba-orl-cha-2026-03-19-spread-home-20pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180025.04284 | 13.901274 |
-| 26 | Spread: Hornets (-23.5) (`nba-orl-cha-2026-03-19-spread-home-23pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180025.04284 | 13.901274 |
-| 27 | Spread: Hornets (-27.5) (`nba-orl-cha-2026-03-19-spread-home-27pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 180017.05084 | 13.901263 |
-| 28 | Lakers vs. Heat (`nba-lal-mia-2026-03-19`) | `2026-03-20T00:00:00Z` | `sports, nba, games, basketball` | 4597395.932466 | 311001.16125 | 13.900589 |
-| 29 | Miles Bridges: Assists O/U 2.5 (`nba-orl-cha-2026-03-19-assists-miles-bridges-2pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 5594132.133893 | 178801.067 | 13.899569 |
-| 30 | Howard Bison vs. Michigan Wolverines: O/U 188.5 (`cbb-howrd-mich-2026-03-19-total-188pt5`) | `2026-03-19T23:10:00Z` | `sports, basketball, ncaa, games` | 4738492.512616 | 208795.193 | 13.822139 |
-| 31 | Howard Bison vs. Michigan Wolverines: O/U 183.5 (`cbb-howrd-mich-2026-03-19-total-183pt5`) | `2026-03-19T23:10:00Z` | `sports, basketball, ncaa, games` | 4738492.512616 | 195381.521 | 13.80554 |
-| 32 | Spread: Michigan Wolverines (-29.5) (`cbb-howrd-mich-2026-03-19-spread-home-29pt5`) | `2026-03-19T23:10:00Z` | `sports, basketball, ncaa, games` | 4738492.512616 | 193659.57784 | 13.803326 |
-| 33 | Spread: Michigan Wolverines (-27.5) (`cbb-howrd-mich-2026-03-19-spread-home-27pt5`) | `2026-03-19T23:10:00Z` | `sports, basketball, ncaa, games` | 4738492.512616 | 190419.57784 | 13.799108 |
-| 34 | Spread: Michigan Wolverines (-26.5) (`cbb-howrd-mich-2026-03-19-spread-home-26pt5`) | `2026-03-19T23:10:00Z` | `sports, basketball, ncaa, games` | 4738492.512616 | 185360.85184 | 13.792377 |
-| 35 | Howard Bison vs. Michigan Wolverines: O/U 182.5 (`cbb-howrd-mich-2026-03-19-total-182pt5`) | `2026-03-19T23:10:00Z` | `sports, basketball, ncaa, games` | 4738492.512616 | 181107.643 | 13.786574 |
-| 36 | Spread: Pistons (-12.5) (`nba-det-was-2026-03-19-spread-away-12pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 4615071.155311 | 189358.34384 | 13.779237 |
-| 37 | Pistons vs. Wizards: O/U 218.5 (`nba-det-was-2026-03-19-total-218pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 4615071.155311 | 189313.67684 | 13.779178 |
-| 38 | Pistons vs. Wizards: O/U 216.5 (`nba-det-was-2026-03-19-total-216pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 4615071.155311 | 189312.82684 | 13.779177 |
-| 39 | Pistons vs. Wizards: O/U 217.5 (`nba-det-was-2026-03-19-total-217pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 4615071.155311 | 189312.82684 | 13.779177 |
-| 40 | Will Riley: Assists O/U 2.5 (`nba-det-was-2026-03-19-assists-will-riley-2pt5`) | `2026-03-19T23:00:00Z` | `sports, nba, games, basketball` | 4615071.155311 | 187792.117 | 13.777161 |
+| 1 | Trail Blazers vs. Timberwolves (`nba-por-min-2026-03-20`) | `2026-03-21T00:00:00Z` | `sports, nba, games, basketball` | 5130663.696983 | 568870.89016 | 14.128375 |
+| 2 | UCF Knights vs. UCLA Bruins (`cbb-ucf-ucla-2026-03-20`) | `2026-03-20T04:00:00Z` | `sports, basketball, ncaa, games` | 4377710.601469 | 844149.87524 | 14.115947 |
+| 3 | Raptors vs. Nuggets (`nba-tor-den-2026-03-20`) | `2026-03-21T01:00:00Z` | `sports, nba, games, basketball` | 2977402.072855 | 1814614.14668 | 14.037439 |
+| 4 | Texas Longhorns vs. Gonzaga Bulldogs (`cbb-tx-gnzg-2026-03-21`) | `2026-03-21T23:10:00Z` | `sports, basketball, ncaa, games` | 2296786.95515 | 3514688.9668 | 14.021031 |
+| 5 | Saint Louis Billikens vs. Michigan Wolverines (`cbb-stlou-mich-2026-03-21`) | `2026-03-21T16:10:00Z` | `sports, basketball, ncaa, games` | 2329705.283382 | 3306239.4995 | 14.015708 |
+| 6 | Netanyahu out by March 31? (`netanyahu-out-by-march-31-854`) | `2026-03-31T00:00:00Z` | `world, geopolitics, middle-east, israel` | 2517421.28274 | 2641704.81237 | 14.013856 |
+| 7 | Celtics vs. Grizzlies (`nba-bos-mem-2026-03-20`) | `2026-03-21T00:00:00Z` | `sports, nba, games, basketball` | 3121418.066603 | 1137540.391 | 13.953754 |
+| 8 | Vanderbilt Commodores vs. Nebraska Cornhuskers (`cbb-vand-nebr-2026-03-21`) | `2026-03-21T04:00:00Z` | `sports, basketball, ncaa, games` | 2092216.244201 | 2793495.2428 | 13.898316 |
+| 9 | Warriors vs. Pistons (`nba-gsw-det-2026-03-20`) | `2026-03-20T23:30:00Z` | `sports, nba, games, basketball` | 2568575.883865 | 1181429.30316 | 13.826763 |
+| 10 | VCU Rams vs. Illinois Fighting Illini (`cbb-vcu-ill-2026-03-21`) | `2026-03-21T16:00:00Z` | `sports, basketball, ncaa, games` | 1864419.015137 | 2731598.007 | 13.812022 |
+| 11 | Knicks vs. Nets (`nba-nyk-bkn-2026-03-20`) | `2026-03-20T23:30:00Z` | `sports, nba, games, basketball` | 2374374.995791 | 1281532.6776 | 13.792064 |
+| 12 | Hawks vs. Rockets (`nba-atl-hou-2026-03-20`) | `2026-03-21T00:00:00Z` | `sports, nba, games, basketball` | 2298157.272566 | 897174.50426 | 13.680085 |
+| 13 | Northern Iowa Panthers vs. St. John's Red Storm (`cbb-niowa-stjohn-2026-03-20`) | `2026-03-20T04:00:00Z` | `sports, basketball, ncaa, games` | 1922050.340965 | 1438842.21154 | 13.67307 |
+| 14 | Spread: St. John's Red Storm (-23.5) (`cbb-niowa-stjohn-2026-03-20-spread-home-23pt5`) | `2026-03-20T23:10:00Z` | `sports, basketball, ncaa, games` | 2634248.890363 | 219431.90974 | 13.423577 |
+| 15 | Northern Iowa Panthers vs. St. John's Red Storm: O/U 137.5 (`cbb-niowa-stjohn-2026-03-20-total-137pt5`) | `2026-03-20T23:10:00Z` | `sports, basketball, ncaa, games` | 2634248.890363 | 219307.1749 | 13.423435 |
+| 16 | Northern Iowa Panthers vs. St. John's Red Storm: O/U 138.5 (`cbb-niowa-stjohn-2026-03-20-total-138pt5`) | `2026-03-20T23:10:00Z` | `sports, basketball, ncaa, games` | 2634248.890363 | 219307.1749 | 13.423435 |
+| 17 | Northern Iowa Panthers vs. St. John's Red Storm: O/U 136.5 (`cbb-niowa-stjohn-2026-03-20-total-136pt5`) | `2026-03-20T23:10:00Z` | `sports, basketball, ncaa, games` | 2634248.890363 | 219300.2449 | 13.423427 |
+| 18 | Queens (NC) Royals vs. Purdue Boilermakers (`cbb-queen-pur-2026-03-20`) | `2026-03-20T04:00:00Z` | `sports, basketball, ncaa, games` | 1301786.438679 | 1451998.52458 | 13.402587 |
+| 19 | Texas A&M Aggies vs. Houston Cougars (`cbb-txam-hou-2026-03-21`) | `2026-03-21T22:10:00Z` | `sports, basketball, ncaa, games` | 888000.980847 | 3487795.4393 | 13.353906 |
+| 20 | California Baptist Lancers vs. Kansas Jayhawks (`cbb-cabap-kan-2026-03-20`) | `2026-03-20T04:00:00Z` | `sports, basketball, ncaa, games` | 4263938.262929 | 32800.22113 | 13.285548 |
+| 21 | Missouri Tigers vs. Miami Hurricanes (`cbb-missr-mia-2026-03-20`) | `2026-03-20T04:00:00Z` | `sports, basketball, ncaa, games` | 2896583.38227 | 70277.3522 | 13.205385 |
+| 22 | Panthers vs. Flames (`nhl-fla-cal-2026-03-20`) | `2026-03-21T01:00:00Z` | `sports, nhl, games, hockey` | 1012434.275692 | 1246085.19635 | 13.188388 |
+| 23 | US forces enter Iran by March 31? (`us-forces-enter-iran-by-march-31-222-191-243-517-878-439-519`) | `2026-03-31T00:00:00Z` | `trump, geopolitics, iran, military-strikes` | 1781467.885506 | 254635.9709 | 13.186963 |
+| 24 | Will Bitcoin reach $150,000 in March? (`will-bitcoin-reach-150k-in-march-2026`) | `2026-04-01T04:00:00Z` | `bitcoin, monthly, hit-price, crypto` | 770320.521828 | 2471986.44389 | 13.168328 |
+| 25 | Prairie View A&M Panthers vs. Florida Gators (`cbb-pvam-fl-2026-03-20`) | `2026-03-21T01:25:00Z` | `sports, games, basketball, ncaa` | 928997.904132 | 980414.90061 | 13.068237 |
+| 26 | Devils vs. Capitals (`nhl-nj-wsh-2026-03-20`) | `2026-03-20T23:00:00Z` | `sports, nhl, games, hockey` | 873503.628026 | 1062709.37408 | 13.045271 |
+| 27 | US x Iran ceasefire by March 31? (`us-x-iran-ceasefire-by-march-31`) | `` | `geopolitics, politics, trump, middle-east` | 1330056.8955 | 320006.9755 | 13.039538 |
+| 28 | Will Israel take military action in Gaza on March 18, 2026? (`will-israel-take-military-action-in-gaza-on-march-18-2026`) | `2026-03-31T00:00:00Z` | `gaza, geopolitics, israel, palestine` | 662125.599 | 2185025.63466 | 13.031533 |
+| 29 | Will the Iranian regime fall by March 31? (`will-the-iranian-regime-fall-by-march-31`) | `2026-03-31T00:00:00Z` | `israel, politics, world, middle-east` | 713012.445517 | 1719340.24764 | 13.023442 |
+| 30 | Will Raphael Warnock win the 2028 Democratic presidential nomination? (`will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 713761.684598 | 1533271.91521 | 12.995543 |
+| 31 | Spread: Kansas Jayhawks (-19.5) (`cbb-cabap-kan-2026-03-20-spread-home-19pt5`) | `2026-03-21T01:45:00Z` | `sports, basketball, ncaa, games` | 4677429.510725 | 6735.48976 | 12.954605 |
+| 32 | Will Pierre-Yves Bournazel win the Paris mayor election? (`will-pierre-yves-bournazel-win-the-paris-mayor-election`) | `2026-03-31T00:00:00Z` | `politics, global-elections, world-elections, france` | 1516241.062 | 120419.32635 | 12.886908 |
+| 33 | Will the Fed decrease interest rates by 50+ bps after the April 2026 meeting? (`will-the-fed-decrease-interest-rates-by-50-bps-after-the-april-2026-meeting`) | `2026-04-29T00:00:00Z` | `economic-policy, economy, jerome-powell, fed` | 698487.220272 | 921041.49116 | 12.852987 |
+| 34 | TCU Horned Frogs vs. Duke Blue Devils (`cbb-tcu-duke-2026-03-21`) | `2026-03-21T04:00:00Z` | `sports, basketball, ncaa, games` | 468442.129726 | 2387064.9755 | 12.811413 |
+| 35 | Spread: Pistons (-6.5) (`nba-gsw-det-2026-03-20-spread-home-6pt5`) | `2026-03-20T23:30:00Z` | `sports, nba, games, basketball` | 787838.762144 | 550729.98231 | 12.808685 |
+| 36 | Avalanche vs. Blackhawks (`nhl-col-chi-2026-03-20`) | `2026-03-21T00:30:00Z` | `sports, nhl, games, hockey` | 822984.854619 | 480749.21224 | 12.805262 |
+| 37 | Kharg Island no longer under Iranian control by March 31? (`kharg-island-no-longer-under-iranian-control-by-march-31`) | `2026-03-31T23:55:00Z` | `khamenei, iranian-leadership-regime, kharg-island, iran` | 904452.826038 | 354372.0827 | 12.795087 |
+| 38 | Louisville Cardinals vs. Michigan State Spartans (`cbb-lou-mst-2026-03-21`) | `2026-03-21T04:00:00Z` | `sports, basketball, ncaa, games` | 427173.446809 | 2894828.7134 | 12.795073 |
+| 39 | Will George Clooney win the 2028 Democratic presidential nomination? (`will-george-clooney-win-the-2028-democratic-presidential-nomination`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 485456.681769 | 1632391.53675 | 12.741383 |
+| 40 | Will the Fed decrease interest rates by 25 bps after the April 2026 meeting? (`will-the-fed-decrease-interest-rates-by-25-bps-after-the-april-2026-meeting`) | `2026-04-29T00:00:00Z` | `economic-policy, economy, jerome-powell, fed` | 729826.404969 | 441916.79042 | 12.700114 |
