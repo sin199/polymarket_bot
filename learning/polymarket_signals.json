@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-24",
-  "generated_at_utc": "2026-03-24T04:23:59.044409+00:00",
+  "date": "2026-03-25",
+  "generated_at_utc": "2026-03-25T04:25:34.770763+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,25 +11,24 @@
   },
   "signals": [
     {
-      "token_id": "42374543396351844372543411697462726717461068163319814939757185373982346870187",
-      "market_slug": "will-houston-win-the-2026-ncaa-tournament",
-      "question": "Will Houston win the 2026 NCAA Tournament?",
+      "token_id": "100099833370943743015005579369281544702202348703727349862861252866217580509705",
+      "market_slug": "will-victor-wembanyama-win-the-20252026-nba-mvp",
+      "question": "Will Victor Wembanyama win the 2025\u20132026 NBA MVP?",
       "outcome": "No",
-      "price": 0.885,
-      "fair": 0.915,
-      "edge": 0.03,
-      "z": -1.299,
-      "liquidity": 1019251.3578,
-      "volume24h": 19609.569763,
+      "price": 0.9275,
+      "fair": 0.966143,
+      "edge": 0.038643,
+      "z": -2.1209,
+      "liquidity": 63275.74377,
+      "volume24h": 92322.81591,
       "tag_slugs": [
-        "ncaa",
-        "cbb",
         "sports",
-        "ncaa-basketball",
-        "basketball",
-        "ncaa-cbb"
+        "nba",
+        "mvp",
+        "awards",
+        "hide-from-new"
       ],
-      "end_date": "2026-04-04T00:00:00Z"
+      "end_date": "2026-06-10T00:00:00Z"
     }
   ]
 }
