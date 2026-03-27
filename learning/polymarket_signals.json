@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-26",
-  "generated_at_utc": "2026-03-26T04:37:22.739769+00:00",
+  "date": "2026-03-27",
+  "generated_at_utc": "2026-03-27T04:37:46.243730+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,5 +9,68 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": []
+  "signals": [
+    {
+      "token_id": "100099833370943743015005579369281544702202348703727349862861252866217580509705",
+      "market_slug": "will-victor-wembanyama-win-the-20252026-nba-mvp",
+      "question": "Will Victor Wembanyama win the 2025\u20132026 NBA MVP?",
+      "outcome": "No",
+      "price": 0.881,
+      "fair": 0.949786,
+      "edge": 0.068786,
+      "z": -1.8349,
+      "liquidity": 74202.27599,
+      "volume24h": 57584.906912,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "mvp",
+        "awards",
+        "hide-from-new"
+      ],
+      "end_date": "2026-06-10T00:00:00Z"
+    },
+    {
+      "token_id": "81436755193325730574169890043524072574162513009430728445333298277206015509698",
+      "market_slug": "will-illinois-win-the-2026-ncaa-tournament",
+      "question": "Will Illinois win the 2026 NCAA Tournament?",
+      "outcome": "No",
+      "price": 0.873,
+      "fair": 0.938071,
+      "edge": 0.065071,
+      "z": -2.208,
+      "liquidity": 78233.30552,
+      "volume24h": 90576.021957,
+      "tag_slugs": [
+        "ncaa",
+        "cbb",
+        "sports",
+        "ncaa-basketball",
+        "basketball",
+        "ncaa-cbb"
+      ],
+      "end_date": "2026-04-04T00:00:00Z"
+    },
+    {
+      "token_id": "70938218905946709041826637754079973011181439383787262223683303851797228749109",
+      "market_slug": "will-arizona-win-the-2026-ncaa-tournament",
+      "question": "Will Arizona win the 2026 NCAA Tournament?",
+      "outcome": "No",
+      "price": 0.7515,
+      "fair": 0.789357,
+      "edge": 0.037857,
+      "z": -1.9818,
+      "liquidity": 52822.01543,
+      "volume24h": 55433.790405,
+      "tag_slugs": [
+        "ncaa",
+        "cbb",
+        "sports",
+        "ncaa-basketball",
+        "basketball",
+        "ncaa-cbb"
+      ],
+      "end_date": "2026-04-04T00:00:00Z"
+    }
+  ]
 }
