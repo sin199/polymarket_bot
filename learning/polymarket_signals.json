@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-27",
-  "generated_at_utc": "2026-03-27T04:37:46.243730+00:00",
+  "date": "2026-03-28",
+  "generated_at_utc": "2026-03-28T04:25:08.604402+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -15,12 +15,12 @@
       "market_slug": "will-victor-wembanyama-win-the-20252026-nba-mvp",
       "question": "Will Victor Wembanyama win the 2025\u20132026 NBA MVP?",
       "outcome": "No",
-      "price": 0.881,
-      "fair": 0.949786,
-      "edge": 0.068786,
-      "z": -1.8349,
-      "liquidity": 74202.27599,
-      "volume24h": 57584.906912,
+      "price": 0.777,
+      "fair": 0.921429,
+      "edge": 0.144429,
+      "z": -1.9778,
+      "liquidity": 51429.26821,
+      "volume24h": 75788.279858,
       "tag_slugs": [
         "sports",
         "nba",
@@ -35,12 +35,33 @@
       "market_slug": "will-illinois-win-the-2026-ncaa-tournament",
       "question": "Will Illinois win the 2026 NCAA Tournament?",
       "outcome": "No",
-      "price": 0.873,
-      "fair": 0.938071,
-      "edge": 0.065071,
-      "z": -2.208,
-      "liquidity": 78233.30552,
-      "volume24h": 90576.021957,
+      "price": 0.8795,
+      "fair": 0.926786,
+      "edge": 0.047286,
+      "z": -1.3526,
+      "liquidity": 122190.91825,
+      "volume24h": 67549.2754,
+      "tag_slugs": [
+        "ncaa",
+        "cbb",
+        "sports",
+        "ncaa-basketball",
+        "basketball",
+        "ncaa-cbb"
+      ],
+      "end_date": "2026-04-04T00:00:00Z"
+    },
+    {
+      "token_id": "113909008022689443895495200794455245540689193113174741420186702228334794250820",
+      "market_slug": "will-duke-win-the-2026-ncaa-tournament",
+      "question": "Will Duke win the 2026 NCAA Tournament?",
+      "outcome": "No",
+      "price": 0.78,
+      "fair": 0.82,
+      "edge": 0.04,
+      "z": -2.2188,
+      "liquidity": 139356.1045,
+      "volume24h": 123023.735623,
       "tag_slugs": [
         "ncaa",
         "cbb",
@@ -56,12 +77,12 @@
       "market_slug": "will-arizona-win-the-2026-ncaa-tournament",
       "question": "Will Arizona win the 2026 NCAA Tournament?",
       "outcome": "No",
-      "price": 0.7515,
-      "fair": 0.789357,
-      "edge": 0.037857,
-      "z": -1.9818,
-      "liquidity": 52822.01543,
-      "volume24h": 55433.790405,
+      "price": 0.746,
+      "fair": 0.780643,
+      "edge": 0.034643,
+      "z": -1.4939,
+      "liquidity": 51918.64423,
+      "volume24h": 49094.491429,
       "tag_slugs": [
         "ncaa",
         "cbb",
@@ -71,6 +92,47 @@
         "ncaa-cbb"
       ],
       "end_date": "2026-04-04T00:00:00Z"
+    },
+    {
+      "token_id": "26798608841678284263513558861747103463247414957168104276155722105431981754185",
+      "market_slug": "will-michigan-win-the-2026-ncaa-tournament",
+      "question": "Will Michigan win the 2026 NCAA Tournament?",
+      "outcome": "No",
+      "price": 0.755,
+      "fair": 0.786429,
+      "edge": 0.031429,
+      "z": -2.147,
+      "liquidity": 166981.0285,
+      "volume24h": 113161.856721,
+      "tag_slugs": [
+        "ncaa",
+        "cbb",
+        "sports",
+        "ncaa-basketball",
+        "basketball",
+        "ncaa-cbb"
+      ],
+      "end_date": "2026-04-04T00:00:00Z"
+    },
+    {
+      "token_id": "89110596788673536475065853727140488937259064164063660201050220270400840228269",
+      "market_slug": "will-luka-doncic-win-the-20252026-nba-mvp",
+      "question": "Will Luka Doncic win the 2025\u20132026 NBA MVP?",
+      "outcome": "Yes",
+      "price": 0.0435,
+      "fair": 0.073929,
+      "edge": 0.030429,
+      "z": -1.8679,
+      "liquidity": 69591.83157,
+      "volume24h": 85009.270511,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "mvp",
+        "awards",
+        "hide-from-new"
+      ],
+      "end_date": "2026-06-10T00:00:00Z"
     }
   ]
 }
