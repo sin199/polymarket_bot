@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-29",
-  "generated_at_utc": "2026-03-29T04:41:31.487949+00:00",
+  "date": "2026-03-30",
+  "generated_at_utc": "2026-03-30T04:49:33.500788+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,16 +11,79 @@
   },
   "signals": [
     {
+      "token_id": "26798608841678284263513558861747103463247414957168104276155722105431981754185",
+      "market_slug": "will-michigan-win-the-2026-ncaa-tournament",
+      "question": "Will Michigan win the 2026 NCAA Tournament?",
+      "outcome": "No",
+      "price": 0.655,
+      "fair": 0.765,
+      "edge": 0.11,
+      "z": -2.1855,
+      "liquidity": 663315.7951,
+      "volume24h": 138001.252466,
+      "tag_slugs": [
+        "ncaa",
+        "cbb",
+        "sports",
+        "ncaa-basketball",
+        "basketball",
+        "ncaa-cbb"
+      ],
+      "end_date": "2026-04-04T00:00:00Z"
+    },
+    {
       "token_id": "70938218905946709041826637754079973011181439383787262223683303851797228749109",
       "market_slug": "will-arizona-win-the-2026-ncaa-tournament",
       "question": "Will Arizona win the 2026 NCAA Tournament?",
       "outcome": "No",
-      "price": 0.6355,
-      "fair": 0.756643,
-      "edge": 0.121143,
-      "z": -2.1121,
-      "liquidity": 148586.64805,
-      "volume24h": 172863.580429,
+      "price": 0.6505,
+      "fair": 0.738357,
+      "edge": 0.087857,
+      "z": -1.2818,
+      "liquidity": 473794.31607,
+      "volume24h": 87757.067145,
+      "tag_slugs": [
+        "ncaa",
+        "cbb",
+        "sports",
+        "ncaa-basketball",
+        "basketball",
+        "ncaa-cbb"
+      ],
+      "end_date": "2026-04-04T00:00:00Z"
+    },
+    {
+      "token_id": "64410442318334834811928780879893251831190944787973820739194199762224168971410",
+      "market_slug": "will-connecticut-win-the-2026-ncaa-tournament",
+      "question": "Will Connecticut win the 2026 NCAA Tournament?",
+      "outcome": "No",
+      "price": 0.866,
+      "fair": 0.945929,
+      "edge": 0.079929,
+      "z": -2.165,
+      "liquidity": 89429.7472,
+      "volume24h": 226154.696001,
+      "tag_slugs": [
+        "ncaa",
+        "cbb",
+        "sports",
+        "ncaa-basketball",
+        "basketball",
+        "ncaa-cbb"
+      ],
+      "end_date": "2026-04-04T00:00:00Z"
+    },
+    {
+      "token_id": "81436755193325730574169890043524072574162513009430728445333298277206015509698",
+      "market_slug": "will-illinois-win-the-2026-ncaa-tournament",
+      "question": "Will Illinois win the 2026 NCAA Tournament?",
+      "outcome": "No",
+      "price": 0.8255,
+      "fair": 0.8965,
+      "edge": 0.071,
+      "z": -1.4262,
+      "liquidity": 436356.66156,
+      "volume24h": 78928.396741,
       "tag_slugs": [
         "ncaa",
         "cbb",
@@ -36,12 +99,12 @@
       "market_slug": "will-victor-wembanyama-win-the-20252026-nba-mvp",
       "question": "Will Victor Wembanyama win the 2025\u20132026 NBA MVP?",
       "outcome": "No",
-      "price": 0.788,
-      "fair": 0.894143,
-      "edge": 0.106143,
-      "z": -1.2798,
-      "liquidity": 57927.82141,
-      "volume24h": 50189.803047,
+      "price": 0.8085,
+      "fair": 0.869929,
+      "edge": 0.061429,
+      "z": -0.7773,
+      "liquidity": 57062.56265,
+      "volume24h": 37769.62634,
       "tag_slugs": [
         "sports",
         "nba",
@@ -50,27 +113,6 @@
         "hide-from-new"
       ],
       "end_date": "2026-06-10T00:00:00Z"
-    },
-    {
-      "token_id": "81436755193325730574169890043524072574162513009430728445333298277206015509698",
-      "market_slug": "will-illinois-win-the-2026-ncaa-tournament",
-      "question": "Will Illinois win the 2026 NCAA Tournament?",
-      "outcome": "No",
-      "price": 0.858,
-      "fair": 0.912714,
-      "edge": 0.054714,
-      "z": -1.3541,
-      "liquidity": 84296.81842,
-      "volume24h": 99168.896658,
-      "tag_slugs": [
-        "ncaa",
-        "cbb",
-        "sports",
-        "ncaa-basketball",
-        "basketball",
-        "ncaa-cbb"
-      ],
-      "end_date": "2026-04-04T00:00:00Z"
     }
   ]
 }
