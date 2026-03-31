@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-03-30",
-  "generated_at_utc": "2026-03-30T04:49:33.500788+00:00",
+  "date": "2026-03-31",
+  "generated_at_utc": "2026-03-31T04:40:18.432929+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -16,32 +16,11 @@
       "question": "Will Michigan win the 2026 NCAA Tournament?",
       "outcome": "No",
       "price": 0.655,
-      "fair": 0.765,
-      "edge": 0.11,
-      "z": -2.1855,
-      "liquidity": 663315.7951,
-      "volume24h": 138001.252466,
-      "tag_slugs": [
-        "ncaa",
-        "cbb",
-        "sports",
-        "ncaa-basketball",
-        "basketball",
-        "ncaa-cbb"
-      ],
-      "end_date": "2026-04-04T00:00:00Z"
-    },
-    {
-      "token_id": "70938218905946709041826637754079973011181439383787262223683303851797228749109",
-      "market_slug": "will-arizona-win-the-2026-ncaa-tournament",
-      "question": "Will Arizona win the 2026 NCAA Tournament?",
-      "outcome": "No",
-      "price": 0.6505,
-      "fair": 0.738357,
-      "edge": 0.087857,
-      "z": -1.2818,
-      "liquidity": 473794.31607,
-      "volume24h": 87757.067145,
+      "fair": 0.745,
+      "edge": 0.09,
+      "z": -1.435,
+      "liquidity": 846319.9763,
+      "volume24h": 39577.245591,
       "tag_slugs": [
         "ncaa",
         "cbb",
@@ -58,11 +37,32 @@
       "question": "Will Connecticut win the 2026 NCAA Tournament?",
       "outcome": "No",
       "price": 0.866,
-      "fair": 0.945929,
-      "edge": 0.079929,
-      "z": -2.165,
-      "liquidity": 89429.7472,
-      "volume24h": 226154.696001,
+      "fair": 0.931143,
+      "edge": 0.065143,
+      "z": -1.4283,
+      "liquidity": 204099.69818,
+      "volume24h": 59120.006102,
+      "tag_slugs": [
+        "ncaa",
+        "cbb",
+        "sports",
+        "ncaa-basketball",
+        "basketball",
+        "ncaa-cbb"
+      ],
+      "end_date": "2026-04-04T00:00:00Z"
+    },
+    {
+      "token_id": "70938218905946709041826637754079973011181439383787262223683303851797228749109",
+      "market_slug": "will-arizona-win-the-2026-ncaa-tournament",
+      "question": "Will Arizona win the 2026 NCAA Tournament?",
+      "outcome": "No",
+      "price": 0.655,
+      "fair": 0.719,
+      "edge": 0.064,
+      "z": -0.9082,
+      "liquidity": 568662.02038,
+      "volume24h": 45489.095659,
       "tag_slugs": [
         "ncaa",
         "cbb",
@@ -78,12 +78,12 @@
       "market_slug": "will-illinois-win-the-2026-ncaa-tournament",
       "question": "Will Illinois win the 2026 NCAA Tournament?",
       "outcome": "No",
-      "price": 0.8255,
-      "fair": 0.8965,
-      "edge": 0.071,
-      "z": -1.4262,
-      "liquidity": 436356.66156,
-      "volume24h": 78928.396741,
+      "price": 0.829,
+      "fair": 0.879571,
+      "edge": 0.050571,
+      "z": -1.0176,
+      "liquidity": 579578.75261,
+      "volume24h": 51737.181797,
       "tag_slugs": [
         "ncaa",
         "cbb",
@@ -93,26 +93,6 @@
         "ncaa-cbb"
       ],
       "end_date": "2026-04-04T00:00:00Z"
-    },
-    {
-      "token_id": "100099833370943743015005579369281544702202348703727349862861252866217580509705",
-      "market_slug": "will-victor-wembanyama-win-the-20252026-nba-mvp",
-      "question": "Will Victor Wembanyama win the 2025\u20132026 NBA MVP?",
-      "outcome": "No",
-      "price": 0.8085,
-      "fair": 0.869929,
-      "edge": 0.061429,
-      "z": -0.7773,
-      "liquidity": 57062.56265,
-      "volume24h": 37769.62634,
-      "tag_slugs": [
-        "sports",
-        "nba",
-        "mvp",
-        "awards",
-        "hide-from-new"
-      ],
-      "end_date": "2026-06-10T00:00:00Z"
     }
   ]
 }
