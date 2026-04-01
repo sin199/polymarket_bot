@@ -1,53 +1,53 @@
 # Polymarket Daily Market Snapshot (Top Tradable Markets)
 
-- Snapshot UTC: `2026-03-31T04:40:17.469829+00:00`
-- Active events scanned: `10721`
-- Tradable events: `10667`
-- Tradable markets: `48416`
+- Snapshot UTC: `2026-04-01T04:50:54.079576+00:00`
+- Active events scanned: `10734`
+- Tradable events: `10680`
+- Tradable markets: `48534`
 - Top markets stored: `1000`
-- Tags in top set: `266`
+- Tags in top set: `307`
 
 ## Top Markets (by score)
 
 | # | Market | End | Tags | Vol24h | Liquidity | Score |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Will the Iranian regime fall by March 31? (`will-the-iranian-regime-fall-by-march-31`) | `2026-03-31T00:00:00Z` | `israel, politics, world, middle-east` | 5924744.484772 | 2157768.86656 | 15.392603 |
-| 2 | 76ers vs. Heat (`nba-phi-mia-2026-03-30`) | `2026-03-30T23:00:00Z` | `sports, nba, games, basketball` | 4473984.486718 | 2233620.46518 | 15.127367 |
-| 3 | Will Curaçao win the 2026 FIFA World Cup? (`will-curaao-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 4355280.514962 | 1735843.4799 | 15.066132 |
-| 4 | Netanyahu out by March 31? (`netanyahu-out-by-march-31-854`) | `2026-03-31T00:00:00Z` | `world, geopolitics, middle-east, israel` | 2641743.299108 | 3311937.14345 | 14.967744 |
-| 5 | Pistons vs. Thunder (`nba-det-okc-2026-03-30`) | `2026-03-31T01:30:00Z` | `sports, nba, games, basketball` | 3537181.237664 | 1616913.33041 | 14.882315 |
-| 6 | Will Crude Oil (CL) hit (HIGH) $100 by end of March? (`will-crude-oil-cl-hit-high-100-by-end-of-march-658-396-769-971`) | `2026-03-31T00:00:00Z` | `nymex-crude-oil-futures, commodities, oil, iran` | 2257772.168038 | 3824226.71339 | 14.852528 |
-| 7 | US forces enter Iran by March 31? (`us-forces-enter-iran-by-march-31-222-191-243-517-878-439-519`) | `2026-03-31T00:00:00Z` | `trump, geopolitics, iran, military-strikes` | 3116046.16805 | 561845.64496 | 14.59464 |
-| 8 | US x Iran ceasefire by March 31? (`us-x-iran-ceasefire-by-march-31`) | `` | `geopolitics, politics, trump, middle-east` | 1992332.78663 | 653979.78313 | 14.331895 |
-| 9 | US forces enter Iran by April 30? (`us-forces-enter-iran-by-april-30-899`) | `2026-04-30T00:00:00Z` | `trump, geopolitics, iran, military-strikes` | 1998965.457993 | 446835.0402 | 14.226626 |
-| 10 | Bulls vs. Spurs (`nba-chi-sas-2026-03-30`) | `2026-03-31T00:00:00Z` | `sports, nba, games, basketball` | 1803119.243591 | 750336.30804 | 14.197984 |
-| 11 | Wizards vs. Lakers (`nba-was-lal-2026-03-30`) | `2026-03-31T02:00:00Z` | `sports, nba, games, basketball` | 1710750.641105 | 769837.85996 | 14.173363 |
-| 12 | Timberwolves vs. Mavericks (`nba-min-dal-2026-03-30`) | `2026-03-31T00:30:00Z` | `sports, nba, games, basketball` | 1612878.824346 | 603260.86914 | 14.046594 |
-| 13 | Suns vs. Grizzlies (`nba-phx-mem-2026-03-30`) | `2026-03-31T00:00:00Z` | `sports, nba, games, basketball` | 1343328.652984 | 928347.32302 | 14.037237 |
-| 14 | Will the Fed decrease interest rates by 50+ bps after the April 2026 meeting? (`will-the-fed-decrease-interest-rates-by-50-bps-after-the-april-2026-meeting`) | `2026-04-29T00:00:00Z` | `economic-policy, economy, jerome-powell, fed` | 966285.99825 | 1602371.15971 | 13.979787 |
-| 15 | Will the Iranian regime fall by June 30? (`will-the-iranian-regime-fall-by-june-30`) | `2026-06-30T00:00:00Z` | `iran, israel, middle-east, geopolitics` | 845582.014014 | 1517338.8166 | 13.905027 |
-| 16 | Cavaliers vs. Jazz (`nba-cle-uta-2026-03-30`) | `2026-03-31T01:00:00Z` | `sports, nba, games, basketball` | 1138685.581861 | 883477.20799 | 13.901767 |
-| 17 | Spread: Hawks (-2.5) (`nba-bos-atl-2026-03-30-spread-home-2pt5`) | `2026-03-30T23:30:00Z` | `sports, nba, games, basketball` | 1126801.003791 | 682185.47947 | 13.867347 |
-| 18 | Will Uzbekistan win the 2026 FIFA World Cup? (`will-uzbekistan-win-the-2026-fifa-world-cup-773`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 796490.059333 | 1231335.0605 | 13.791033 |
-| 19 | Will Jesus Christ return before 2027? (`will-jesus-christ-return-before-2027`) | `2026-12-31T00:00:00Z` | `pop-culture, parent-for-derivative` | 645268.835446 | 2595223.77952 | 13.79072 |
-| 20 | Will New Zealand win the 2026 FIFA World Cup? (`will-new-zealand-win-the-2026-fifa-world-cup-635`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 735475.006 | 1279089.3289 | 13.744757 |
-| 21 | Penguins vs. Islanders (`nhl-pit-nyi-2026-03-30`) | `2026-03-30T23:00:00Z` | `sports, nhl, games, hockey` | 948935.553837 | 715718.56521 | 13.676522 |
-| 22 | Spread: Lakers (-16.5) (`nba-was-lal-2026-03-30-spread-home-16pt5`) | `2026-03-31T02:00:00Z` | `sports, nba, games, basketball` | 1097308.461818 | 350768.51512 | 13.666 |
-| 23 | Blast Open Rotterdam 2026: Will a player break something during a game? (`blast-open-rotterdam-2026-will-a-player-break-something-during-a-game`) | `2026-03-29T00:00:00Z` | `sports, counter-strike-2, cs2, esports` | 670113.636983 | 2069229.57358 | 13.660508 |
-| 24 | Will Bitcoin reach $80,000 in March? (`will-bitcoin-reach-80k-in-march-2026`) | `2026-04-01T04:00:00Z` | `bitcoin, monthly, hit-price, crypto` | 714947.780289 | 770130.80982 | 13.644993 |
-| 25 | Flames vs. Avalanche (`nhl-cal-col-2026-03-30`) | `2026-03-31T00:30:00Z` | `sports, nhl, games, hockey` | 863248.455737 | 721076.83293 | 13.619914 |
-| 26 | Will the Iranian regime fall by April 30? (`will-the-iranian-regime-fall-by-april-30`) | `2026-04-30T00:00:00Z` | `reza-pahlavi, politics, israel, geopolitics` | 529521.962815 | 1495644.9795 | 13.56168 |
-| 27 | Will Crude Oil (CL) hit (HIGH) $100 by end of June? (`will-crude-oil-cl-hit-high-100-by-end-of-june-812-888-886`) | `2026-06-30T18:30:00Z` | `commodities, hide-from-new, nymex-crude-oil-futures, oil` | 1184857.161564 | 191950.71388 | 13.557142 |
-| 28 | Will Crude Oil (CL) hit (HIGH) $200 by end of March? (`will-crude-oil-cl-hit-high-200-by-end-of-march-926`) | `2026-03-31T00:00:00Z` | `nymex-crude-oil-futures, commodities, oil, iran` | 375936.26 | 3202993.67464 | 13.553312 |
-| 29 | Will Algeria win the 2026 FIFA World Cup? (`will-algeria-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 712642.112208 | 608158.43308 | 13.536814 |
-| 30 | Will the Christian Democratic People’s Party (KDNP) win the most seats in the ne (`will-the-christian-democratic-peoples-party-kdnp-win-the-most-seats-in-the-next-hungarian-parliamentary-election`) | `2026-04-12T00:00:00Z` | `politics, world-elections, global-elections, elections` | 1383139.599507 | 123272.25042 | 13.51912 |
-| 31 | Will Ghana win the 2026 FIFA World Cup? (`will-ghana-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 436038.539172 | 2161727.2378 | 13.509997 |
-| 32 | Will Liz Cheney win the 2028 Democratic presidential nomination? (`will-liz-cheney-win-the-2028-democratic-presidential-nomination-551`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 567568.295624 | 783109.92331 | 13.481997 |
-| 33 | Will the Hungarian Socialist Party (MSZP) win the most seats in the next Hungari (`will-the-hungarian-socialist-party-mszp-win-the-most-seats-in-the-next-hungarian-parliamentary-election`) | `2026-04-12T00:00:00Z` | `politics, world-elections, global-elections, elections` | 1383139.599507 | 99142.84894 | 13.464662 |
-| 34 | Will Tulsi Gabbard win the 2028 Republican presidential nomination? (`will-tulsi-gabbard-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 460332.231672 | 1296034.68419 | 13.451566 |
-| 35 | Will Bernie Sanders win the 2028 Democratic presidential nomination? (`will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 392023.784318 | 1791222.50742 | 13.429816 |
-| 36 | Will Dialogue for Hungary (Párbeszéd) win the most seats in the next Hungarian p (`will-dialogue-for-hungary-prbeszd-win-the-most-seats-in-the-next-hungarian-parliamentary-election`) | `2026-04-12T00:00:00Z` | `politics, world-elections, global-elections, elections` | 1383139.599507 | 84277.41365 | 13.424051 |
-| 37 | Bulls vs. Spurs: O/U 245.5 (`nba-chi-sas-2026-03-30-total-245pt5`) | `2026-03-31T00:00:00Z` | `sports, nba, games, basketball` | 740710.950791 | 406607.6146 | 13.422052 |
-| 38 | Will Andrew Yang win the 2028 Democratic presidential nomination? (`will-andrew-yang-win-the-2028-democratic-presidential-nomination`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 460416.685314 | 1088349.94914 | 13.417824 |
-| 39 | Will LeBron James win the 2028 US Presidential Election? (`will-lebron-james-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, us-presidential-election, elections` | 361316.59525 | 1665767.84222 | 13.404568 |
-| 40 | Netanyahu out by April 30? (`netanyahu-out-by-april-30`) | `2026-04-30T00:00:00Z` | `world, geopolitics, middle-east, israel` | 669610.646312 | 255484.57375 | 13.366466 |
+| 1 | Netanyahu out by March 31? (`netanyahu-out-by-march-31-854`) | `2026-03-31T00:00:00Z` | `world, geopolitics, middle-east, israel` | 14405035.543982 | 11954189.7202 | 16.485096 |
+| 2 | US forces enter Iran by March 31? (`us-forces-enter-iran-by-march-31-222-191-243-517-878-439-519`) | `2026-03-31T00:00:00Z` | `trump, geopolitics, iran, military-strikes` | 7271369.443728 | 888871.18411 | 15.314271 |
+| 3 | Cavaliers vs. Lakers (`nba-cle-lal-2026-03-31`) | `2026-04-01T02:30:00Z` | `sports, nba, games, basketball` | 5721402.81253 | 507301.26713 | 14.945079 |
+| 4 | Will the Iranian regime fall by March 31? (`will-the-iranian-regime-fall-by-march-31`) | `2026-03-31T00:00:00Z` | `israel, politics, world, middle-east` | 2430575.66574 | 2198847.13121 | 14.773594 |
+| 5 | US x Iran ceasefire by March 31? (`us-x-iran-ceasefire-by-march-31`) | `` | `geopolitics, politics, trump, middle-east` | 3091400.668428 | 446464.77965 | 14.547555 |
+| 6 | Will the Iranian regime fall by April 30? (`will-the-iranian-regime-fall-by-april-30`) | `2026-04-30T00:00:00Z` | `reza-pahlavi, politics, israel, geopolitics` | 1650309.596104 | 2101032.25022 | 14.449717 |
+| 7 | US forces enter Iran by April 30? (`us-forces-enter-iran-by-april-30-899`) | `2026-04-30T00:00:00Z` | `trump, geopolitics, iran, military-strikes` | 2604395.907709 | 444661.2031 | 14.422391 |
+| 8 | Will Qatar win the 2026 FIFA World Cup? (`will-qatar-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 2030675.761998 | 1048500.68446 | 14.408474 |
+| 9 | Will Crude Oil (CL) hit (LOW) $55 by end of March? (`will-crude-oil-cl-hit-low-55-by-end-of-march-636-962-469-326-685-977-449-282-342-385-842`) | `2026-03-31T00:00:00Z` | `nymex-crude-oil-futures, commodities, oil, iran` | 4424334.886064 | 54883.95568 | 14.254042 |
+| 10 | Will Crude Oil (CL) hit (LOW) $40 by end of March? (`will-crude-oil-cl-hit-low-40-by-end-of-march-777-183-974-725-949-716-258-533-859-313-659-847`) | `2026-03-31T00:00:00Z` | `nymex-crude-oil-futures, commodities, oil, iran` | 4424334.886064 | 41070.70682 | 14.181562 |
+| 11 | Will Crude Oil (CL) hit (HIGH) $105 by end of March? (`will-crude-oil-cl-hit-high-105-by-end-of-march-881`) | `2026-03-31T00:00:00Z` | `nymex-crude-oil-futures, commodities, oil, iran` | 1842994.894792 | 430399.34273 | 14.155902 |
+| 12 | Will Panama win the 2026 FIFA World Cup? (`will-team-z-win-the-2026-fifa-world-cup-316`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 1556297.006499 | 657444.39023 | 14.105544 |
+| 13 | Will Curaçao win the 2026 FIFA World Cup? (`will-curaao-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 1083092.039 | 1604259.11662 | 14.074816 |
+| 14 | Trail Blazers vs. Clippers (`nba-por-lac-2026-03-31`) | `2026-04-01T03:00:00Z` | `sports, nba, games, basketball` | 2546329.478513 | 110804.1045 | 13.972183 |
+| 15 | US forces enter Iran by December 31? (`us-forces-enter-iran-by-december-31-573-642-385-371-179-425-262`) | `2026-12-31T00:00:00Z` | `trump, geopolitics, iran, military-strikes` | 1278277.9178 | 299055.116 | 13.825039 |
+| 16 | Will Raphael Warnock win the 2028 Democratic presidential nomination? (`will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 794298.155459 | 1177446.0047 | 13.817193 |
+| 17 | US x Iran ceasefire by April 15? (`us-x-iran-ceasefire-by-april-15-182-528-637`) | `2026-04-15T00:00:00Z` | `geopolitics, politics, trump, middle-east` | 999238.127325 | 544507.4457 | 13.806615 |
+| 18 | Will the Iranian regime fall by June 30? (`will-the-iranian-regime-fall-by-june-30`) | `2026-06-30T00:00:00Z` | `iran, israel, middle-east, geopolitics` | 621138.365222 | 1444922.2656 | 13.677062 |
+| 19 | Will Liz Cheney win the 2028 Democratic presidential nomination? (`will-liz-cheney-win-the-2028-democratic-presidential-nomination-551`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 781239.089852 | 668759.67345 | 13.664169 |
+| 20 | Blast Open Rotterdam 2026: Will a player break something during a game? (`blast-open-rotterdam-2026-will-a-player-break-something-during-a-game`) | `2026-03-29T00:00:00Z` | `sports, counter-strike-2, cs2, esports` | 534228.32 | 2059053.44728 | 13.549497 |
+| 21 | Will the Fed decrease interest rates by 50+ bps after the April 2026 meeting? (`will-the-fed-decrease-interest-rates-by-50-bps-after-the-april-2026-meeting`) | `2026-04-29T00:00:00Z` | `economic-policy, economy, jerome-powell, fed` | 512829.1645 | 1542497.09545 | 13.528994 |
+| 22 | US x Iran ceasefire by April 7? (`us-x-iran-ceasefire-by-april-7-278`) | `2026-04-07T00:00:00Z` | `geopolitics, politics, trump, middle-east` | 822079.673296 | 262781.564 | 13.487867 |
+| 23 | Will Crude Oil (CL) hit (HIGH) $110 by end of March? (`will-crude-oil-cl-hit-high-110-by-end-of-march-732-945-787-552`) | `2026-03-31T00:00:00Z` | `nymex-crude-oil-futures, commodities, oil, iran` | 764245.388488 | 340258.61834 | 13.48097 |
+| 24 | Will the Christian Democratic People’s Party (KDNP) win the most seats in the ne (`will-the-christian-democratic-peoples-party-kdnp-win-the-most-seats-in-the-next-hungarian-parliamentary-election`) | `2026-04-12T00:00:00Z` | `politics, world-elections, global-elections, elections` | 1252952.902069 | 123897.58699 | 13.455291 |
+| 25 | Will Roy Cooper win the 2028 Democratic presidential nomination? (`will-roy-cooper-win-the-2028-democratic-presidential-nomination-286`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 446957.013855 | 1255298.11548 | 13.430702 |
+| 26 | Will LeBron James win the 2028 US Presidential Election? (`will-lebron-james-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, us-presidential-election, elections` | 372779.938783 | 1615034.40074 | 13.415702 |
+| 27 | Will the Portland Trail Blazers win the 2026 NBA Finals? (`will-the-portland-trail-blazers-win-the-2026-nba-finals`) | `2026-07-01T00:00:00Z` | `sports, nba, nba-finals, basketball` | 507960.765381 | 1086567.53053 | 13.41516 |
+| 28 | Will the Hungarian Socialist Party (MSZP) win the most seats in the next Hungari (`will-the-hungarian-socialist-party-mszp-win-the-most-seats-in-the-next-hungarian-parliamentary-election`) | `2026-04-12T00:00:00Z` | `politics, world-elections, global-elections, elections` | 1252952.902069 | 99715.98 | 13.401009 |
+| 29 | Will Dialogue for Hungary (Párbeszéd) win the most seats in the next Hungarian p (`will-dialogue-for-hungary-prbeszd-win-the-most-seats-in-the-next-hungarian-parliamentary-election`) | `2026-04-12T00:00:00Z` | `politics, world-elections, global-elections, elections` | 1252952.902069 | 84873.42428 | 13.360718 |
+| 30 | Will Kristi Noem win the 2028 Republican presidential nomination? (`will-kristi-noem-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 414439.670256 | 1200541.87996 | 13.360499 |
+| 31 | Will Crude Oil (CL) hit (HIGH) $120 by end of March? (`will-crude-oil-cl-hit-high-120-by-end-of-march-766-813-597`) | `2026-03-31T00:00:00Z` | `nymex-crude-oil-futures, commodities, oil, iran` | 551894.440915 | 486360.30639 | 13.342408 |
+| 32 | Will Andrew Yang win the 2028 Democratic presidential nomination? (`will-andrew-yang-win-the-2028-democratic-presidential-nomination`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 409081.322018 | 1119093.55308 | 13.340005 |
+| 33 | Will Egypt win the 2026 FIFA World Cup? (`will-egypt-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 367766.612762 | 1733327.11848 | 13.338073 |
+| 34 | Will Bernie Sanders win the 2028 Democratic presidential nomination? (`will-bernie-sanders-win-the-2028-democratic-presidential-nomination-879`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 335009.058933 | 1811507.43843 | 13.320586 |
+| 35 | Will Bitcoin dip to $60,000 in March? (`will-bitcoin-dip-to-60k-in-march-2026`) | `2026-04-01T04:00:00Z` | `bitcoin, monthly, hit-price, crypto` | 608429.88661 | 323029.82877 | 13.314744 |
+| 36 | Will New Zealand win the 2026 FIFA World Cup? (`will-new-zealand-win-the-2026-fifa-world-cup-635`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 392604.569166 | 1285178.2742 | 13.309035 |
+| 37 | Devils vs. Rangers (`nhl-nj-nyr-2026-03-31`) | `2026-03-31T23:00:00Z` | `sports, nhl, games, hockey` | 853362.773915 | 191407.98098 | 13.292165 |
+| 38 | Senators vs. Panthers (`nhl-ott-fla-2026-03-31`) | `2026-03-31T23:00:00Z` | `sports, nhl, games, hockey` | 804270.639863 | 185211.12922 | 13.256136 |
+| 39 | Jets vs. Blackhawks (`nhl-wpg-chi-2026-03-31`) | `2026-04-01T00:30:00Z` | `sports, nhl, games, hockey` | 767296.843991 | 199588.28124 | 13.246096 |
+| 40 | Will Vivek Ramaswamy win the 2028 Republican presidential nomination? (`will-vivek-ramaswamy-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 414810.658073 | 743618.33759 | 13.241375 |
