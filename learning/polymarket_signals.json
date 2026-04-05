@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-04",
-  "generated_at_utc": "2026-04-04T04:22:43.242318+00:00",
+  "date": "2026-04-05",
+  "generated_at_utc": "2026-04-05T04:41:21.278895+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,16 +11,78 @@
   },
   "signals": [
     {
+      "token_id": "26798608841678284263513558861747103463247414957168104276155722105431981754185",
+      "market_slug": "will-michigan-win-the-2026-ncaa-tournament",
+      "question": "Will Michigan win the 2026 NCAA Tournament?",
+      "outcome": "No",
+      "price": 0.265,
+      "fair": 0.599286,
+      "edge": 0.334286,
+      "z": -2.2678,
+      "liquidity": 91043.9144,
+      "volume24h": 237617.588164,
+      "tag_slugs": [
+        "ncaa",
+        "cbb",
+        "sports",
+        "ncaa-basketball",
+        "basketball",
+        "ncaa-cbb"
+      ],
+      "end_date": "2026-04-04T00:00:00Z"
+    },
+    {
+      "token_id": "64410442318334834811928780879893251831190944787973820739194199762224168971410",
+      "market_slug": "will-connecticut-win-the-2026-ncaa-tournament",
+      "question": "Will Connecticut win the 2026 NCAA Tournament?",
+      "outcome": "No",
+      "price": 0.7295,
+      "fair": 0.844643,
+      "edge": 0.115143,
+      "z": -2.2662,
+      "liquidity": 73102.26607,
+      "volume24h": 363244.889117,
+      "tag_slugs": [
+        "ncaa",
+        "cbb",
+        "sports",
+        "ncaa-basketball",
+        "basketball",
+        "ncaa-cbb"
+      ],
+      "end_date": "2026-04-04T00:00:00Z"
+    },
+    {
+      "token_id": "114528627098181527180076013437205839368323282497361602702800503052375432480589",
+      "market_slug": "will-shai-gilgeous-alexander-win-the-20252026-nba-mvp",
+      "question": "Will Shai Gilgeous-Alexander win the 2025\u20132026 NBA MVP?",
+      "outcome": "No",
+      "price": 0.065,
+      "fair": 0.177857,
+      "edge": 0.112857,
+      "z": -1.4422,
+      "liquidity": 112882.846,
+      "volume24h": 87965.935195,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "mvp",
+        "awards",
+        "hide-from-new"
+      ],
+      "end_date": "2026-06-10T00:00:00Z"
+    },
+    {
       "token_id": "47252200832793247423089215877857667425039333476763845614656878203768571431091",
       "market_slug": "will-victor-wembanyama-win-the-20252026-nba-mvp",
       "question": "Will Victor Wembanyama win the 2025\u20132026 NBA MVP?",
       "outcome": "Yes",
-      "price": 0.0855,
-      "fair": 0.159143,
-      "edge": 0.073643,
-      "z": -1.5257,
-      "liquidity": 63191.94214,
-      "volume24h": 123181.921677,
+      "price": 0.056,
+      "fair": 0.136857,
+      "edge": 0.080857,
+      "z": -1.4622,
+      "liquidity": 74561.53298,
+      "volume24h": 262173.843654,
       "tag_slugs": [
         "sports",
         "nba",
