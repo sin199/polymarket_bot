@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-08",
-  "generated_at_utc": "2026-04-08T04:41:41.155755+00:00",
+  "date": "2026-04-09",
+  "generated_at_utc": "2026-04-09T04:38:23.589168+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,36 +11,16 @@
   },
   "signals": [
     {
-      "token_id": "114528627098181527180076013437205839368323282497361602702800503052375432480589",
-      "market_slug": "will-shai-gilgeous-alexander-win-the-20252026-nba-mvp",
-      "question": "Will Shai Gilgeous-Alexander win the 2025\u20132026 NBA MVP?",
+      "token_id": "17522237181479319953129418683394157683167669858670412329571078616243234898741",
+      "market_slug": "will-psg-win-the-202526-champions-league",
+      "question": "Will PSG win the 2025\u201326 Champions League?",
       "outcome": "No",
-      "price": 0.056,
-      "fair": 0.106643,
-      "edge": 0.050643,
-      "z": -0.6224,
-      "liquidity": 31529.83795,
-      "volume24h": 25487.73762,
-      "tag_slugs": [
-        "sports",
-        "nba",
-        "mvp",
-        "awards",
-        "hide-from-new"
-      ],
-      "end_date": "2026-06-10T00:00:00Z"
-    },
-    {
-      "token_id": "47060861968389645577251408086188258199430417779776802737050665875266354301946",
-      "market_slug": "will-real-madrid-win-the-202526-champions-league",
-      "question": "Will Real Madrid win the 2025\u201326 Champions League?",
-      "outcome": "Yes",
-      "price": 0.0435,
-      "fair": 0.093357,
-      "edge": 0.049857,
-      "z": -2.2174,
-      "liquidity": 176522.2295,
-      "volume24h": 237567.178259,
+      "price": 0.795,
+      "fair": 0.849286,
+      "edge": 0.054286,
+      "z": -2.11,
+      "liquidity": 321507.6216,
+      "volume24h": 320739.027404,
       "tag_slugs": [
         "soccer",
         "champions-league",
@@ -50,24 +30,42 @@
       "end_date": "2026-05-31T00:00:00Z"
     },
     {
-      "token_id": "47252200832793247423089215877857667425039333476763845614656878203768571431091",
-      "market_slug": "will-victor-wembanyama-win-the-20252026-nba-mvp",
-      "question": "Will Victor Wembanyama win the 2025\u20132026 NBA MVP?",
-      "outcome": "Yes",
-      "price": 0.0365,
-      "fair": 0.084,
-      "edge": 0.0475,
-      "z": -0.7742,
-      "liquidity": 80151.02635,
-      "volume24h": 56367.91741,
+      "token_id": "27446117479784640697574527032292820989191318340119712250294208229142056414640",
+      "market_slug": "will-atletico-madrid-win-the-202526-champions-league",
+      "question": "Will Atletico Madrid win the 2025\u201326 Champions League?",
+      "outcome": "No",
+      "price": 0.9245,
+      "fair": 0.959071,
+      "edge": 0.034571,
+      "z": -2.2643,
+      "liquidity": 210218.7831,
+      "volume24h": 785913.814848,
       "tag_slugs": [
+        "soccer",
+        "champions-league",
         "sports",
-        "nba",
-        "mvp",
-        "awards",
-        "hide-from-new"
+        "ucl"
       ],
-      "end_date": "2026-06-10T00:00:00Z"
+      "end_date": "2026-05-31T00:00:00Z"
+    },
+    {
+      "token_id": "47060861968389645577251408086188258199430417779776802737050665875266354301946",
+      "market_slug": "will-real-madrid-win-the-202526-champions-league",
+      "question": "Will Real Madrid win the 2025\u201326 Champions League?",
+      "outcome": "Yes",
+      "price": 0.052,
+      "fair": 0.085786,
+      "edge": 0.033786,
+      "z": -1.2759,
+      "liquidity": 179342.05753,
+      "volume24h": 195830.833541,
+      "tag_slugs": [
+        "soccer",
+        "champions-league",
+        "sports",
+        "ucl"
+      ],
+      "end_date": "2026-05-31T00:00:00Z"
     }
   ]
 }
