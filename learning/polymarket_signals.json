@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-09",
-  "generated_at_utc": "2026-04-09T04:38:23.589168+00:00",
+  "date": "2026-04-10",
+  "generated_at_utc": "2026-04-10T04:51:33.295215+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,16 +11,35 @@
   },
   "signals": [
     {
+      "token_id": "108840247999849444527064093950170000612101147303680893346663504227770756115957",
+      "market_slug": "will-barcelona-win-the-202526-champions-league",
+      "question": "Will Barcelona win the 2025\u201326 Champions League?",
+      "outcome": "Yes",
+      "price": 0.068,
+      "fair": 0.135286,
+      "edge": 0.067286,
+      "z": -1.417,
+      "liquidity": 206216.00509,
+      "volume24h": 56426.948776,
+      "tag_slugs": [
+        "soccer",
+        "champions-league",
+        "sports",
+        "ucl"
+      ],
+      "end_date": "2026-05-31T00:00:00Z"
+    },
+    {
       "token_id": "17522237181479319953129418683394157683167669858670412329571078616243234898741",
       "market_slug": "will-psg-win-the-202526-champions-league",
       "question": "Will PSG win the 2025\u201326 Champions League?",
       "outcome": "No",
       "price": 0.795,
-      "fair": 0.849286,
-      "edge": 0.054286,
-      "z": -2.11,
-      "liquidity": 321507.6216,
-      "volume24h": 320739.027404,
+      "fair": 0.837857,
+      "edge": 0.042857,
+      "z": -1.4362,
+      "liquidity": 311205.8228,
+      "volume24h": 17481.509391,
       "tag_slugs": [
         "soccer",
         "champions-league",
@@ -30,35 +49,16 @@
       "end_date": "2026-05-31T00:00:00Z"
     },
     {
-      "token_id": "27446117479784640697574527032292820989191318340119712250294208229142056414640",
-      "market_slug": "will-atletico-madrid-win-the-202526-champions-league",
-      "question": "Will Atletico Madrid win the 2025\u201326 Champions League?",
-      "outcome": "No",
-      "price": 0.9245,
-      "fair": 0.959071,
-      "edge": 0.034571,
-      "z": -2.2643,
-      "liquidity": 210218.7831,
-      "volume24h": 785913.814848,
-      "tag_slugs": [
-        "soccer",
-        "champions-league",
-        "sports",
-        "ucl"
-      ],
-      "end_date": "2026-05-31T00:00:00Z"
-    },
-    {
-      "token_id": "47060861968389645577251408086188258199430417779776802737050665875266354301946",
-      "market_slug": "will-real-madrid-win-the-202526-champions-league",
-      "question": "Will Real Madrid win the 2025\u201326 Champions League?",
+      "token_id": "17069888692871400864567896928400192391528942152400890798437501657293079075323",
+      "market_slug": "will-liverpool-win-the-202526-champions-league",
+      "question": "Will Liverpool win the 2025\u201326 Champions League?",
       "outcome": "Yes",
-      "price": 0.052,
-      "fair": 0.085786,
-      "edge": 0.033786,
-      "z": -1.2759,
-      "liquidity": 179342.05753,
-      "volume24h": 195830.833541,
+      "price": 0.0205,
+      "fair": 0.052143,
+      "edge": 0.031643,
+      "z": -1.3936,
+      "liquidity": 532981.12453,
+      "volume24h": 110635.496778,
       "tag_slugs": [
         "soccer",
         "champions-league",
