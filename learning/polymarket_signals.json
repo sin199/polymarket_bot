@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-11",
-  "generated_at_utc": "2026-04-11T04:25:51.445943+00:00",
+  "date": "2026-04-12",
+  "generated_at_utc": "2026-04-12T04:50:48.601854+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,54 +11,115 @@
   },
   "signals": [
     {
+      "token_id": "115441174756778497442573516192216092472503715286856402978812563445827005215235",
+      "market_slug": "will-cameron-young-win-the-2026-masters-tournament",
+      "question": "Will Cameron Young win the 2026 Masters tournament?",
+      "outcome": "No",
+      "price": 0.717,
+      "fair": 0.930143,
+      "edge": 0.213143,
+      "z": -2.2577,
+      "liquidity": 115572.43003,
+      "volume24h": 521002.632975,
+      "tag_slugs": [
+        "sports",
+        "golf",
+        "pga-tour",
+        "the-masters",
+        "invitational",
+        "augusta"
+      ],
+      "end_date": "2026-04-13T00:00:00Z"
+    },
+    {
+      "token_id": "71634047218945647363395171891674404459556716906851450020664198669471161667814",
+      "market_slug": "will-arsenal-win-the-202526-english-premier-league",
+      "question": "Will Arsenal win the 2025\u201326 English Premier League?",
+      "outcome": "Yes",
+      "price": 0.675,
+      "fair": 0.835,
+      "edge": 0.16,
+      "z": -2.2627,
+      "liquidity": 103294.5302,
+      "volume24h": 314086.485948,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "epl"
+      ],
+      "end_date": "2026-05-27T00:00:00Z"
+    },
+    {
+      "token_id": "35557505468942422215419202181286909041351037263532118361009530538680475882313",
+      "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
+      "question": "Will Manchester City win the 2025\u201326 English Premier League?",
+      "outcome": "No",
+      "price": 0.685,
+      "fair": 0.836429,
+      "edge": 0.151429,
+      "z": -2.2622,
+      "liquidity": 115226.2556,
+      "volume24h": 207738.354999,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "epl"
+      ],
+      "end_date": "2026-05-27T00:00:00Z"
+    },
+    {
+      "token_id": "107914991083456571784595699074570871171796147416537665179743787749934466771632",
+      "market_slug": "will-scottie-scheffler-win-the-2026-masters-tournament",
+      "question": "Will Scottie Scheffler win the 2026 Masters tournament?",
+      "outcome": "Yes",
+      "price": 0.076,
+      "fair": 0.116786,
+      "edge": 0.040786,
+      "z": -0.704,
+      "liquidity": 256267.79454,
+      "volume24h": 422247.385151,
+      "tag_slugs": [
+        "sports",
+        "golf",
+        "pga-tour",
+        "the-masters",
+        "invitational",
+        "augusta"
+      ],
+      "end_date": "2026-04-13T00:00:00Z"
+    },
+    {
+      "token_id": "108470439422807371432220035466231911854027212693183876497715471555715132506376",
+      "market_slug": "will-shane-lowry-win-the-2026-masters-tournament",
+      "question": "Will Shane Lowry win the 2026 Masters tournament?",
+      "outcome": "No",
+      "price": 0.9375,
+      "fair": 0.978286,
+      "edge": 0.040786,
+      "z": -2.1964,
+      "liquidity": 83941.82029,
+      "volume24h": 107530.351152,
+      "tag_slugs": [
+        "sports",
+        "golf",
+        "pga-tour",
+        "the-masters",
+        "invitational",
+        "augusta"
+      ],
+      "end_date": "2026-04-13T00:00:00Z"
+    },
+    {
       "token_id": "108840247999849444527064093950170000612101147303680893346663504227770756115957",
       "market_slug": "will-barcelona-win-the-202526-champions-league",
       "question": "Will Barcelona win the 2025\u201326 Champions League?",
       "outcome": "Yes",
-      "price": 0.068,
-      "fair": 0.121429,
-      "edge": 0.053429,
-      "z": -1.0402,
-      "liquidity": 204810.63106,
-      "volume24h": 40013.640185,
-      "tag_slugs": [
-        "soccer",
-        "champions-league",
-        "sports",
-        "ucl"
-      ],
-      "end_date": "2026-05-31T00:00:00Z"
-    },
-    {
-      "token_id": "46985784934245469874674051973070583024711389039998687745451745904831527332283",
-      "market_slug": "will-bayern-munich-win-the-202526-champions-league",
-      "question": "Will Bayern Munich win the 2025\u201326 Champions League?",
-      "outcome": "No",
-      "price": 0.695,
-      "fair": 0.733571,
-      "edge": 0.038571,
-      "z": -0.9805,
-      "liquidity": 315085.0341,
-      "volume24h": 55457.286296,
-      "tag_slugs": [
-        "soccer",
-        "champions-league",
-        "sports",
-        "ucl"
-      ],
-      "end_date": "2026-05-31T00:00:00Z"
-    },
-    {
-      "token_id": "17522237181479319953129418683394157683167669858670412329571078616243234898741",
-      "market_slug": "will-psg-win-the-202526-champions-league",
-      "question": "Will PSG win the 2025\u201326 Champions League?",
-      "outcome": "No",
-      "price": 0.795,
-      "fair": 0.827857,
-      "edge": 0.032857,
-      "z": -1.062,
-      "liquidity": 318737.038,
-      "volume24h": 14811.396558,
+      "price": 0.0735,
+      "fair": 0.108357,
+      "edge": 0.034857,
+      "z": -0.6964,
+      "liquidity": 199857.22704,
+      "volume24h": 113458.237895,
       "tag_slugs": [
         "soccer",
         "champions-league",
