@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-13",
-  "generated_at_utc": "2026-04-13T05:18:39.430421+00:00",
+  "date": "2026-04-14",
+  "generated_at_utc": "2026-04-14T04:49:21.239011+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -15,12 +15,12 @@
       "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
       "question": "Will Manchester City win the 2025\u201326 English Premier League?",
       "outcome": "No",
-      "price": 0.595,
-      "fair": 0.797857,
-      "edge": 0.202857,
-      "z": -1.8273,
-      "liquidity": 392043.1128,
-      "volume24h": 196233.692953,
+      "price": 0.605,
+      "fair": 0.760714,
+      "edge": 0.155714,
+      "z": -1.2248,
+      "liquidity": 659278.0429,
+      "volume24h": 59479.498328,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -33,37 +33,18 @@
       "market_slug": "will-arsenal-win-the-202526-english-premier-league",
       "question": "Will Arsenal win the 2025\u201326 English Premier League?",
       "outcome": "Yes",
-      "price": 0.595,
-      "fair": 0.796429,
-      "edge": 0.201429,
-      "z": -1.7864,
-      "liquidity": 450167.7992,
-      "volume24h": 352629.06488,
+      "price": 0.605,
+      "fair": 0.759286,
+      "edge": 0.154286,
+      "z": -1.2037,
+      "liquidity": 415399.319,
+      "volume24h": 76017.015074,
       "tag_slugs": [
         "sports",
         "soccer",
         "epl"
       ],
       "end_date": "2026-05-27T00:00:00Z"
-    },
-    {
-      "token_id": "46985784934245469874674051973070583024711389039998687745451745904831527332283",
-      "market_slug": "will-bayern-munich-win-the-202526-champions-league",
-      "question": "Will Bayern Munich win the 2025\u201326 Champions League?",
-      "outcome": "No",
-      "price": 0.665,
-      "fair": 0.706429,
-      "edge": 0.041429,
-      "z": -1.2229,
-      "liquidity": 404484.5029,
-      "volume24h": 166916.094479,
-      "tag_slugs": [
-        "soccer",
-        "champions-league",
-        "sports",
-        "ucl"
-      ],
-      "end_date": "2026-05-31T00:00:00Z"
     }
   ]
 }
