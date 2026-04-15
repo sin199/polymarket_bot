@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-14",
-  "generated_at_utc": "2026-04-14T04:49:21.239011+00:00",
+  "date": "2026-04-15",
+  "generated_at_utc": "2026-04-15T04:49:35.406494+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -15,12 +15,12 @@
       "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
       "question": "Will Manchester City win the 2025\u201326 English Premier League?",
       "outcome": "No",
-      "price": 0.605,
-      "fair": 0.760714,
-      "edge": 0.155714,
-      "z": -1.2248,
-      "liquidity": 659278.0429,
-      "volume24h": 59479.498328,
+      "price": 0.595,
+      "fair": 0.722143,
+      "edge": 0.127143,
+      "z": -0.9697,
+      "liquidity": 662214.3548,
+      "volume24h": 23973.941583,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -33,18 +33,37 @@
       "market_slug": "will-arsenal-win-the-202526-english-premier-league",
       "question": "Will Arsenal win the 2025\u201326 English Premier League?",
       "outcome": "Yes",
-      "price": 0.605,
-      "fair": 0.759286,
-      "edge": 0.154286,
-      "z": -1.2037,
-      "liquidity": 415399.319,
-      "volume24h": 76017.015074,
+      "price": 0.6,
+      "fair": 0.721429,
+      "edge": 0.121429,
+      "z": -0.928,
+      "liquidity": 516986.8173,
+      "volume24h": 28409.440835,
       "tag_slugs": [
         "sports",
         "soccer",
         "epl"
       ],
       "end_date": "2026-05-27T00:00:00Z"
+    },
+    {
+      "token_id": "17522237181479319953129418683394157683167669858670412329571078616243234898741",
+      "market_slug": "will-psg-win-the-202526-champions-league",
+      "question": "Will PSG win the 2025\u201326 Champions League?",
+      "outcome": "No",
+      "price": 0.74,
+      "fair": 0.785714,
+      "edge": 0.045714,
+      "z": -2.23,
+      "liquidity": 208589.3749,
+      "volume24h": 195066.850537,
+      "tag_slugs": [
+        "soccer",
+        "champions-league",
+        "sports",
+        "ucl"
+      ],
+      "end_date": "2026-05-31T00:00:00Z"
     }
   ]
 }

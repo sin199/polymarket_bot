@@ -1,53 +1,53 @@
 # Polymarket Daily Market Snapshot (Top Tradable Markets)
 
-- Snapshot UTC: `2026-04-14T04:49:20.228412+00:00`
-- Active events scanned: `10687`
-- Tradable events: `10633`
-- Tradable markets: `49304`
+- Snapshot UTC: `2026-04-15T04:49:34.428259+00:00`
+- Active events scanned: `10666`
+- Tradable events: `10612`
+- Tradable markets: `49902`
 - Top markets stored: `1000`
-- Tags in top set: `249`
+- Tags in top set: `257`
 
 ## Top Markets (by score)
 
 | # | Market | End | Tags | Vol24h | Liquidity | Score |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Military action against Iran ends by April 17, 2026? (`military-action-against-iran-ends-by-april-17-2026`) | `2026-04-30T00:00:00Z` | `middle-east, israel-x-iran, geopolitics, military-strikes` | 13796997.282267 | 5176689.99741 | 16.178 |
-| 2 | New York Mets vs. Los Angeles Dodgers (`mlb-nym-lad-2026-04-13`) | `2026-04-21T02:10:00Z` | `sports, games, mlb, baseball` | 3652990.041319 | 765397.77623 | 14.712389 |
-| 3 | Will Rafael Belaúnde Llosa win the 2026 Peruvian presidential election? (`will-rafael-belande-llosa-win-the-2026-peruvian-presidential-election`) | `2026-06-07T00:00:00Z` | `politics, global-elections, world-elections, elections` | 5028667.229951 | 257327.35771 | 14.660764 |
-| 4 | Will Enrique Valderrama win the 2026 Peruvian presidential election? (`will-enrique-valderrama-win-the-2026-peruvian-presidential-election`) | `2026-06-07T00:00:00Z` | `politics, global-elections, world-elections, elections` | 5028667.229951 | 230268.15284 | 14.632988 |
-| 5 | Will Yonhy Lescano win the 2026 Peruvian presidential election? (`will-yonhy-lescano-win-the-2026-peruvian-presidential-election`) | `2026-06-07T00:00:00Z` | `politics, global-elections, world-elections, elections` | 5028667.229951 | 217441.7317 | 14.618659 |
-| 6 | Will Vladimir Cerrón win the 2026 Peruvian presidential election? (`will-vladimir-cerrn-win-the-2026-peruvian-presidential-election`) | `2026-06-07T00:00:00Z` | `politics, global-elections, world-elections, elections` | 5028667.229951 | 212695.33895 | 14.613142 |
-| 7 | Will Roberto Chiabra win the 2026 Peruvian presidential election? (`will-roberto-chiabra-win-the-2026-peruvian-presidential-election`) | `2026-06-07T00:00:00Z` | `politics, global-elections, world-elections, elections` | 5028667.229951 | 211832.55974 | 14.612126 |
-| 8 | Will José Luna win the 2026 Peruvian presidential election? (`will-jos-luna-win-the-2026-peruvian-presidential-election`) | `2026-06-07T00:00:00Z` | `politics, global-elections, world-elections, elections` | 5028667.229951 | 171923.53564 | 14.55994 |
-| 9 | Will Mesías Guevara win the 2026 Peruvian presidential election? (`will-mesas-guevara-win-the-2026-peruvian-presidential-election`) | `2026-06-07T00:00:00Z` | `politics, global-elections, world-elections, elections` | 5028667.229951 | 159099.7033 | 14.54056 |
-| 10 | Will George Forsyth win the 2026 Peruvian presidential election? (`will-george-forsyth-win-the-2026-peruvian-presidential-election`) | `2026-06-07T00:00:00Z` | `politics, global-elections, world-elections, elections` | 5028667.229951 | 126649.13373 | 14.483533 |
-| 11 | US x Iran meeting by April 10, 2026? (`us-x-iran-meeting-by-april-10-2026-895`) | `2026-04-10T00:00:00Z` | `iran, kushner, geopolitics, politics` | 1935265.210882 | 1800375.20303 | 14.451207 |
-| 12 | Los Angeles Angels vs. New York Yankees (`mlb-laa-nyy-2026-04-13`) | `2026-04-20T23:05:00Z` | `sports, games, mlb, baseball` | 1325451.357887 | 2121758.5857 | 14.211218 |
-| 13 | Wild vs. Blues (`nhl-min-stl-2026-04-13`) | `2026-04-14T00:00:00Z` | `sports, nhl, games, hockey` | 1796955.380183 | 688991.65311 | 14.154917 |
-| 14 | Will the next Prime Minister of Hungary be Viktor Orbán? (`will-the-next-prime-minister-of-hungary-be-viktor-orbn`) | `2026-04-12T00:00:00Z` | `world, world-elections, elections, global-elections` | 1219237.103576 | 998053.28099 | 14.073326 |
-| 15 | Will the next Prime Minister of Hungary be Péter Magyar? (`will-the-next-prime-minister-of-hungary-be-pter-magyar`) | `2026-04-12T00:00:00Z` | `world, world-elections, elections, global-elections` | 1417232.427545 | 570916.72848 | 14.039022 |
-| 16 | Will Mexico win the 2026 FIFA World Cup? (`will-mexico-win-the-2026-fifa-world-cup-529`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 1975619.345057 | 227973.81681 | 14.031091 |
-| 17 | Will South Korea win the 2026 FIFA World Cup? (`will-south-korea-win-the-2026-fifa-world-cup-485`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 732127.350116 | 2860896.22341 | 13.968627 |
-| 18 | Will New Zealand win the 2026 FIFA World Cup? (`will-new-zealand-win-the-2026-fifa-world-cup-635`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 625140.698 | 3269525.80727 | 13.891421 |
-| 19 | Will Bitcoin reach $150,000 in April? (`will-bitcoin-reach-150k-in-april-2026`) | `2026-05-01T04:00:00Z` | `bitcoin, monthly, hit-price, crypto` | 970678.756719 | 971532.78882 | 13.891152 |
-| 20 | Will Paris Saint-Germain FC win on 2026-04-14? (`ucl-liv1-psg1-2026-04-14-psg1`) | `2026-04-14T19:00:00Z` | `sports, games, soccer, ucl` | 823581.771191 | 2109695.8875 | 13.885355 |
-| 21 | Will France win the 2026 FIFA World Cup? (`will-france-win-the-2026-fifa-world-cup-924`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 935327.473262 | 946237.4277 | 13.863488 |
-| 22 | Will Turkiye win the 2026 FIFA World Cup? (`will-turkiye-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 713622.96281 | 1854954.52947 | 13.842389 |
-| 23 | Will the Fed decrease interest rates by 50+ bps after the April 2026 meeting? (`will-the-fed-decrease-interest-rates-by-50-bps-after-the-april-2026-meeting`) | `2026-04-29T00:00:00Z` | `economic-policy, economy, jerome-powell, fed` | 764279.787907 | 1527013.07009 | 13.841331 |
-| 24 | Avalanche vs. Oilers (`nhl-col-edm-2026-04-13`) | `2026-04-14T01:30:00Z` | `sports, nhl, games, hockey` | 1009673.808587 | 1059013.76159 | 13.828134 |
-| 25 | Will Trump post "Make Iran Great Again" or "MIGA" on Truth Social this week? (`will-trump-post-make-iran-great-again-or-miga-on-truth-social-this-week`) | `2026-04-12T00:00:00Z` | `trump, politics, mention-markets` | 2214449.56125 | 118739.98821 | 13.727 |
-| 26 | Will FC Barcelona win on 2026-04-14? (`ucl-atm1-fcb1-2026-04-14-fcb1`) | `2026-04-14T19:00:00Z` | `sports, games, soccer, ucl` | 639869.699401 | 1867934.4239 | 13.657827 |
-| 27 | Will Liverpool FC win on 2026-04-14? (`ucl-liv1-psg1-2026-04-14-liv1`) | `2026-04-14T19:00:00Z` | `sports, games, soccer, ucl` | 525403.262795 | 2617078.2836 | 13.624587 |
-| 28 | Will Roberto Sánchez Palomino win the 2026 Peruvian presidential election? (`will-roberto-snchez-palomino-win-the-2026-peruvian-presidential-election`) | `2026-06-07T00:00:00Z` | `politics, global-elections, world-elections, elections` | 1874882.335739 | 62634.75494 | 13.616884 |
-| 29 | Will there be no change in Fed interest rates after the April 2026 meeting? (`will-there-be-no-change-in-fed-interest-rates-after-the-april-2026-meeting`) | `2026-04-29T00:00:00Z` | `economic-policy, economy, jerome-powell, fed` | 721899.32966 | 706467.81876 | 13.6087 |
-| 30 | Stars vs. Maple Leafs (`nhl-dal-tor-2026-04-13`) | `2026-04-13T23:30:00Z` | `sports, nhl, games, hockey` | 873633.733962 | 718643.01492 | 13.608617 |
-| 31 | Will Senegal win the 2026 FIFA World Cup? (`will-senegal-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 579567.831118 | 1219589.2469 | 13.591902 |
-| 32 | Will Oliver Bearman be the 2026 F1 Drivers' Champion? (`will-oliver-bearman-be-the-2026-f1-drivers-champion`) | `2026-12-06T00:00:00Z` | `sports, formula1, f1` | 764052.225409 | 717565.19306 | 13.553377 |
-| 33 | Will the Iranian regime fall by April 30? (`will-the-iranian-regime-fall-by-april-30`) | `2026-04-30T00:00:00Z` | `reza-pahlavi, politics, israel, geopolitics` | 533303.117312 | 1205577.42228 | 13.546279 |
-| 34 | Will Algeria win the 2026 FIFA World Cup? (`will-algeria-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 393704.332166 | 2963587.78416 | 13.543197 |
-| 35 | Will USA win the 2026 FIFA World Cup? (`will-usa-win-the-2026-fifa-world-cup-467`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 474250.356352 | 1694315.17231 | 13.533711 |
-| 36 | Will the Fed increase interest rates by 25+ bps after the April 2026 meeting? (`will-the-fed-increase-interest-rates-by-25-bps-after-the-april-2026-meeting`) | `2026-04-29T00:00:00Z` | `economic-policy, economy, jerome-powell, fed` | 608402.930093 | 611366.05088 | 13.452821 |
-| 37 | Will the Fed decrease interest rates by 25 bps after the April 2026 meeting? (`will-the-fed-decrease-interest-rates-by-25-bps-after-the-april-2026-meeting`) | `2026-04-29T00:00:00Z` | `economic-policy, economy, jerome-powell, fed` | 567496.12261 | 540508.43272 | 13.373302 |
-| 38 | Trump announces end of military operations against Iran by April 15th? (`trump-announces-end-of-military-operations-against-iran-by-april-15th-962-364-677`) | `2026-04-15T23:55:00Z` | `politics, middle-east, geopolitics, trump` | 790157.084809 | 254400.53012 | 13.372199 |
-| 39 | Will Argentina win the 2026 FIFA World Cup? (`will-argentina-win-the-2026-fifa-world-cup-245`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 492700.342883 | 787172.13114 | 13.36878 |
-| 40 | Will Ivory Coast win the 2026 FIFA World Cup? (`will-ivory-coast-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 288151.801 | 3277700.20918 | 13.349904 |
+| 1 | Military action against Iran ends by April 17, 2026? (`military-action-against-iran-ends-by-april-17-2026`) | `2026-04-30T00:00:00Z` | `middle-east, israel-x-iran, geopolitics, military-strikes` | 6795682.12 | 3604348.56629 | 15.604863 |
+| 2 | Will Curaçao win the 2026 FIFA World Cup? (`will-curaao-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 1930045.051499 | 4071148.75371 | 14.735528 |
+| 3 | Trail Blazers vs. Suns (`nba-por-phx-2026-04-14`) | `2026-04-15T02:00:00Z` | `sports, nba, games, basketball` | 5797783.208466 | 150967.8174 | 14.637533 |
+| 4 | Will Cape Verde win the 2026 FIFA World Cup? (`will-cape-verde-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 1109369.972333 | 4235199.96972 | 14.357779 |
+| 5 | Will the Miami Heat win the 2026 NBA Finals? (`will-the-miami-heat-win-the-2026-nba-finals`) | `2026-07-01T00:00:00Z` | `sports, nba, nba-finals, basketball` | 1877636.158028 | 1034693.5756 | 14.333762 |
+| 6 | Will the Fed decrease interest rates by 50+ bps after the April 2026 meeting? (`will-the-fed-decrease-interest-rates-by-50-bps-after-the-april-2026-meeting`) | `2026-04-29T00:00:00Z` | `economic-policy, economy, jerome-powell, fed` | 1225525.832578 | 1858517.1376 | 14.224016 |
+| 7 | Will the Fed increase interest rates by 25+ bps after the April 2026 meeting? (`will-the-fed-increase-interest-rates-by-25-bps-after-the-april-2026-meeting`) | `2026-04-29T00:00:00Z` | `economic-policy, economy, jerome-powell, fed` | 1272369.433937 | 1342884.26219 | 14.169034 |
+| 8 | Penguins vs. Blues (`nhl-pit-stl-2026-04-14`) | `2026-04-15T01:30:00Z` | `sports, nhl, games, hockey` | 1584586.705728 | 896094.26284 | 14.118772 |
+| 9 | Trump announces end of military operations against Iran by April 15th? (`trump-announces-end-of-military-operations-against-iran-by-april-15th-962-364-677`) | `2026-04-15T23:55:00Z` | `politics, middle-east, geopolitics, trump` | 2089955.617476 | 135013.12125 | 13.899344 |
+| 10 | Will USA win the 2026 FIFA World Cup? (`will-usa-win-the-2026-fifa-world-cup-467`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 637332.160285 | 2619480.39437 | 13.849687 |
+| 11 | Will there be no change in Fed interest rates after the April 2026 meeting? (`will-there-be-no-change-in-fed-interest-rates-after-the-april-2026-meeting`) | `2026-04-29T00:00:00Z` | `economic-policy, economy, jerome-powell, fed` | 962719.835709 | 814715.40308 | 13.848889 |
+| 12 | Will the Iranian regime fall by April 30? (`will-the-iranian-regime-fall-by-april-30`) | `2026-04-30T00:00:00Z` | `reza-pahlavi, politics, israel, geopolitics` | 753547.897308 | 1208678.18799 | 13.789513 |
+| 13 | Ducks vs. Wild (`nhl-ana-min-2026-04-14`) | `2026-04-15T00:00:00Z` | `sports, nhl, games, hockey` | 1217293.010627 | 500264.37811 | 13.781114 |
+| 14 | Will the Fed decrease interest rates by 25 bps after the April 2026 meeting? (`will-the-fed-decrease-interest-rates-by-25-bps-after-the-april-2026-meeting`) | `2026-04-29T00:00:00Z` | `economic-policy, economy, jerome-powell, fed` | 804922.988612 | 616722.87411 | 13.653973 |
+| 15 | Will Mike Pence win the 2028 Republican presidential nomination? (`will-mike-pence-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 638188.426593 | 995252.45391 | 13.614741 |
+| 16 | Will the Golden State Warriors win the 2026 NBA Finals? (`will-the-golden-state-warriors-win-the-2026-nba-finals`) | `2026-07-01T00:00:00Z` | `sports, nba, nba-finals, basketball` | 675638.651 | 879717.12581 | 13.57772 |
+| 17 | Will the next Prime Minister of Hungary be Péter Magyar? (`will-the-next-prime-minister-of-hungary-be-pter-magyar`) | `2026-04-12T00:00:00Z` | `world, world-elections, elections, global-elections` | 590067.036859 | 923687.04461 | 13.545235 |
+| 18 | Will Rafael López Aliaga win the 2026 Peruvian presidential election? (`will-rafael-lpez-aliaga-win-the-2026-peruvian-presidential-election`) | `2026-06-07T00:00:00Z` | `politics, global-elections, world-elections, elections` | 1214803.204402 | 151283.5852 | 13.532941 |
+| 19 | Will Roberto Sánchez Palomino win the 2026 Peruvian presidential election? (`will-roberto-snchez-palomino-win-the-2026-peruvian-presidential-election`) | `2026-06-07T00:00:00Z` | `politics, global-elections, world-elections, elections` | 1303507.211236 | 121518.27704 | 13.527502 |
+| 20 | New York Mets vs. Los Angeles Dodgers (`mlb-nym-lad-2026-04-14`) | `2026-04-22T02:10:00Z` | `games, mlb, baseball` | 829304.096065 | 552372.27644 | 13.513786 |
+| 21 | US x Iran permanent peace deal by April 22, 2026? (`us-x-iran-permanent-peace-deal-by-april-22-2026`) | `2026-04-22T00:00:00Z` | `iran, trump, ceasefire, diplomacy-ceasefire` | 1113356.938125 | 176464.6511 | 13.493613 |
+| 22 | Will the Iranian regime fall by June 30? (`will-the-iranian-regime-fall-by-june-30`) | `2026-06-30T00:00:00Z` | `iran, israel, middle-east, geopolitics` | 599095.376383 | 734598.8289 | 13.490132 |
+| 23 | Jets vs. Utah (`nhl-wpg-utah-2026-04-14`) | `2026-04-15T01:00:00Z` | `sports, nhl, games, hockey` | 922325.198633 | 342233.1567 | 13.480288 |
+| 24 | Will New Zealand win the 2026 FIFA World Cup? (`will-new-zealand-win-the-2026-fifa-world-cup-635`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 314419.57 | 4188398.74047 | 13.472429 |
+| 25 | Will Mexico win the 2026 FIFA World Cup? (`will-mexico-win-the-2026-fifa-world-cup-529`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 459457.936799 | 1423446.39683 | 13.468143 |
+| 26 | Will Belgium win the 2026 FIFA World Cup? (`will-belgium-win-the-2026-fifa-world-cup-358`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 450505.13989 | 1391835.22903 | 13.448754 |
+| 27 | Israel x Hezbollah ceasefire by April 15, 2026? (`israel-x-hezbollah-ceasefire-by-april-15-2026`) | `2026-04-15T00:00:00Z` | `iran, israel, geopolitics, diplomacy-ceasefire` | 1164921.482837 | 144152.82273 | 13.443526 |
+| 28 | Will Ivory Coast win the 2026 FIFA World Cup? (`will-ivory-coast-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 309318.05875 | 3810509.30064 | 13.43734 |
+| 29 | Strait of Hormuz traffic returns to normal by end of April? (`strait-of-hormuz-traffic-returns-to-normal-by-april-30`) | `2026-04-30T00:00:00Z` | `economy, ships, iran, china` | 706680.402624 | 478353.6433 | 13.427064 |
+| 30 | Kharg Island no longer under Iranian control by April 15? (`kharg-island-no-longer-under-iranian-control-by-april-15`) | `2026-04-15T23:55:00Z` | `khamenei, iranian-leadership-regime, kharg-island, iran` | 668137.090774 | 421919.49363 | 13.396371 |
+| 31 | Trump out as President by April 30? (`trump-out-as-president-by-april-30`) | `2026-04-30T00:00:00Z` | `trump, elections, politics` | 489520.700011 | 1026255.55147 | 13.384424 |
+| 32 | Will Norway win the 2026 FIFA World Cup? (`will-norway-win-the-2026-fifa-world-cup-893`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 382829.840632 | 1647059.40243 | 13.376901 |
+| 33 | Will Paraguay win the 2026 FIFA World Cup? (`will-paraguay-win-the-2026-fifa-world-cup-967`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 284102.144 | 3328464.14096 | 13.344002 |
+| 34 | Will the U.S. invade Iran before 2027? (`will-the-us-invade-iran-before-2027`) | `2026-12-31T00:00:00Z` | `geopolitics, politics, middle-east, israel` | 603109.972778 | 503834.4153 | 13.341084 |
+| 35 | Will Spain win the 2026 FIFA World Cup? (`will-spain-win-the-2026-fifa-world-cup-963`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 369524.664311 | 1515942.13169 | 13.331401 |
+| 36 | Will South Korea win the 2026 FIFA World Cup? (`will-south-korea-win-the-2026-fifa-world-cup-485`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 267404.322 | 3443834.2066 | 13.31012 |
+| 37 | Will Brazil win the 2026 FIFA World Cup? (`will-brazil-win-the-2026-fifa-world-cup-183`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 354782.150945 | 1413147.28813 | 13.285347 |
+| 38 | Will Iran strike Iraq by April 30, 2026? (`will-iran-strike-iraq-by-april-30-2026`) | `2026-04-30T00:00:00Z` | `trump-iran, strike, israel-x-iran, iran-offensive-actions` | 402624.975781 | 1737695.51679 | 13.283788 |
+| 39 | Will Egypt win the 2026 FIFA World Cup? (`will-egypt-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 253184.962933 | 3361778.61657 | 13.265842 |
+| 40 | Will Canada win the 2026 FIFA World Cup? (`will-canada-win-the-2026-fifa-world-cup-755`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 258872.037531 | 3097930.09158 | 13.260958 |

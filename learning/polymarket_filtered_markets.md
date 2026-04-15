@@ -1,69 +1,69 @@
 # Polymarket Filtered Markets (for Signals/Backtest)
 
-- Tokens: `838`
-- Markets: `419`
+- Tokens: `824`
+- Markets: `412`
 
 ## Top Tokens (by score)
 
 | # | Market | Outcome | Price | Vol24h | Liquidity | Tags | End |
 |---:|---|---|---:|---:|---:|---|---|
-| 1 | New York Mets vs. Los Angeles Dodgers (`mlb-nym-lad-2026-04-13`) | `New York Mets` | 0.0005 | 3652990.04 | 765397.78 | `sports, games, mlb, baseball` | `2026-04-21T02:10:00Z` |
-| 2 | New York Mets vs. Los Angeles Dodgers (`mlb-nym-lad-2026-04-13`) | `Los Angeles Dodgers` | 0.9995 | 3652990.04 | 765397.78 | `sports, games, mlb, baseball` | `2026-04-21T02:10:00Z` |
-| 3 | Los Angeles Angels vs. New York Yankees (`mlb-laa-nyy-2026-04-13`) | `Los Angeles Angels` | 0.0005 | 1325451.36 | 2121758.59 | `sports, games, mlb, baseball` | `2026-04-20T23:05:00Z` |
-| 4 | Los Angeles Angels vs. New York Yankees (`mlb-laa-nyy-2026-04-13`) | `New York Yankees` | 0.9995 | 1325451.36 | 2121758.59 | `sports, games, mlb, baseball` | `2026-04-20T23:05:00Z` |
-| 5 | Wild vs. Blues (`nhl-min-stl-2026-04-13`) | `Wild` | 0.0005 | 1796955.38 | 688991.65 | `sports, nhl, games, hockey` | `2026-04-14T00:00:00Z` |
-| 6 | Wild vs. Blues (`nhl-min-stl-2026-04-13`) | `Blues` | 0.9995 | 1796955.38 | 688991.65 | `sports, nhl, games, hockey` | `2026-04-14T00:00:00Z` |
-| 7 | Will Mexico win the 2026 FIFA World Cup? (`will-mexico-win-the-2026-fifa-world-cup-529`) | `Yes` | 0.0115 | 1975619.35 | 227973.82 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 8 | Will Mexico win the 2026 FIFA World Cup? (`will-mexico-win-the-2026-fifa-world-cup-529`) | `No` | 0.9885 | 1975619.35 | 227973.82 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 9 | Will South Korea win the 2026 FIFA World Cup? (`will-south-korea-win-the-2026-fifa-world-cup-485`) | `Yes` | 0.0045 | 732127.35 | 2860896.22 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 10 | Will South Korea win the 2026 FIFA World Cup? (`will-south-korea-win-the-2026-fifa-world-cup-485`) | `No` | 0.9955 | 732127.35 | 2860896.22 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 11 | Will New Zealand win the 2026 FIFA World Cup? (`will-new-zealand-win-the-2026-fifa-world-cup-635`) | `Yes` | 0.0015 | 625140.70 | 3269525.81 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 12 | Will New Zealand win the 2026 FIFA World Cup? (`will-new-zealand-win-the-2026-fifa-world-cup-635`) | `No` | 0.9985 | 625140.70 | 3269525.81 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 13 | Will Paris Saint-Germain FC win on 2026-04-14? (`ucl-liv1-psg1-2026-04-14-psg1`) | `Yes` | 0.3550 | 823581.77 | 2109695.89 | `sports, games, soccer, ucl` | `2026-04-14T19:00:00Z` |
-| 14 | Will Paris Saint-Germain FC win on 2026-04-14? (`ucl-liv1-psg1-2026-04-14-psg1`) | `No` | 0.6450 | 823581.77 | 2109695.89 | `sports, games, soccer, ucl` | `2026-04-14T19:00:00Z` |
-| 15 | Will France win the 2026 FIFA World Cup? (`will-france-win-the-2026-fifa-world-cup-924`) | `Yes` | 0.1655 | 935327.47 | 946237.43 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 16 | Will France win the 2026 FIFA World Cup? (`will-france-win-the-2026-fifa-world-cup-924`) | `No` | 0.8345 | 935327.47 | 946237.43 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 17 | Will Turkiye win the 2026 FIFA World Cup? (`will-turkiye-win-the-2026-fifa-world-cup`) | `Yes` | 0.0075 | 713622.96 | 1854954.53 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 18 | Will Turkiye win the 2026 FIFA World Cup? (`will-turkiye-win-the-2026-fifa-world-cup`) | `No` | 0.9925 | 713622.96 | 1854954.53 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 19 | Avalanche vs. Oilers (`nhl-col-edm-2026-04-13`) | `Avalanche` | 0.9995 | 1009673.81 | 1059013.76 | `sports, nhl, games, hockey` | `2026-04-14T01:30:00Z` |
-| 20 | Avalanche vs. Oilers (`nhl-col-edm-2026-04-13`) | `Oilers` | 0.0005 | 1009673.81 | 1059013.76 | `sports, nhl, games, hockey` | `2026-04-14T01:30:00Z` |
-| 21 | Will FC Barcelona win on 2026-04-14? (`ucl-atm1-fcb1-2026-04-14-fcb1`) | `Yes` | 0.5450 | 639869.70 | 1867934.42 | `sports, games, soccer, ucl` | `2026-04-14T19:00:00Z` |
-| 22 | Will FC Barcelona win on 2026-04-14? (`ucl-atm1-fcb1-2026-04-14-fcb1`) | `No` | 0.4550 | 639869.70 | 1867934.42 | `sports, games, soccer, ucl` | `2026-04-14T19:00:00Z` |
-| 23 | Will Liverpool FC win on 2026-04-14? (`ucl-liv1-psg1-2026-04-14-liv1`) | `Yes` | 0.4150 | 525403.26 | 2617078.28 | `sports, games, soccer, ucl` | `2026-04-14T19:00:00Z` |
-| 24 | Will Liverpool FC win on 2026-04-14? (`ucl-liv1-psg1-2026-04-14-liv1`) | `No` | 0.5850 | 525403.26 | 2617078.28 | `sports, games, soccer, ucl` | `2026-04-14T19:00:00Z` |
-| 25 | Stars vs. Maple Leafs (`nhl-dal-tor-2026-04-13`) | `Stars` | 0.9995 | 873633.73 | 718643.01 | `sports, nhl, games, hockey` | `2026-04-13T23:30:00Z` |
-| 26 | Stars vs. Maple Leafs (`nhl-dal-tor-2026-04-13`) | `Maple Leafs` | 0.0005 | 873633.73 | 718643.01 | `sports, nhl, games, hockey` | `2026-04-13T23:30:00Z` |
-| 27 | Will Senegal win the 2026 FIFA World Cup? (`will-senegal-win-the-2026-fifa-world-cup`) | `Yes` | 0.0065 | 579567.83 | 1219589.25 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 28 | Will Senegal win the 2026 FIFA World Cup? (`will-senegal-win-the-2026-fifa-world-cup`) | `No` | 0.9935 | 579567.83 | 1219589.25 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 29 | Will Oliver Bearman be the 2026 F1 Drivers' Champion? (`will-oliver-bearman-be-the-2026-f1-drivers-champion`) | `Yes` | 0.0055 | 764052.23 | 717565.19 | `sports, formula1, f1` | `2026-12-06T00:00:00Z` |
-| 30 | Will Oliver Bearman be the 2026 F1 Drivers' Champion? (`will-oliver-bearman-be-the-2026-f1-drivers-champion`) | `No` | 0.9945 | 764052.23 | 717565.19 | `sports, formula1, f1` | `2026-12-06T00:00:00Z` |
-| 31 | Will Algeria win the 2026 FIFA World Cup? (`will-algeria-win-the-2026-fifa-world-cup`) | `Yes` | 0.0025 | 393704.33 | 2963587.78 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 32 | Will Algeria win the 2026 FIFA World Cup? (`will-algeria-win-the-2026-fifa-world-cup`) | `No` | 0.9975 | 393704.33 | 2963587.78 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 33 | Will USA win the 2026 FIFA World Cup? (`will-usa-win-the-2026-fifa-world-cup-467`) | `Yes` | 0.0135 | 474250.36 | 1694315.17 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 34 | Will USA win the 2026 FIFA World Cup? (`will-usa-win-the-2026-fifa-world-cup-467`) | `No` | 0.9865 | 474250.36 | 1694315.17 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 35 | Will Argentina win the 2026 FIFA World Cup? (`will-argentina-win-the-2026-fifa-world-cup-245`) | `Yes` | 0.0870 | 492700.34 | 787172.13 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 36 | Will Argentina win the 2026 FIFA World Cup? (`will-argentina-win-the-2026-fifa-world-cup-245`) | `No` | 0.9130 | 492700.34 | 787172.13 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 37 | Will Ivory Coast win the 2026 FIFA World Cup? (`will-ivory-coast-win-the-2026-fifa-world-cup`) | `Yes` | 0.0045 | 288151.80 | 3277700.21 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 38 | Will Ivory Coast win the 2026 FIFA World Cup? (`will-ivory-coast-win-the-2026-fifa-world-cup`) | `No` | 0.9955 | 288151.80 | 3277700.21 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 39 | Will South Africa win the 2026 FIFA World Cup? (`will-south-africa-win-the-2026-fifa-world-cup`) | `Yes` | 0.0025 | 283721.35 | 3138449.02 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 40 | Will South Africa win the 2026 FIFA World Cup? (`will-south-africa-win-the-2026-fifa-world-cup`) | `No` | 0.9975 | 283721.35 | 3138449.02 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 41 | Will Bosnia-Herzegovina win the 2026 FIFA World Cup? (`will-bosnia-herzegovina-win-the-2026-fifa-world-cup`) | `Yes` | 0.0035 | 256093.24 | 4012737.59 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 42 | Will Bosnia-Herzegovina win the 2026 FIFA World Cup? (`will-bosnia-herzegovina-win-the-2026-fifa-world-cup`) | `No` | 0.9965 | 256093.24 | 4012737.59 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 43 | Will Netherlands win the 2026 FIFA World Cup? (`will-netherlands-win-the-2026-fifa-world-cup-739`) | `Yes` | 0.0325 | 545197.37 | 463686.34 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 44 | Will Netherlands win the 2026 FIFA World Cup? (`will-netherlands-win-the-2026-fifa-world-cup-739`) | `No` | 0.9675 | 545197.37 | 463686.34 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 45 | Red Wings vs. Lightning (`nhl-det-tb-2026-04-13`) | `Red Wings` | 0.0005 | 906462.58 | 184504.28 | `sports, nhl, games, hockey` | `2026-04-13T23:00:00Z` |
-| 46 | Red Wings vs. Lightning (`nhl-det-tb-2026-04-13`) | `Lightning` | 0.9995 | 906462.58 | 184504.28 | `sports, nhl, games, hockey` | `2026-04-13T23:00:00Z` |
-| 47 | Will Spain win the 2026 FIFA World Cup? (`will-spain-win-the-2026-fifa-world-cup-963`) | `Yes` | 0.1745 | 423639.26 | 830767.49 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 48 | Will Spain win the 2026 FIFA World Cup? (`will-spain-win-the-2026-fifa-world-cup-963`) | `No` | 0.8255 | 423639.26 | 830767.49 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 49 | Will Canada win the 2026 FIFA World Cup? (`will-canada-win-the-2026-fifa-world-cup-755`) | `Yes` | 0.0055 | 277851.57 | 2440899.82 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 50 | Will Canada win the 2026 FIFA World Cup? (`will-canada-win-the-2026-fifa-world-cup-755`) | `No` | 0.9945 | 277851.57 | 2440899.82 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 51 | Will Paraguay win the 2026 FIFA World Cup? (`will-paraguay-win-the-2026-fifa-world-cup-967`) | `Yes` | 0.0045 | 263940.49 | 2791591.61 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 52 | Will Paraguay win the 2026 FIFA World Cup? (`will-paraguay-win-the-2026-fifa-world-cup-967`) | `No` | 0.9955 | 263940.49 | 2791591.61 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 53 | Will Ecuador win the 2026 FIFA World Cup? (`will-ecuador-win-the-2026-fifa-world-cup-986`) | `Yes` | 0.0075 | 320205.88 | 1493987.47 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 54 | Will Ecuador win the 2026 FIFA World Cup? (`will-ecuador-win-the-2026-fifa-world-cup-986`) | `No` | 0.9925 | 320205.88 | 1493987.47 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 55 | Will Morocco win the 2026 FIFA World Cup? (`will-morocco-win-the-2026-fifa-world-cup-464`) | `Yes` | 0.0155 | 487766.48 | 455478.94 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 56 | Will Morocco win the 2026 FIFA World Cup? (`will-morocco-win-the-2026-fifa-world-cup-464`) | `No` | 0.9845 | 487766.48 | 455478.94 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 57 | Will Austria win the 2026 FIFA World Cup? (`will-austria-win-the-2026-fifa-world-cup`) | `Yes` | 0.0055 | 268272.14 | 2357290.33 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 58 | Will Austria win the 2026 FIFA World Cup? (`will-austria-win-the-2026-fifa-world-cup`) | `No` | 0.9945 | 268272.14 | 2357290.33 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 59 | Will Portugal win the 2026 FIFA World Cup? (`will-portugal-win-the-2026-fifa-world-cup-912`) | `Yes` | 0.0690 | 601791.44 | 242851.98 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 60 | Will Portugal win the 2026 FIFA World Cup? (`will-portugal-win-the-2026-fifa-world-cup-912`) | `No` | 0.9310 | 601791.44 | 242851.98 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 1 | Will Curaçao win the 2026 FIFA World Cup? (`will-curaao-win-the-2026-fifa-world-cup`) | `Yes` | 0.0015 | 1930045.05 | 4071148.75 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 2 | Will Curaçao win the 2026 FIFA World Cup? (`will-curaao-win-the-2026-fifa-world-cup`) | `No` | 0.9985 | 1930045.05 | 4071148.75 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 3 | Trail Blazers vs. Suns (`nba-por-phx-2026-04-14`) | `Trail Blazers` | 0.4150 | 5797783.21 | 150967.82 | `sports, nba, games, basketball` | `2026-04-15T02:00:00Z` |
+| 4 | Trail Blazers vs. Suns (`nba-por-phx-2026-04-14`) | `Suns` | 0.5850 | 5797783.21 | 150967.82 | `sports, nba, games, basketball` | `2026-04-15T02:00:00Z` |
+| 5 | Will Cape Verde win the 2026 FIFA World Cup? (`will-cape-verde-win-the-2026-fifa-world-cup`) | `Yes` | 0.0015 | 1109369.97 | 4235199.97 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 6 | Will Cape Verde win the 2026 FIFA World Cup? (`will-cape-verde-win-the-2026-fifa-world-cup`) | `No` | 0.9985 | 1109369.97 | 4235199.97 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 7 | Will the Miami Heat win the 2026 NBA Finals? (`will-the-miami-heat-win-the-2026-nba-finals`) | `Yes` | 0.0005 | 1877636.16 | 1034693.58 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 8 | Will the Miami Heat win the 2026 NBA Finals? (`will-the-miami-heat-win-the-2026-nba-finals`) | `No` | 0.9995 | 1877636.16 | 1034693.58 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 9 | Penguins vs. Blues (`nhl-pit-stl-2026-04-14`) | `Penguins` | 0.0005 | 1584586.71 | 896094.26 | `sports, nhl, games, hockey` | `2026-04-15T01:30:00Z` |
+| 10 | Penguins vs. Blues (`nhl-pit-stl-2026-04-14`) | `Blues` | 0.9995 | 1584586.71 | 896094.26 | `sports, nhl, games, hockey` | `2026-04-15T01:30:00Z` |
+| 11 | Will USA win the 2026 FIFA World Cup? (`will-usa-win-the-2026-fifa-world-cup-467`) | `Yes` | 0.0135 | 637332.16 | 2619480.39 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 12 | Will USA win the 2026 FIFA World Cup? (`will-usa-win-the-2026-fifa-world-cup-467`) | `No` | 0.9865 | 637332.16 | 2619480.39 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 13 | Ducks vs. Wild (`nhl-ana-min-2026-04-14`) | `Ducks` | 0.0005 | 1217293.01 | 500264.38 | `sports, nhl, games, hockey` | `2026-04-15T00:00:00Z` |
+| 14 | Ducks vs. Wild (`nhl-ana-min-2026-04-14`) | `Wild` | 0.9995 | 1217293.01 | 500264.38 | `sports, nhl, games, hockey` | `2026-04-15T00:00:00Z` |
+| 15 | Will the Golden State Warriors win the 2026 NBA Finals? (`will-the-golden-state-warriors-win-the-2026-nba-finals`) | `Yes` | 0.0015 | 675638.65 | 879717.13 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 16 | Will the Golden State Warriors win the 2026 NBA Finals? (`will-the-golden-state-warriors-win-the-2026-nba-finals`) | `No` | 0.9985 | 675638.65 | 879717.13 | `sports, nba, nba-finals, basketball` | `2026-07-01T00:00:00Z` |
+| 17 | Jets vs. Utah (`nhl-wpg-utah-2026-04-14`) | `Jets` | 0.0005 | 922325.20 | 342233.16 | `sports, nhl, games, hockey` | `2026-04-15T01:00:00Z` |
+| 18 | Jets vs. Utah (`nhl-wpg-utah-2026-04-14`) | `Utah` | 0.9995 | 922325.20 | 342233.16 | `sports, nhl, games, hockey` | `2026-04-15T01:00:00Z` |
+| 19 | Will New Zealand win the 2026 FIFA World Cup? (`will-new-zealand-win-the-2026-fifa-world-cup-635`) | `Yes` | 0.0015 | 314419.57 | 4188398.74 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 20 | Will New Zealand win the 2026 FIFA World Cup? (`will-new-zealand-win-the-2026-fifa-world-cup-635`) | `No` | 0.9985 | 314419.57 | 4188398.74 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 21 | Will Mexico win the 2026 FIFA World Cup? (`will-mexico-win-the-2026-fifa-world-cup-529`) | `Yes` | 0.0115 | 459457.94 | 1423446.40 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 22 | Will Mexico win the 2026 FIFA World Cup? (`will-mexico-win-the-2026-fifa-world-cup-529`) | `No` | 0.9885 | 459457.94 | 1423446.40 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 23 | Will Belgium win the 2026 FIFA World Cup? (`will-belgium-win-the-2026-fifa-world-cup-358`) | `Yes` | 0.0175 | 450505.14 | 1391835.23 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 24 | Will Belgium win the 2026 FIFA World Cup? (`will-belgium-win-the-2026-fifa-world-cup-358`) | `No` | 0.9825 | 450505.14 | 1391835.23 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 25 | Will Ivory Coast win the 2026 FIFA World Cup? (`will-ivory-coast-win-the-2026-fifa-world-cup`) | `Yes` | 0.0045 | 309318.06 | 3810509.30 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 26 | Will Ivory Coast win the 2026 FIFA World Cup? (`will-ivory-coast-win-the-2026-fifa-world-cup`) | `No` | 0.9955 | 309318.06 | 3810509.30 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 27 | Will Norway win the 2026 FIFA World Cup? (`will-norway-win-the-2026-fifa-world-cup-893`) | `Yes` | 0.0215 | 382829.84 | 1647059.40 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 28 | Will Norway win the 2026 FIFA World Cup? (`will-norway-win-the-2026-fifa-world-cup-893`) | `No` | 0.9785 | 382829.84 | 1647059.40 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 29 | Will Paraguay win the 2026 FIFA World Cup? (`will-paraguay-win-the-2026-fifa-world-cup-967`) | `Yes` | 0.0045 | 284102.14 | 3328464.14 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 30 | Will Paraguay win the 2026 FIFA World Cup? (`will-paraguay-win-the-2026-fifa-world-cup-967`) | `No` | 0.9955 | 284102.14 | 3328464.14 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 31 | Will Spain win the 2026 FIFA World Cup? (`will-spain-win-the-2026-fifa-world-cup-963`) | `Yes` | 0.1725 | 369524.66 | 1515942.13 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 32 | Will Spain win the 2026 FIFA World Cup? (`will-spain-win-the-2026-fifa-world-cup-963`) | `No` | 0.8275 | 369524.66 | 1515942.13 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 33 | Will South Korea win the 2026 FIFA World Cup? (`will-south-korea-win-the-2026-fifa-world-cup-485`) | `Yes` | 0.0045 | 267404.32 | 3443834.21 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 34 | Will South Korea win the 2026 FIFA World Cup? (`will-south-korea-win-the-2026-fifa-world-cup-485`) | `No` | 0.9955 | 267404.32 | 3443834.21 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 35 | Will Brazil win the 2026 FIFA World Cup? (`will-brazil-win-the-2026-fifa-world-cup-183`) | `Yes` | 0.0850 | 354782.15 | 1413147.29 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 36 | Will Brazil win the 2026 FIFA World Cup? (`will-brazil-win-the-2026-fifa-world-cup-183`) | `No` | 0.9150 | 354782.15 | 1413147.29 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 37 | Will Egypt win the 2026 FIFA World Cup? (`will-egypt-win-the-2026-fifa-world-cup`) | `Yes` | 0.0035 | 253184.96 | 3361778.62 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 38 | Will Egypt win the 2026 FIFA World Cup? (`will-egypt-win-the-2026-fifa-world-cup`) | `No` | 0.9965 | 253184.96 | 3361778.62 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 39 | Will Canada win the 2026 FIFA World Cup? (`will-canada-win-the-2026-fifa-world-cup-755`) | `Yes` | 0.0055 | 258872.04 | 3097930.09 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 40 | Will Canada win the 2026 FIFA World Cup? (`will-canada-win-the-2026-fifa-world-cup-755`) | `No` | 0.9945 | 258872.04 | 3097930.09 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 41 | Will Qatar win the 2026 FIFA World Cup? (`will-qatar-win-the-2026-fifa-world-cup`) | `Yes` | 0.0015 | 220715.29 | 4742972.45 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 42 | Will Qatar win the 2026 FIFA World Cup? (`will-qatar-win-the-2026-fifa-world-cup`) | `No` | 0.9985 | 220715.29 | 4742972.45 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 43 | Will Japan win the 2026 FIFA World Cup? (`will-japan-win-the-2026-fifa-world-cup-112`) | `Yes` | 0.0185 | 333009.61 | 1491018.31 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 44 | Will Japan win the 2026 FIFA World Cup? (`will-japan-win-the-2026-fifa-world-cup-112`) | `No` | 0.9815 | 333009.61 | 1491018.31 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 45 | Will Algeria win the 2026 FIFA World Cup? (`will-algeria-win-the-2026-fifa-world-cup`) | `Yes` | 0.0025 | 226236.67 | 4316929.06 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 46 | Will Algeria win the 2026 FIFA World Cup? (`will-algeria-win-the-2026-fifa-world-cup`) | `No` | 0.9975 | 226236.67 | 4316929.06 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 47 | Will Atletico Madrid win the 2025–26 Champions League? (`will-atletico-madrid-win-the-202526-champions-league`) | `Yes` | 0.1030 | 673995.05 | 218791.38 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
+| 48 | Will Atletico Madrid win the 2025–26 Champions League? (`will-atletico-madrid-win-the-202526-champions-league`) | `No` | 0.8970 | 673995.05 | 218791.38 | `soccer, champions-league, sports, ucl` | `2026-05-31T00:00:00Z` |
+| 49 | Avalanche vs. Flames (`nhl-col-cal-2026-04-14`) | `Avalanche` | 0.9995 | 659236.71 | 306540.56 | `sports, nhl, games, hockey` | `2026-04-15T01:00:00Z` |
+| 50 | Avalanche vs. Flames (`nhl-col-cal-2026-04-14`) | `Flames` | 0.0005 | 659236.71 | 306540.56 | `sports, nhl, games, hockey` | `2026-04-15T01:00:00Z` |
+| 51 | Will Austria win the 2026 FIFA World Cup? (`will-austria-win-the-2026-fifa-world-cup`) | `Yes` | 0.0055 | 235306.45 | 2918804.28 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 52 | Will Austria win the 2026 FIFA World Cup? (`will-austria-win-the-2026-fifa-world-cup`) | `No` | 0.9945 | 235306.45 | 2918804.28 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 53 | Will Cezchia win the 2026 FIFA World Cup? (`will-cezchia-win-the-2026-fifa-world-cup`) | `Yes` | 0.0035 | 191518.71 | 4653228.20 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 54 | Will Cezchia win the 2026 FIFA World Cup? (`will-cezchia-win-the-2026-fifa-world-cup`) | `No` | 0.9965 | 191518.71 | 4653228.20 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 55 | Will Tunisia win the 2026 FIFA World Cup? (`will-tunisia-win-the-2026-fifa-world-cup-165`) | `Yes` | 0.0025 | 198177.94 | 4184974.81 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 56 | Will Tunisia win the 2026 FIFA World Cup? (`will-tunisia-win-the-2026-fifa-world-cup-165`) | `No` | 0.9975 | 198177.94 | 4184974.81 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 57 | Will Jordan win the 2026 FIFA World Cup? (`will-jordan-win-the-2026-fifa-world-cup-233`) | `Yes` | 0.0015 | 187786.91 | 4624650.90 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 58 | Will Jordan win the 2026 FIFA World Cup? (`will-jordan-win-the-2026-fifa-world-cup-233`) | `No` | 0.9985 | 187786.91 | 4624650.90 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 59 | Will South Africa win the 2026 FIFA World Cup? (`will-south-africa-win-the-2026-fifa-world-cup`) | `Yes` | 0.0025 | 198941.10 | 3737672.80 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 60 | Will South Africa win the 2026 FIFA World Cup? (`will-south-africa-win-the-2026-fifa-world-cup`) | `No` | 0.9975 | 198941.10 | 3737672.80 | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
