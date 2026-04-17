@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-16",
-  "generated_at_utc": "2026-04-16T04:55:05.480497+00:00",
+  "date": "2026-04-17",
+  "generated_at_utc": "2026-04-17T04:52:59.935065+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -16,11 +16,11 @@
       "question": "Will Manchester City win the 2025\u201326 English Premier League?",
       "outcome": "No",
       "price": 0.595,
-      "fair": 0.683571,
-      "edge": 0.088571,
-      "z": -0.7293,
-      "liquidity": 836024.0978,
-      "volume24h": 31821.420313,
+      "fair": 0.646429,
+      "edge": 0.051429,
+      "z": -0.5263,
+      "liquidity": 784648.7268,
+      "volume24h": 61295.455027,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -34,55 +34,17 @@
       "question": "Will Arsenal win the 2025\u201326 English Premier League?",
       "outcome": "Yes",
       "price": 0.595,
-      "fair": 0.682857,
-      "edge": 0.087857,
-      "z": -0.7267,
-      "liquidity": 581847.0596,
-      "volume24h": 34252.113198,
+      "fair": 0.645714,
+      "edge": 0.050714,
+      "z": -0.5244,
+      "liquidity": 530973.0905,
+      "volume24h": 31322.96838,
       "tag_slugs": [
         "sports",
         "soccer",
         "epl"
       ],
       "end_date": "2026-05-27T00:00:00Z"
-    },
-    {
-      "token_id": "17522237181479319953129418683394157683167669858670412329571078616243234898741",
-      "market_slug": "will-psg-win-the-202526-champions-league",
-      "question": "Will PSG win the 2025\u201326 Champions League?",
-      "outcome": "No",
-      "price": 0.745,
-      "fair": 0.778571,
-      "edge": 0.033571,
-      "z": -1.3454,
-      "liquidity": 267053.6184,
-      "volume24h": 219313.488133,
-      "tag_slugs": [
-        "soccer",
-        "champions-league",
-        "sports",
-        "ucl"
-      ],
-      "end_date": "2026-05-31T00:00:00Z"
-    },
-    {
-      "token_id": "46985784934245469874674051973070583024711389039998687745451745904831527332283",
-      "market_slug": "will-bayern-munich-win-the-202526-champions-league",
-      "question": "Will Bayern Munich win the 2025\u201326 Champions League?",
-      "outcome": "No",
-      "price": 0.655,
-      "fair": 0.686429,
-      "edge": 0.031429,
-      "z": -1.6102,
-      "liquidity": 317838.9244,
-      "volume24h": 893440.229703,
-      "tag_slugs": [
-        "soccer",
-        "champions-league",
-        "sports",
-        "ucl"
-      ],
-      "end_date": "2026-05-31T00:00:00Z"
     }
   ]
 }
