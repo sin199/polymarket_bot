@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-17",
-  "generated_at_utc": "2026-04-17T04:52:59.935065+00:00",
+  "date": "2026-04-18",
+  "generated_at_utc": "2026-04-18T04:36:28.653320+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,42 +9,5 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": [
-    {
-      "token_id": "35557505468942422215419202181286909041351037263532118361009530538680475882313",
-      "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
-      "question": "Will Manchester City win the 2025\u201326 English Premier League?",
-      "outcome": "No",
-      "price": 0.595,
-      "fair": 0.646429,
-      "edge": 0.051429,
-      "z": -0.5263,
-      "liquidity": 784648.7268,
-      "volume24h": 61295.455027,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "epl"
-      ],
-      "end_date": "2026-05-27T00:00:00Z"
-    },
-    {
-      "token_id": "71634047218945647363395171891674404459556716906851450020664198669471161667814",
-      "market_slug": "will-arsenal-win-the-202526-english-premier-league",
-      "question": "Will Arsenal win the 2025\u201326 English Premier League?",
-      "outcome": "Yes",
-      "price": 0.595,
-      "fair": 0.645714,
-      "edge": 0.050714,
-      "z": -0.5244,
-      "liquidity": 530973.0905,
-      "volume24h": 31322.96838,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "epl"
-      ],
-      "end_date": "2026-05-27T00:00:00Z"
-    }
-  ]
+  "signals": []
 }
