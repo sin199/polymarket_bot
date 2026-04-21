@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-20",
-  "generated_at_utc": "2026-04-20T05:17:50.208213+00:00",
+  "date": "2026-04-21",
+  "generated_at_utc": "2026-04-21T04:52:11.053390+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -16,11 +16,11 @@
       "question": "Will Arsenal win the 2025\u201326 English Premier League?",
       "outcome": "Yes",
       "price": 0.425,
-      "fair": 0.572857,
-      "edge": 0.147857,
-      "z": -2.2639,
-      "liquidity": 441410.6947,
-      "volume24h": 382155.69944,
+      "fair": 0.547143,
+      "edge": 0.122143,
+      "z": -1.4635,
+      "liquidity": 530154.1012,
+      "volume24h": 79838.278184,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -34,11 +34,11 @@
       "question": "Will Manchester City win the 2025\u201326 English Premier League?",
       "outcome": "No",
       "price": 0.425,
-      "fair": 0.570714,
-      "edge": 0.145714,
-      "z": -2.261,
-      "liquidity": 354201.3084,
-      "volume24h": 264151.933784,
+      "fair": 0.545,
+      "edge": 0.12,
+      "z": -1.4633,
+      "liquidity": 698763.4257,
+      "volume24h": 121591.118503,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -51,38 +51,18 @@
       "market_slug": "will-the-detroit-pistons-win-the-nba-eastern-conference-finals",
       "question": "Will the Detroit Pistons win the NBA Eastern Conference Finals?",
       "outcome": "Yes",
-      "price": 0.13,
-      "fair": 0.19,
-      "edge": 0.06,
-      "z": -2.2283,
-      "liquidity": 211980.1812,
-      "volume24h": 10009.288231,
+      "price": 0.15,
+      "fair": 0.182143,
+      "edge": 0.032143,
+      "z": -1.0822,
+      "liquidity": 199765.969,
+      "volume24h": 13772.147217,
       "tag_slugs": [
         "sports",
         "nba",
         "hide-from-new"
       ],
       "end_date": "2026-06-13T00:00:00Z"
-    },
-    {
-      "token_id": "44914465637297319816681463234953032477919413063019359633128421605039733545953",
-      "market_slug": "will-the-oklahoma-city-thunder-win-the-2026-nba-finals",
-      "question": "Will the Oklahoma City Thunder win the 2026 NBA Finals?",
-      "outcome": "No",
-      "price": 0.515,
-      "fair": 0.552143,
-      "edge": 0.037143,
-      "z": -1.5736,
-      "liquidity": 240622.1038,
-      "volume24h": 162448.007542,
-      "tag_slugs": [
-        "sports",
-        "nba",
-        "nba-finals",
-        "basketball",
-        "nba-champion"
-      ],
-      "end_date": "2026-07-01T00:00:00Z"
     }
   ]
 }
