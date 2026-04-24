@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-23",
-  "generated_at_utc": "2026-04-23T04:54:30.532705+00:00",
+  "date": "2026-04-24",
+  "generated_at_utc": "2026-04-24T05:12:59.578572+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -15,12 +15,12 @@
       "market_slug": "will-arsenal-win-the-202526-english-premier-league",
       "question": "Will Arsenal win the 2025\u201326 English Premier League?",
       "outcome": "Yes",
-      "price": 0.425,
-      "fair": 0.497857,
-      "edge": 0.072857,
-      "z": -0.8018,
-      "liquidity": 328814.7988,
-      "volume24h": 359629.848493,
+      "price": 0.435,
+      "fair": 0.475,
+      "edge": 0.04,
+      "z": -0.4875,
+      "liquidity": 209183.2817,
+      "volume24h": 54187.094569,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -33,38 +33,18 @@
       "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
       "question": "Will Manchester City win the 2025\u201326 English Premier League?",
       "outcome": "No",
-      "price": 0.425,
-      "fair": 0.496429,
-      "edge": 0.071429,
-      "z": -0.8016,
-      "liquidity": 423187.5138,
-      "volume24h": 158509.971365,
+      "price": 0.435,
+      "fair": 0.473571,
+      "edge": 0.038571,
+      "z": -0.4844,
+      "liquidity": 351514.9195,
+      "volume24h": 49559.65458,
       "tag_slugs": [
         "sports",
         "soccer",
         "epl"
       ],
       "end_date": "2026-05-27T00:00:00Z"
-    },
-    {
-      "token_id": "44914465637297319816681463234953032477919413063019359633128421605039733545953",
-      "market_slug": "will-the-oklahoma-city-thunder-win-the-2026-nba-finals",
-      "question": "Will the Oklahoma City Thunder win the 2026 NBA Finals?",
-      "outcome": "No",
-      "price": 0.485,
-      "fair": 0.520714,
-      "edge": 0.035714,
-      "z": -1.3882,
-      "liquidity": 300485.212,
-      "volume24h": 166090.292487,
-      "tag_slugs": [
-        "sports",
-        "nba",
-        "nba-finals",
-        "basketball",
-        "nba-champion"
-      ],
-      "end_date": "2026-07-01T00:00:00Z"
     }
   ]
 }
