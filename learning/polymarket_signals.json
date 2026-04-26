@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-25",
-  "generated_at_utc": "2026-04-25T04:40:13.268506+00:00",
+  "date": "2026-04-26",
+  "generated_at_utc": "2026-04-26T05:16:14.007928+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,5 +9,44 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": []
+  "signals": [
+    {
+      "token_id": "78140458432174397862436707256368409182467606418188760097873260862383336868084",
+      "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
+      "question": "Will Manchester City win the 2025\u201326 English Premier League?",
+      "outcome": "Yes",
+      "price": 0.5,
+      "fair": 0.561429,
+      "edge": 0.061429,
+      "z": -2.2342,
+      "liquidity": 94007.5384,
+      "volume24h": 38423.13731,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "epl"
+      ],
+      "end_date": "2026-05-27T00:00:00Z"
+    },
+    {
+      "token_id": "56814725870179920615881424393027028330166672775619196396436430486653645555698",
+      "market_slug": "will-the-denver-nuggets-win-the-2026-nba-finals",
+      "question": "Will the Denver Nuggets win the 2026 NBA Finals?",
+      "outcome": "Yes",
+      "price": 0.0315,
+      "fair": 0.070214,
+      "edge": 0.038714,
+      "z": -1.6681,
+      "liquidity": 331855.87397,
+      "volume24h": 337372.02539,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
+    }
+  ]
 }
