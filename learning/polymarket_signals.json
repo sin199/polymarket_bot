@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-28",
-  "generated_at_utc": "2026-04-28T05:35:36.160108+00:00",
+  "date": "2026-04-29",
+  "generated_at_utc": "2026-04-29T05:31:02.594357+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,16 +11,54 @@
   },
   "signals": [
     {
+      "token_id": "17522237181479319953129418683394157683167669858670412329571078616243234898741",
+      "market_slug": "will-psg-win-the-202526-champions-league",
+      "question": "Will PSG win the 2025\u201326 Champions League?",
+      "outcome": "No",
+      "price": 0.685,
+      "fair": 0.729286,
+      "edge": 0.044286,
+      "z": -2.2276,
+      "liquidity": 257226.977,
+      "volume24h": 336654.561402,
+      "tag_slugs": [
+        "soccer",
+        "champions-league",
+        "sports",
+        "ucl"
+      ],
+      "end_date": "2026-05-31T00:00:00Z"
+    },
+    {
+      "token_id": "99432401000770353406389174286851792153493338941614722624150072378970973371272",
+      "market_slug": "will-bayern-munich-win-the-202526-champions-league",
+      "question": "Will Bayern Munich win the 2025\u201326 Champions League?",
+      "outcome": "Yes",
+      "price": 0.315,
+      "fair": 0.353571,
+      "edge": 0.038571,
+      "z": -2.1757,
+      "liquidity": 168301.787,
+      "volume24h": 363769.844897,
+      "tag_slugs": [
+        "soccer",
+        "champions-league",
+        "sports",
+        "ucl"
+      ],
+      "end_date": "2026-05-31T00:00:00Z"
+    },
+    {
       "token_id": "78140458432174397862436707256368409182467606418188760097873260862383336868084",
       "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
       "question": "Will Manchester City win the 2025\u201326 English Premier League?",
       "outcome": "Yes",
       "price": 0.495,
-      "fair": 0.539286,
-      "edge": 0.044286,
-      "z": -1.1485,
-      "liquidity": 335843.24,
-      "volume24h": 36119.8437,
+      "fair": 0.527857,
+      "edge": 0.032857,
+      "z": -0.8632,
+      "liquidity": 103235.3583,
+      "volume24h": 47952.199404,
       "tag_slugs": [
         "sports",
         "soccer",
@@ -33,12 +71,12 @@
       "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
       "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
       "outcome": "No",
-      "price": 0.8375,
-      "fair": 0.868429,
-      "edge": 0.030929,
-      "z": -1.2846,
-      "liquidity": 335946.87029,
-      "volume24h": 285803.662013,
+      "price": 0.827,
+      "fair": 0.859286,
+      "edge": 0.032286,
+      "z": -1.2351,
+      "liquidity": 215204.67236,
+      "volume24h": 477278.180379,
       "tag_slugs": [
         "sports",
         "nba",
