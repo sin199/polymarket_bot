@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-04-30",
-  "generated_at_utc": "2026-04-30T05:35:08.529940+00:00",
+  "date": "2026-05-01",
+  "generated_at_utc": "2026-05-01T05:46:42.444869+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -15,12 +15,12 @@
       "market_slug": "nba-playoffs-who-will-win-series-lakers-vs-rockets",
       "question": "NBA Playoffs: Who Will Win Series? - Lakers vs. Rockets",
       "outcome": "Lakers",
-      "price": 0.7115,
-      "fair": 0.822429,
-      "edge": 0.110929,
-      "z": -0.7804,
-      "liquidity": 81893.97385,
-      "volume24h": 96441.663691,
+      "price": 0.7365,
+      "fair": 0.849786,
+      "edge": 0.113286,
+      "z": -1.2882,
+      "liquidity": 145175.66928,
+      "volume24h": 83944.843263,
       "tag_slugs": [
         "2026-nba-playoffs",
         "sports",
@@ -32,41 +32,44 @@
       "end_date": "2026-05-04T00:00:00Z"
     },
     {
-      "token_id": "99432401000770353406389174286851792153493338941614722624150072378970973371272",
-      "market_slug": "will-bayern-munich-win-the-202526-champions-league",
-      "question": "Will Bayern Munich win the 2025\u201326 Champions League?",
+      "token_id": "98951343420969493497594761179562691809954416596888138302255086663562042936451",
+      "market_slug": "will-the-boston-celtics-win-the-2026-nba-finals",
+      "question": "Will the Boston Celtics win the 2026 NBA Finals?",
       "outcome": "Yes",
-      "price": 0.315,
-      "fair": 0.347857,
-      "edge": 0.032857,
-      "z": -1.4356,
-      "liquidity": 273775.4546,
-      "volume24h": 50659.082288,
+      "price": 0.084,
+      "fair": 0.125,
+      "edge": 0.041,
+      "z": -1.852,
+      "liquidity": 204416.73224,
+      "volume24h": 160749.557687,
       "tag_slugs": [
-        "soccer",
-        "champions-league",
         "sports",
-        "ucl"
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion"
       ],
-      "end_date": "2026-05-31T00:00:00Z"
+      "end_date": "2026-07-01T00:00:00Z"
     },
     {
-      "token_id": "78140458432174397862436707256368409182467606418188760097873260862383336868084",
-      "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
-      "question": "Will Manchester City win the 2025\u201326 English Premier League?",
-      "outcome": "Yes",
-      "price": 0.485,
-      "fair": 0.515,
-      "edge": 0.03,
-      "z": -0.869,
-      "liquidity": 68969.6125,
-      "volume24h": 17191.149565,
+      "token_id": "44914465637297319816681463234953032477919413063019359633128421605039733545953",
+      "market_slug": "will-the-oklahoma-city-thunder-win-the-2026-nba-finals",
+      "question": "Will the Oklahoma City Thunder win the 2026 NBA Finals?",
+      "outcome": "No",
+      "price": 0.435,
+      "fair": 0.473571,
+      "edge": 0.038571,
+      "z": -2.1757,
+      "liquidity": 289332.3068,
+      "volume24h": 313495.454821,
       "tag_slugs": [
         "sports",
-        "soccer",
-        "epl"
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion"
       ],
-      "end_date": "2026-05-27T00:00:00Z"
+      "end_date": "2026-07-01T00:00:00Z"
     }
   ]
 }
