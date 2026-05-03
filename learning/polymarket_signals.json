@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-05-02",
-  "generated_at_utc": "2026-05-02T05:15:49.788983+00:00",
+  "date": "2026-05-03",
+  "generated_at_utc": "2026-05-03T05:35:09.460491+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,5 +9,69 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": []
+  "signals": [
+    {
+      "token_id": "44914465637297319816681463234953032477919413063019359633128421605039733545953",
+      "market_slug": "will-the-oklahoma-city-thunder-win-the-2026-nba-finals",
+      "question": "Will the Oklahoma City Thunder win the 2026 NBA Finals?",
+      "outcome": "No",
+      "price": 0.425,
+      "fair": 0.462143,
+      "edge": 0.037143,
+      "z": -1.4135,
+      "liquidity": 238677.1446,
+      "volume24h": 112291.068338,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
+    },
+    {
+      "token_id": "1770840559776249239623005379825945674336282130390798724203946923853499387834",
+      "market_slug": "will-the-new-york-knicks-win-the-2026-nba-finals",
+      "question": "Will the New York Knicks win the 2026 NBA Finals?",
+      "outcome": "No",
+      "price": 0.9215,
+      "fair": 0.955929,
+      "edge": 0.034429,
+      "z": -1.9023,
+      "liquidity": 215662.11437,
+      "volume24h": 230436.404817,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
+    },
+    {
+      "token_id": "12636035070565821048178968461063687179393834041535317885287743395873720755118",
+      "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
+      "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
+      "outcome": "No",
+      "price": 0.7885,
+      "fair": 0.820071,
+      "edge": 0.031571,
+      "z": -1.5365,
+      "liquidity": 217333.34735,
+      "volume24h": 130491.764853,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
+    }
+  ]
 }
