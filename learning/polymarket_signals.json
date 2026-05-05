@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-05-04",
-  "generated_at_utc": "2026-05-04T05:39:42.463168+00:00",
+  "date": "2026-05-05",
+  "generated_at_utc": "2026-05-05T05:19:42.804103+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,16 +11,37 @@
   },
   "signals": [
     {
-      "token_id": "17229559412398170618704225341353811929634795955092110836823940954753499964583",
-      "market_slug": "will-the-detroit-pistons-win-the-2026-nba-finals",
-      "question": "Will the Detroit Pistons win the 2026 NBA Finals?",
+      "token_id": "44914465637297319816681463234953032477919413063019359633128421605039733545953",
+      "market_slug": "will-the-oklahoma-city-thunder-win-the-2026-nba-finals",
+      "question": "Will the Oklahoma City Thunder win the 2026 NBA Finals?",
       "outcome": "No",
-      "price": 0.9375,
-      "fair": 0.974214,
-      "edge": 0.036714,
-      "z": -1.9759,
-      "liquidity": 341286.15206,
-      "volume24h": 1300846.118364,
+      "price": 0.395,
+      "fair": 0.442143,
+      "edge": 0.047143,
+      "z": -1.551,
+      "liquidity": 208827.4067,
+      "volume24h": 192768.80882,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
+    },
+    {
+      "token_id": "1770840559776249239623005379825945674336282130390798724203946923853499387834",
+      "market_slug": "will-the-new-york-knicks-win-the-2026-nba-finals",
+      "question": "Will the New York Knicks win the 2026 NBA Finals?",
+      "outcome": "No",
+      "price": 0.8965,
+      "fair": 0.938714,
+      "edge": 0.042214,
+      "z": -1.633,
+      "liquidity": 258066.13553,
+      "volume24h": 160153.015767,
       "tag_slugs": [
         "sports",
         "nba",
