@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-05-06",
-  "generated_at_utc": "2026-05-06T05:34:09.500014+00:00",
+  "date": "2026-05-07",
+  "generated_at_utc": "2026-05-07T05:36:27.020471+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,16 +11,16 @@
   },
   "signals": [
     {
-      "token_id": "40207448075213637709805668474726325753733020974923638056549809058860608450985",
-      "market_slug": "will-arsenal-win-the-202526-champions-league",
-      "question": "Will Arsenal win the 2025\u201326 Champions League?",
+      "token_id": "17522237181479319953129418683394157683167669858670412329571078616243234898741",
+      "market_slug": "will-psg-win-the-202526-champions-league",
+      "question": "Will PSG win the 2025\u201326 Champions League?",
       "outcome": "No",
-      "price": 0.585,
-      "fair": 0.685,
-      "edge": 0.1,
-      "z": -2.2361,
-      "liquidity": 315280.3878,
-      "volume24h": 422654.064451,
+      "price": 0.425,
+      "fair": 0.653571,
+      "edge": 0.228571,
+      "z": -2.2543,
+      "liquidity": 1321926.3814,
+      "volume24h": 376874.818233,
       "tag_slugs": [
         "soccer",
         "champions-league",
@@ -30,16 +30,54 @@
       "end_date": "2026-05-31T00:00:00Z"
     },
     {
+      "token_id": "40207448075213637709805668474726325753733020974923638056549809058860608450985",
+      "market_slug": "will-arsenal-win-the-202526-champions-league",
+      "question": "Will Arsenal win the 2025\u201326 Champions League?",
+      "outcome": "No",
+      "price": 0.575,
+      "fair": 0.665,
+      "edge": 0.09,
+      "z": -1.5435,
+      "liquidity": 1476362.7295,
+      "volume24h": 238348.623515,
+      "tag_slugs": [
+        "soccer",
+        "champions-league",
+        "sports",
+        "ucl"
+      ],
+      "end_date": "2026-05-31T00:00:00Z"
+    },
+    {
+      "token_id": "50692628443801018513325614545746863026982626993302787461752145605052144027838",
+      "market_slug": "will-the-philadelphia-76ers-win-the-nba-eastern-conference-finals",
+      "question": "Will the Philadelphia 76ers win the NBA Eastern Conference Finals?",
+      "outcome": "Yes",
+      "price": 0.033,
+      "fair": 0.083929,
+      "edge": 0.050929,
+      "z": -1.1216,
+      "liquidity": 62717.09307,
+      "volume24h": 23799.19906,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "hide-from-new",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-06-13T00:00:00Z"
+    },
+    {
       "token_id": "44914465637297319816681463234953032477919413063019359633128421605039733545953",
       "market_slug": "will-the-oklahoma-city-thunder-win-the-2026-nba-finals",
       "question": "Will the Oklahoma City Thunder win the 2026 NBA Finals?",
       "outcome": "No",
-      "price": 0.385,
-      "fair": 0.427857,
-      "edge": 0.042857,
-      "z": -1.41,
-      "liquidity": 120815.8951,
-      "volume24h": 137776.191223,
+      "price": 0.375,
+      "fair": 0.413571,
+      "edge": 0.038571,
+      "z": -1.3802,
+      "liquidity": 214278.7134,
+      "volume24h": 86809.048873,
       "tag_slugs": [
         "sports",
         "nba",
@@ -51,25 +89,24 @@
       "end_date": "2026-07-01T00:00:00Z"
     },
     {
-      "token_id": "102227184035967850089766981958743064457339118173548431660886438726896222843254",
-      "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
-      "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
+      "token_id": "52393600221905688380980180540161090876971894580569515967716227210336633318551",
+      "market_slug": "will-the-minnesota-wild-win-the-2026-nhl-stanley-cup",
+      "question": "Will the Minnesota Wild win the 2026 NHL Stanley Cup?",
       "outcome": "Yes",
-      "price": 0.1525,
-      "fair": 0.183286,
-      "edge": 0.030786,
-      "z": -1.2463,
-      "liquidity": 221843.45222,
-      "volume24h": 105652.861074,
+      "price": 0.0255,
+      "fair": 0.0635,
+      "edge": 0.038,
+      "z": -1.2461,
+      "liquidity": 62955.77514,
+      "volume24h": 58193.502453,
       "tag_slugs": [
         "sports",
-        "nba",
-        "nba-finals",
-        "basketball",
-        "nba-champion",
-        "2026-nba-playoffs"
+        "hockey",
+        "nhl",
+        "stanley-cup",
+        "2026-nhl-playoffs"
       ],
-      "end_date": "2026-07-01T00:00:00Z"
+      "end_date": "2026-06-30T00:00:00Z"
     }
   ]
 }
