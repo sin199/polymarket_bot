@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-05-07",
-  "generated_at_utc": "2026-05-07T05:36:27.020471+00:00",
+  "date": "2026-05-08",
+  "generated_at_utc": "2026-05-08T04:56:32.584426+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -16,11 +16,11 @@
       "question": "Will PSG win the 2025\u201326 Champions League?",
       "outcome": "No",
       "price": 0.425,
-      "fair": 0.653571,
-      "edge": 0.228571,
-      "z": -2.2543,
-      "liquidity": 1321926.3814,
-      "volume24h": 376874.818233,
+      "fair": 0.615,
+      "edge": 0.19,
+      "z": -1.4587,
+      "liquidity": 1778258.4255,
+      "volume24h": 313729.359472,
       "tag_slugs": [
         "soccer",
         "champions-league",
@@ -30,16 +30,35 @@
       "end_date": "2026-05-31T00:00:00Z"
     },
     {
+      "token_id": "76633639806751295595699993448608387906622374020066717378577586177644656154703",
+      "market_slug": "will-the-new-york-knicks-win-the-nba-eastern-conference-finals",
+      "question": "Will the New York Knicks win the NBA Eastern Conference Finals?",
+      "outcome": "No",
+      "price": 0.495,
+      "fair": 0.575714,
+      "edge": 0.080714,
+      "z": -0.9526,
+      "liquidity": 148587.917,
+      "volume24h": 17397.803623,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "hide-from-new",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-06-13T00:00:00Z"
+    },
+    {
       "token_id": "40207448075213637709805668474726325753733020974923638056549809058860608450985",
       "market_slug": "will-arsenal-win-the-202526-champions-league",
       "question": "Will Arsenal win the 2025\u201326 Champions League?",
       "outcome": "No",
       "price": 0.575,
-      "fair": 0.665,
-      "edge": 0.09,
-      "z": -1.5435,
-      "liquidity": 1476362.7295,
-      "volume24h": 238348.623515,
+      "fair": 0.646429,
+      "edge": 0.071429,
+      "z": -1.1181,
+      "liquidity": 1668029.6778,
+      "volume24h": 45046.886198,
       "tag_slugs": [
         "soccer",
         "champions-league",
@@ -53,12 +72,12 @@
       "market_slug": "will-the-philadelphia-76ers-win-the-nba-eastern-conference-finals",
       "question": "Will the Philadelphia 76ers win the NBA Eastern Conference Finals?",
       "outcome": "Yes",
-      "price": 0.033,
-      "fair": 0.083929,
-      "edge": 0.050929,
-      "z": -1.1216,
-      "liquidity": 62717.09307,
-      "volume24h": 23799.19906,
+      "price": 0.0355,
+      "fair": 0.080429,
+      "edge": 0.044929,
+      "z": -0.9282,
+      "liquidity": 53880.94996,
+      "volume24h": 13688.971121,
       "tag_slugs": [
         "sports",
         "nba",
@@ -68,16 +87,36 @@
       "end_date": "2026-06-13T00:00:00Z"
     },
     {
+      "token_id": "52393600221905688380980180540161090876971894580569515967716227210336633318551",
+      "market_slug": "will-the-minnesota-wild-win-the-2026-nhl-stanley-cup",
+      "question": "Will the Minnesota Wild win the 2026 NHL Stanley Cup?",
+      "outcome": "Yes",
+      "price": 0.0255,
+      "fair": 0.055643,
+      "edge": 0.030143,
+      "z": -0.93,
+      "liquidity": 105063.27994,
+      "volume24h": 14233.564383,
+      "tag_slugs": [
+        "sports",
+        "hockey",
+        "nhl",
+        "stanley-cup",
+        "2026-nhl-playoffs"
+      ],
+      "end_date": "2026-06-30T00:00:00Z"
+    },
+    {
       "token_id": "44914465637297319816681463234953032477919413063019359633128421605039733545953",
       "market_slug": "will-the-oklahoma-city-thunder-win-the-2026-nba-finals",
       "question": "Will the Oklahoma City Thunder win the 2026 NBA Finals?",
       "outcome": "No",
       "price": 0.375,
-      "fair": 0.413571,
-      "edge": 0.038571,
-      "z": -1.3802,
-      "liquidity": 214278.7134,
-      "volume24h": 86809.048873,
+      "fair": 0.405,
+      "edge": 0.03,
+      "z": -1.019,
+      "liquidity": 219026.4621,
+      "volume24h": 246720.995371,
       "tag_slugs": [
         "sports",
         "nba",
@@ -87,26 +126,6 @@
         "2026-nba-playoffs"
       ],
       "end_date": "2026-07-01T00:00:00Z"
-    },
-    {
-      "token_id": "52393600221905688380980180540161090876971894580569515967716227210336633318551",
-      "market_slug": "will-the-minnesota-wild-win-the-2026-nhl-stanley-cup",
-      "question": "Will the Minnesota Wild win the 2026 NHL Stanley Cup?",
-      "outcome": "Yes",
-      "price": 0.0255,
-      "fair": 0.0635,
-      "edge": 0.038,
-      "z": -1.2461,
-      "liquidity": 62955.77514,
-      "volume24h": 58193.502453,
-      "tag_slugs": [
-        "sports",
-        "hockey",
-        "nhl",
-        "stanley-cup",
-        "2026-nhl-playoffs"
-      ],
-      "end_date": "2026-06-30T00:00:00Z"
     }
   ]
 }
