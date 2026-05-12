@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-05-11",
-  "generated_at_utc": "2026-05-11T06:03:49.631015+00:00",
+  "date": "2026-05-12",
+  "generated_at_utc": "2026-05-12T05:42:33.866232+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -16,11 +16,11 @@
       "question": "Will PSG win the 2025\u201326 Champions League?",
       "outcome": "No",
       "price": 0.425,
-      "fair": 0.503571,
-      "edge": 0.078571,
-      "z": -0.5843,
-      "liquidity": 2199339.7166,
-      "volume24h": 71429.199228,
+      "fair": 0.466429,
+      "edge": 0.041429,
+      "z": -0.378,
+      "liquidity": 2199576.2194,
+      "volume24h": 62866.421165,
       "tag_slugs": [
         "soccer",
         "champions-league",
@@ -28,6 +28,27 @@
         "ucl"
       ],
       "end_date": "2026-05-31T00:00:00Z"
+    },
+    {
+      "token_id": "1770840559776249239623005379825945674336282130390798724203946923853499387834",
+      "market_slug": "will-the-new-york-knicks-win-the-2026-nba-finals",
+      "question": "Will the New York Knicks win the 2026 NBA Finals?",
+      "outcome": "No",
+      "price": 0.8555,
+      "fair": 0.892214,
+      "edge": 0.036714,
+      "z": -1.8005,
+      "liquidity": 265389.67915,
+      "volume24h": 398606.659845,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
     }
   ]
 }
