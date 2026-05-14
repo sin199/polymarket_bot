@@ -1,53 +1,53 @@
 # Polymarket Daily Market Snapshot (Top Tradable Markets)
 
-- Snapshot UTC: `2026-05-13T05:53:31.486243+00:00`
-- Active events scanned: `10892`
-- Tradable events: `10838`
-- Tradable markets: `56519`
+- Snapshot UTC: `2026-05-14T05:52:45.402655+00:00`
+- Active events scanned: `11088`
+- Tradable events: `11034`
+- Tradable markets: `56809`
 - Top markets stored: `1000`
-- Tags in top set: `284`
+- Tags in top set: `252`
 
 ## Top Markets (by score)
 
 | # | Market | End | Tags | Vol24h | Liquidity | Score |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Will Trump visit China by May 15? (`will-trump-visit-china-by-may-15-835-774-595`) | `2026-03-31T00:00:00Z` | `trump-presidency, trump, politics, china` | 6144849.014596 | 8378732.00147 | 15.749135 |
-| 2 | Will Michelle Bowman be confirmed as Fed Chair? (`will-michelle-bowman-be-confirmed-as-fed-chair`) | `2026-10-31T00:00:00Z` | `trump, politics, fed-rates, jerome-powell` | 2172418.739 | 3100997.82224 | 14.775421 |
-| 3 | Will Trump visit China by May 31? (`will-trump-visit-china-by-may-31-344-493-718`) | `2026-03-31T00:00:00Z` | `trump-presidency, trump, politics, china` | 2099554.075055 | 3114111.97173 | 14.749974 |
-| 4 | Epstein suicide note released by May 8? (`epstein-suicide-note-released-by-may-8`) | `2026-05-31T00:00:00Z` | `politics, epstein, trump` | 1222748.54 | 9002954.33134 | 14.611811 |
-| 5 | Will Judy Shelton be confirmed as Fed Chair? (`will-judy-shelton-be-confirmed-as-fed-chair`) | `2026-10-31T00:00:00Z` | `trump, politics, fed-rates, jerome-powell` | 1527350.636877 | 1578168.84068 | 14.359941 |
-| 6 | Map 1: Odd/Even Total Kills? (`cs2-tl1-m80-2026-05-12-game1-odd-even-total-kills`) | `2026-05-13T07:15:00Z` | `esports, counter-strike-2, games, sports` | 1669841.977025 | 1409060.14091 | 14.26983 |
-| 7 | Map 3: Odd/Even Total Kills? (`cs2-tl1-m80-2026-05-12-game3-odd-even-total-kills`) | `2026-05-13T07:15:00Z` | `esports, counter-strike-2, games, sports` | 1669841.977025 | 1409060.14091 | 14.26983 |
-| 8 | Will Sweden win the 2026 FIFA World Cup? (`will-sweden-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 850254.736835 | 5735832.3561 | 14.264136 |
-| 9 | Hantavirus pandemic in 2026? (`hantavirus-pandemic-in-2026`) | `2026-12-31T00:00:00Z` | `weather, pandemics, hantavirus` | 1270416.86011 | 1746510.43605 | 14.194076 |
-| 10 | Strait of Hormuz traffic returns to normal by May 15? (`strait-of-hormuz-traffic-returns-to-normal-by-may-15`) | `2026-05-15T00:00:00Z` | `macro-geopolitics, hormuz, transit, strait-of-hormuz` | 1106539.976283 | 1675813.31456 | 14.079541 |
-| 11 | Will Bitcoin hit $150k by June 30, 2026? (`will-bitcoin-hit-150k-by-june-30-2026`) | `2026-07-01T04:00:00Z` | `bitcoin, crypto, crypto-prices` | 5821652.894196 | 19822.55555 | 14.032797 |
-| 12 | Counter-Strike: Liquid vs M80 (BO3) - IEM Atlanta Group B (`cs2-tl1-m80-2026-05-12`) | `2026-05-13T07:15:00Z` | `esports, counter-strike-2, games, sports` | 1419617.549942 | 661772.69067 | 13.967252 |
-| 13 | Will Ivory Coast win the 2026 FIFA World Cup? (`will-ivory-coast-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 478709.428303 | 6114599.0643 | 13.878014 |
-| 14 | Map 2: Odd/Even Total Rounds? (`cs2-tl1-m80-2026-05-12-game2-odd-even-total-rounds`) | `2026-05-13T07:15:00Z` | `esports, counter-strike-2, games, sports` | 1669841.977025 | 275122.51864 | 13.861465 |
-| 15 | Starmer out by May 15, 2026? (`starmer-out-by-may-15-2026`) | `2026-06-30T12:00:00Z` | `starmer, uk, keir, grooming-gangs` | 1488459.038657 | 232028.89538 | 13.769612 |
-| 16 | Will Elon Musk post 400-419 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-400-419`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2065009.590007 | 113318.65131 | 13.753749 |
-| 17 | Will Elon Musk post 380-399 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-380-399`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2065009.590007 | 107428.67707 | 13.740405 |
-| 18 | Will Elon Musk post 360-379 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-360-379`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2065009.590007 | 100746.07857 | 13.724349 |
-| 19 | Will Elon Musk post 320-339 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-320-339`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2065009.590007 | 83774.63498 | 13.678231 |
-| 20 | Will Elon Musk post 440-459 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-440-459`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2065009.590007 | 75278.39276 | 13.651497 |
-| 21 | Will Senegal win the 2026 FIFA World Cup? (`will-senegal-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 452989.08641 | 2882422.15697 | 13.651344 |
-| 22 | Will Elon Musk post 480-499 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-480-499`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2065009.590007 | 71042.38711 | 13.637018 |
-| 23 | Will Ecuador win the 2026 FIFA World Cup? (`will-ecuador-win-the-2026-fifa-world-cup-986`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 415501.156677 | 3343737.3812 | 13.62799 |
-| 24 | Will Elon Musk post 420-439 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-420-439`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2065009.590007 | 63774.46602 | 13.610038 |
-| 25 | Will Elon Musk post 460-479 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-460-479`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2065009.590007 | 58501.36228 | 13.588462 |
-| 26 | Map 2: Odd/Even Total Kills? (`cs2-navi-gl1-2026-05-12-game2-odd-even-total-kills`) | `2026-05-13T03:10:00Z` | `esports, counter-strike-2, games, sports` | 1308480.275891 | 275065.93339 | 13.584705 |
-| 27 | Will the Iranian regime fall by May 31? (`will-the-iranian-regime-fall-by-may-31`) | `2026-05-31T00:00:00Z` | `iranian-leadership-regime, khamenei, middle-east, trump-iran` | 687297.944421 | 801355.20564 | 13.571443 |
-| 28 | US x Iran permanent peace deal by May 15, 2026? (`us-x-iran-permanent-peace-deal-by-may-15-2026-144-885-839`) | `2026-05-15T00:00:00Z` | `iran, trump, ceasefire, diplomacy-ceasefire` | 777126.676339 | 415612.77296 | 13.536943 |
-| 29 | Will South Korea win the 2026 FIFA World Cup? (`will-south-korea-win-the-2026-fifa-world-cup-485`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 328760.824296 | 4378761.08546 | 13.531502 |
-| 30 | Will the price of Bitcoin be above $92,000 on May 13? (`bitcoin-above-92k-on-may-13`) | `2026-05-13T16:00:00Z` | `bitcoin, weekly, multi-strikes, crypto` | 1383611.784706 | 126805.19492 | 13.52039 |
-| 31 | Will Croatia win the 2026 FIFA World Cup? (`will-croatia-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 544429.366024 | 1007347.9971 | 13.517225 |
-| 32 | Will Turkiye win the 2026 FIFA World Cup? (`will-turkiye-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 350465.919443 | 2882354.47721 | 13.471715 |
-| 33 | US x Iran permanent peace deal by June 30, 2026? (`us-x-iran-permanent-peace-deal-by-june-30-2026-837-641-896-877`) | `2026-05-31T00:00:00Z` | `iran, trump, ceasefire, diplomacy-ceasefire` | 547497.336286 | 807045.9605 | 13.457677 |
-| 34 | Strait of Hormuz traffic returns to normal by end of May? (`strait-of-hormuz-traffic-returns-to-normal-by-end-of-may`) | `2026-05-31T00:00:00Z` | `transit, geopolitics, trump-iran, hormuz` | 633488.62521 | 684394.5188 | 13.453316 |
-| 35 | Will Trump visit China by June 30? (`will-trump-visit-china-by-june-30-247-581-891`) | `2026-03-31T00:00:00Z` | `trump-presidency, trump, politics, china` | 330989.548764 | 2687000.78957 | 13.419921 |
-| 36 | Will Kevin Warsh be confirmed as Fed Chair? (`will-kevin-warsh-be-confirmed-as-fed-chair`) | `2026-10-31T00:00:00Z` | `trump, politics, fed-rates, jerome-powell` | 351572.982 | 2038497.67796 | 13.395719 |
-| 37 | Will the Minnesota Timberwolves win the 2026 NBA Finals? (`will-the-minnesota-timberwolves-win-the-2026-nba-finals`) | `2026-07-01T00:00:00Z` | `sports, nba, nba-finals, basketball` | 588650.867167 | 469938.02455 | 13.359192 |
-| 38 | Will Donald Trump visit China on May 22, 2026? (`will-donald-trump-visit-china-on-may-22-2026`) | `2026-05-31T00:00:00Z` | `geopolitics, tariffs, trade-war, trump-xi` | 1451284.593353 | 46880.70544 | 13.313097 |
-| 39 | Will FC Barcelona win on 2026-05-13? (`lal-ala-bar-2026-05-13-bar`) | `2026-05-13T19:30:00Z` | `sports, games, soccer, la-liga` | 509515.902458 | 871658.7793 | 13.272264 |
-| 40 | Will Donald Trump Jr. win the 2028 US Presidential Election? (`will-donald-trump-jr-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, us-presidential-election, elections` | 501960.386473 | 353763.00434 | 13.269154 |
+| 1 | Spread: Pistons (-4.5) (`nba-cle-det-2026-05-13-spread-home-4pt5`) | `2026-05-14T00:00:00Z` | `sports, nba, games, basketball` | 1262189.227192 | 1060475.18633 | 14.042276 |
+| 2 | Will Bitcoin hit $150k by June 30, 2026? (`will-bitcoin-hit-150k-by-june-30-2026`) | `2026-07-01T04:00:00Z` | `bitcoin, crypto, crypto-prices` | 5821652.894196 | 19822.55555 | 14.034859 |
+| 3 | Will Algeria win the 2026 FIFA World Cup? (`will-algeria-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 513835.660324 | 7054377.17213 | 13.964587 |
+| 4 | Will Czechia win the 2026 FIFA World Cup? (`will-czechia-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 517898.02863 | 5289764.03014 | 13.89813 |
+| 5 | Hantavirus pandemic in 2026? (`hantavirus-pandemic-in-2026`) | `2026-12-31T00:00:00Z` | `weather, pandemics, hantavirus` | 800111.382158 | 1853362.08665 | 13.8863 |
+| 6 | Epstein suicide note released by May 8? (`epstein-suicide-note-released-by-may-8`) | `2026-05-31T00:00:00Z` | `politics, epstein, trump` | 450908.66 | 7224450.07506 | 13.860954 |
+| 7 | Will Ghana win the 2026 FIFA World Cup? (`will-ghana-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 435861.788166 | 7280105.10794 | 13.857256 |
+| 8 | Game 3: Any Player Quadra Kill? (`lol-we-al-2026-05-13-game3-any-player-quadra-kill`) | `2026-05-13T18:25:00Z` | `esports, league-of-legends, games, sports` | 1983310.701352 | 214411.2576 | 13.837661 |
+| 9 | Will Norway win the 2026 FIFA World Cup? (`will-norway-win-the-2026-fifa-world-cup-893`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 632603.607853 | 2244889.11998 | 13.823897 |
+| 10 | San Francisco Giants vs. Los Angeles Dodgers (`mlb-sf-lad-2026-05-13`) | `2026-05-21T02:10:00Z` | `sports, games, mlb, baseball` | 933577.997651 | 1211470.73187 | 13.811518 |
+| 11 | Will Elon Musk post 400-419 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-400-419`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2041595.808227 | 136557.36116 | 13.809381 |
+| 12 | Will Canada win the 2026 FIFA World Cup? (`will-canada-win-the-2026-fifa-world-cup-755`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 414402.717966 | 6732091.3801 | 13.802351 |
+| 13 | Will Elon Musk post 500+ tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-500plus`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2041595.808227 | 122632.42774 | 13.782492 |
+| 14 | Will Elon Musk post 340-359 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-340-359`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2041595.808227 | 120546.61133 | 13.778204 |
+| 15 | Will Paraguay win the 2026 FIFA World Cup? (`will-paraguay-win-the-2026-fifa-world-cup-967`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 401879.039626 | 6401153.44193 | 13.768268 |
+| 16 | Will Iran win the 2026 FIFA World Cup? (`will-iran-win-the-2026-fifa-world-cup-788`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 396099.858 | 6638780.25585 | 13.767241 |
+| 17 | Will Egypt win the 2026 FIFA World Cup? (`will-egypt-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 402047.670936 | 6326366.27922 | 13.765623 |
+| 18 | Will Tunisia win the 2026 FIFA World Cup? (`will-tunisia-win-the-2026-fifa-world-cup-165`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 385960.912025 | 7062239.56257 | 13.764548 |
+| 19 | Will Trump and Xi kiss at their summit? (`will-trump-and-xi-kiss-at-their-summit`) | `2026-05-15T00:00:00Z` | `trump, politics, trump-xi-summit, pop-culture` | 1243037.067542 | 410171.51215 | 13.751988 |
+| 20 | Will Bitcoin reach $150,000 in May? (`will-bitcoin-reach-150k-in-may-2026`) | `2026-06-01T04:00:00Z` | `bitcoin, monthly, hit-price, crypto` | 710318.94859 | 1412927.24758 | 13.75052 |
+| 21 | Will Elon Musk post 440-459 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-440-459`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2041595.808227 | 98881.64847 | 13.728676 |
+| 22 | Will Elon Musk post 480-499 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-480-499`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2041595.808227 | 97949.41656 | 13.726308 |
+| 23 | Map 1: Odd/Even Total Kills? (`cs2-navi-lgc-2026-05-13-game1-odd-even-total-kills`) | `2026-05-14T05:40:00Z` | `esports, counter-strike-2, games, sports` | 1701744.502925 | 213073.4897 | 13.711747 |
+| 24 | Map 3: Odd/Even Total Kills? (`cs2-navi-lgc-2026-05-13-game3-odd-even-total-kills`) | `2026-05-14T05:40:00Z` | `esports, counter-strike-2, games, sports` | 1701744.502925 | 213073.4797 | 13.711747 |
+| 25 | Will Elon Musk post 420-439 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-420-439`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2041595.808227 | 87051.25421 | 13.69682 |
+| 26 | Will Elon Musk post 460-479 tweets from May 8 to May 15, 2026? (`elon-musk-of-tweets-may-8-may-15-460-479`) | `2026-05-15T16:00:00Z` | `pop-culture, politics, tweets-markets, rewards-automation-200` | 2041595.808227 | 86672.73944 | 13.69573 |
+| 27 | US x Iran permanent peace deal by May 31, 2026? (`us-x-iran-permanent-peace-deal-by-may-31-2026-333-871-241-192`) | `2026-05-31T00:00:00Z` | `iran, trump, ceasefire, diplomacy-ceasefire` | 650977.237327 | 1126946.7906 | 13.66492 |
+| 28 | Will Australia win the 2026 FIFA World Cup? (`will-australia-win-the-2026-fifa-world-cup-816`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 333054.110163 | 6257747.71538 | 13.631111 |
+| 29 | Strait of Hormuz traffic returns to normal by May 15? (`strait-of-hormuz-traffic-returns-to-normal-by-may-15`) | `2026-05-15T00:00:00Z` | `macro-geopolitics, hormuz, transit, strait-of-hormuz` | 504412.634641 | 2285308.49529 | 13.608514 |
+| 30 | Will Ivory Coast win the 2026 FIFA World Cup? (`will-ivory-coast-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 313628.84596 | 6388190.76063 | 13.594203 |
+| 31 | Will Scotland win the 2026 FIFA World Cup? (`will-scotland-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 296852.22661 | 6182300.76753 | 13.54753 |
+| 32 | Will Sweden win the 2026 FIFA World Cup? (`will-sweden-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 290027.717528 | 6025985.82104 | 13.524847 |
+| 33 | Will South Korea win the 2026 FIFA World Cup? (`will-south-korea-win-the-2026-fifa-world-cup-485`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 310571.713612 | 4933182.20524 | 13.522729 |
+| 34 | Will Eric Trump win the 2028 US Presidential Election? (`will-eric-trump-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, us-presidential-election, elections` | 300193.98413 | 3568129.69475 | 13.507528 |
+| 35 | US x Iran permanent peace deal by May 15, 2026? (`us-x-iran-permanent-peace-deal-by-may-15-2026-144-885-839`) | `2026-05-15T00:00:00Z` | `iran, trump, ceasefire, diplomacy-ceasefire` | 772881.960678 | 323237.08966 | 13.472857 |
+| 36 | Will Cape Verde win the 2026 FIFA World Cup? (`will-cape-verde-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 244209.246 | 7266166.43303 | 13.451269 |
+| 37 | Will Uruguay win the 2026 FIFA World Cup? (`will-uruguay-win-the-2026-fifa-world-cup-932`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 291532.068059 | 4383608.78055 | 13.448916 |
+| 38 | Will USA win the 2026 FIFA World Cup? (`will-usa-win-the-2026-fifa-world-cup-467`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 292508.462618 | 3810243.86027 | 13.416212 |
+| 39 | Will France win the 2026 FIFA World Cup? (`will-france-win-the-2026-fifa-world-cup-924`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 616063.945184 | 469873.94426 | 13.414365 |
+| 40 | Will Eduardo Leite win the 2026 Brazilian presidential election? (`will-eduardo-leite-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `brazil, global-elections, world-elections, world` | 532788.775 | 880006.30234 | 13.380517 |
