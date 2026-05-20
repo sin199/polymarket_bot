@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-05-19",
-  "generated_at_utc": "2026-05-19T03:17:44.174866+00:00",
+  "date": "2026-05-20",
+  "generated_at_utc": "2026-05-20T03:17:42.185466+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,37 +11,16 @@
   },
   "signals": [
     {
-      "token_id": "12636035070565821048178968461063687179393834041535317885287743395873720755118",
-      "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
-      "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
-      "outcome": "No",
-      "price": 0.667,
-      "fair": 0.759571,
-      "edge": 0.092571,
-      "z": -2.181,
-      "liquidity": 154686.78285,
-      "volume24h": 420627.854399,
-      "tag_slugs": [
-        "sports",
-        "nba",
-        "nba-finals",
-        "basketball",
-        "nba-champion",
-        "2026-nba-playoffs"
-      ],
-      "end_date": "2026-07-01T00:00:00Z"
-    },
-    {
       "token_id": "49500299856831034491021962156746701298730459370557900271970866855042624695770",
       "market_slug": "will-the-oklahoma-city-thunder-win-the-2026-nba-finals",
       "question": "Will the Oklahoma City Thunder win the 2026 NBA Finals?",
       "outcome": "Yes",
-      "price": 0.49,
-      "fair": 0.575714,
-      "edge": 0.085714,
-      "z": -2.2229,
-      "liquidity": 124059.7534,
-      "volume24h": 345608.312488,
+      "price": 0.415,
+      "fair": 0.548571,
+      "edge": 0.133571,
+      "z": -1.9301,
+      "liquidity": 246151.3131,
+      "volume24h": 193564.491367,
       "tag_slugs": [
         "sports",
         "nba",
@@ -53,40 +32,84 @@
       "end_date": "2026-07-01T00:00:00Z"
     },
     {
-      "token_id": "78140458432174397862436707256368409182467606418188760097873260862383336868084",
-      "market_slug": "will-manchester-city-win-the-202526-english-premier-league",
-      "question": "Will Manchester City win the 2025\u201326 English Premier League?",
+      "token_id": "105874436620923713168019020245858616944322383958692280683224180064376992665538",
+      "market_slug": "will-the-oklahoma-city-thunder-win-the-nba-western-conference-finals",
+      "question": "Will the Oklahoma City Thunder win the NBA Western Conference Finals?",
       "outcome": "Yes",
-      "price": 0.135,
-      "fair": 0.169286,
-      "edge": 0.034286,
-      "z": -1.6562,
-      "liquidity": 239871.5543,
-      "volume24h": 95478.990813,
+      "price": 0.515,
+      "fair": 0.642857,
+      "edge": 0.127857,
+      "z": -1.6394,
+      "liquidity": 122216.8138,
+      "volume24h": 169802.357676,
       "tag_slugs": [
         "sports",
-        "soccer",
-        "epl"
+        "nba",
+        "hide-from-new",
+        "2026-nba-playoffs"
       ],
-      "end_date": "2026-05-27T00:00:00Z"
+      "end_date": "2026-06-16T00:00:00Z"
     },
     {
-      "token_id": "110702402419434606997240498590139657923776420245193392095489394526960556962226",
-      "market_slug": "will-arsenal-win-the-202526-english-premier-league",
-      "question": "Will Arsenal win the 2025\u201326 English Premier League?",
+      "token_id": "76633639806751295595699993448608387906622374020066717378577586177644656154703",
+      "market_slug": "will-the-new-york-knicks-win-the-nba-eastern-conference-finals",
+      "question": "Will the New York Knicks win the NBA Eastern Conference Finals?",
       "outcome": "No",
-      "price": 0.135,
-      "fair": 0.167143,
-      "edge": 0.032143,
-      "z": -1.6813,
-      "liquidity": 145917.8846,
-      "volume24h": 110036.035965,
+      "price": 0.205,
+      "fair": 0.314286,
+      "edge": 0.109286,
+      "z": -1.9996,
+      "liquidity": 124984.5495,
+      "volume24h": 160906.975225,
       "tag_slugs": [
         "sports",
-        "soccer",
-        "epl"
+        "nba",
+        "hide-from-new",
+        "2026-nba-playoffs"
       ],
-      "end_date": "2026-05-27T00:00:00Z"
+      "end_date": "2026-06-13T00:00:00Z"
+    },
+    {
+      "token_id": "12636035070565821048178968461063687179393834041535317885287743395873720755118",
+      "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
+      "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
+      "outcome": "No",
+      "price": 0.6305,
+      "fair": 0.736143,
+      "edge": 0.105643,
+      "z": -1.7287,
+      "liquidity": 214787.58555,
+      "volume24h": 306273.219495,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
+    },
+    {
+      "token_id": "1770840559776249239623005379825945674336282130390798724203946923853499387834",
+      "market_slug": "will-the-new-york-knicks-win-the-2026-nba-finals",
+      "question": "Will the New York Knicks win the 2026 NBA Finals?",
+      "outcome": "No",
+      "price": 0.8155,
+      "fair": 0.853643,
+      "edge": 0.038143,
+      "z": -2.1464,
+      "liquidity": 215509.67834,
+      "volume24h": 453945.749076,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
     }
   ]
 }

@@ -1,53 +1,53 @@
 # Polymarket Daily Market Snapshot (Top Tradable Markets)
 
-- Snapshot UTC: `2026-05-19T03:17:43.309518+00:00`
+- Snapshot UTC: `2026-05-20T03:17:41.120292+00:00`
 - Active events scanned: `100`
 - Tradable events: `100`
-- Tradable markets: `497`
-- Top markets stored: `497`
-- Tags in top set: `139`
+- Tradable markets: `500`
+- Top markets stored: `500`
+- Tags in top set: `146`
 
 ## Top Markets (by score)
 
 | # | Market | End | Tags | Vol24h | Liquidity | Score |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Will Eric Trump win the 2028 US Presidential Election? (`will-eric-trump-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, us-presidential-election, elections` | 2289033.541521 | 3599107.06696 | 14.93372 |
-| 2 | Will Croatia win the 2026 FIFA World Cup? (`will-croatia-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 1118476.891971 | 2411165.53752 | 14.246152 |
-| 3 | Will Byron Donalds win the 2028 Republican presidential nomination? (`will-byron-donalds-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 1270630.070082 | 1472969.49801 | 14.206986 |
-| 4 | Will Austria win the 2026 FIFA World Cup? (`will-austria-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 656494.022194 | 6231876.64307 | 14.110577 |
-| 5 | Will Bitcoin hit $150k by June 30, 2026? (`will-bitcoin-hit-150k-by-june-30-2026`) | `2026-07-01T04:00:00Z` | `bitcoin, crypto, crypto-prices` | 5821652.894196 | 19822.55555 | 14.039187 |
-| 6 | Will Ecuador win the 2026 FIFA World Cup? (`will-ecuador-win-the-2026-fifa-world-cup-986`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 710348.608366 | 3320451.66739 | 14.008372 |
-| 7 | Will Haiti win the 2026 FIFA World Cup? (`will-haiti-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 505210.268 | 8527214.41094 | 14.005616 |
-| 8 | Will South Africa win the 2026 FIFA World Cup? (`will-south-africa-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 509912.982 | 7906869.52965 | 13.99322 |
-| 9 | Will Uzbekistan win the 2026 FIFA World Cup? (`will-uzbekistan-win-the-2026-fifa-world-cup-773`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 510526.267 | 7325666.67358 | 13.974974 |
-| 10 | Will Elise Stefanik win the 2028 Republican presidential nomination? (`will-elise-stefanik-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 823717.31306 | 1887808.48449 | 13.965612 |
-| 11 | Will Roy Cooper win the 2028 Democratic presidential nomination? (`will-roy-cooper-win-the-2028-democratic-presidential-nomination-286`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 857871.358935 | 1574251.61035 | 13.957219 |
-| 12 | Will Erika Kirk win the 2028 Republican presidential nomination? (`will-erika-kirk-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 825800.819734 | 1796747.70633 | 13.955021 |
-| 13 | Will Eric Trump win the 2028 Republican presidential nomination? (`will-eric-trump-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 819331.667286 | 1818784.06218 | 13.952563 |
-| 14 | Will USA win the 2026 FIFA World Cup? (`will-usa-win-the-2026-fifa-world-cup-467`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 554886.665775 | 4695401.60988 | 13.922099 |
-| 15 | Will Switzerland win the 2026 FIFA World Cup? (`will-switzerland-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 831190.199406 | 1503703.57791 | 13.920302 |
-| 16 | Will Senegal win the 2026 FIFA World Cup? (`will-senegal-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 627975.135667 | 3227089.11687 | 13.914964 |
-| 17 | Will Iran win the 2026 FIFA World Cup? (`will-iran-win-the-2026-fifa-world-cup-788`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 446574.45 | 7638144.87469 | 13.891732 |
-| 18 | Will Curaçao win the 2026 FIFA World Cup? (`will-curaao-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 420771.986 | 8109471.03781 | 13.865041 |
-| 19 | Will Pete Hegseth win the 2028 Republican presidential nomination? (`will-pete-hegseth-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 749140.264565 | 1556683.02995 | 13.850966 |
-| 20 | Will South Korea win the 2026 FIFA World Cup? (`will-south-korea-win-the-2026-fifa-world-cup-485`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 465788.025914 | 5300278.15356 | 13.82987 |
-| 21 | Will Steve Bannon win the 2028 Republican presidential nomination? (`will-steve-bannon-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 770949.743342 | 1198694.91181 | 13.805723 |
-| 22 | Will Sweden win the 2026 FIFA World Cup? (`will-sweden-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 406356.501859 | 6905618.93981 | 13.800464 |
-| 23 | Will Saudi Arabia win the 2026 FIFA World Cup? (`will-saudi-arabia-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 366153.371 | 8075807.49152 | 13.766674 |
-| 24 | Will Turkiye win the 2026 FIFA World Cup? (`will-turkiye-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 521839.580118 | 2957570.429 | 13.763563 |
-| 25 | Will Tom Brady win the 2028 Republican presidential nomination? (`will-tom-brady-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 596500.087421 | 1867388.983 | 13.73697 |
-| 26 | Will New Zealand win the 2026 FIFA World Cup? (`will-new-zealand-win-the-2026-fifa-world-cup-635`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 336229.138 | 8040694.05486 | 13.705903 |
-| 27 | Will Canada win the 2026 FIFA World Cup? (`will-canada-win-the-2026-fifa-world-cup-755`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 335790.7845 | 7528137.17726 | 13.688523 |
-| 28 | Will Qatar win the 2026 FIFA World Cup? (`will-qatar-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 301598.447 | 8586705.1607 | 13.646241 |
-| 29 | Will Uruguay win the 2026 FIFA World Cup? (`will-uruguay-win-the-2026-fifa-world-cup-932`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 365717.060997 | 4986729.92338 | 13.645316 |
-| 30 | Will Morocco win the 2026 FIFA World Cup? (`will-morocco-win-the-2026-fifa-world-cup-464`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 421457.17558 | 3003575.94297 | 13.617872 |
-| 31 | Will Australia win the 2026 FIFA World Cup? (`will-australia-win-the-2026-fifa-world-cup-816`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 304007.520332 | 7373083.89816 | 13.613715 |
-| 32 | Will Egypt win the 2026 FIFA World Cup? (`will-egypt-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 303035.969591 | 7363741.0663 | 13.611157 |
-| 33 | Will Cape Verde win the 2026 FIFA World Cup? (`will-cape-verde-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 285224.867 | 8451656.92795 | 13.603205 |
-| 34 | Will Panama win the 2026 FIFA World Cup? (`will-team-z-win-the-2026-fifa-world-cup-316`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 277243.879 | 8553526.30581 | 13.586334 |
-| 35 | Will Jordan win the 2026 FIFA World Cup? (`will-jordan-win-the-2026-fifa-world-cup-233`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 277576.958 | 8425651.16258 | 13.583409 |
-| 36 | Will Tunisia win the 2026 FIFA World Cup? (`will-tunisia-win-the-2026-fifa-world-cup-165`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 278282.833 | 8262220.79844 | 13.58029 |
-| 37 | Will Mexico win the 2026 FIFA World Cup? (`will-mexico-win-the-2026-fifa-world-cup-529`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 376561.498908 | 3311480.97531 | 13.563425 |
-| 38 | Will Ghana win the 2026 FIFA World Cup? (`will-ghana-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 270759.572165 | 8206215.44631 | 13.559405 |
-| 39 | Will Czechia win the 2026 FIFA World Cup? (`will-czechia-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 297800.970499 | 6144823.03127 | 13.55372 |
-| 40 | Will Iraq win the 2026 FIFA World Cup? (`will-iraq-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 259572.690561 | 8738353.89883 | 13.545576 |
+| 1 | Will Bitcoin hit $150k by June 30, 2026? (`will-bitcoin-hit-150k-by-june-30-2026`) | `2026-07-01T04:00:00Z` | `bitcoin, crypto, crypto-prices` | 5821652.894196 | 19822.55555 | 14.039372 |
+| 2 | Will Morocco win the 2026 FIFA World Cup? (`will-morocco-win-the-2026-fifa-world-cup-464`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 760273.992866 | 2624134.38847 | 13.997869 |
+| 3 | Will the Cleveland Cavaliers win the 2026 NBA Finals? (`will-the-cleveland-cavaliers-win-the-2026-nba-finals`) | `2026-07-01T00:00:00Z` | `sports, nba, nba-finals, basketball` | 944098.16627 | 787275.07088 | 13.810469 |
+| 4 | Will South Africa win the 2026 FIFA World Cup? (`will-south-africa-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 355522.799 | 8047167.34852 | 13.74595 |
+| 5 | Will Mexico win the 2026 FIFA World Cup? (`will-mexico-win-the-2026-fifa-world-cup-529`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 368341.353438 | 3292760.97517 | 13.547346 |
+| 6 | Will Japan win the 2026 FIFA World Cup? (`will-japan-win-the-2026-fifa-world-cup-112`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 524400.285675 | 1171774.24722 | 13.536315 |
+| 7 | Will Uruguay win the 2026 FIFA World Cup? (`will-uruguay-win-the-2026-fifa-world-cup-932`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 305694.613826 | 5104566.10097 | 13.526452 |
+| 8 | Will USA win the 2026 FIFA World Cup? (`will-usa-win-the-2026-fifa-world-cup-467`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 299979.652222 | 4883578.87361 | 13.502177 |
+| 9 | Will Thomas Massie win the 2028 US Presidential Election? (`will-thomas-massie-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, us-presidential-election, elections` | 501327.116617 | 720338.72173 | 13.470646 |
+| 10 | Will Uzbekistan win the 2026 FIFA World Cup? (`will-uzbekistan-win-the-2026-fifa-world-cup-773`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 233880.928 | 7295628.02502 | 13.428295 |
+| 11 | Will France win the 2026 FIFA World Cup? (`will-france-win-the-2026-fifa-world-cup-924`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 607027.110972 | 460238.17262 | 13.405105 |
+| 12 | Will Argentina win the 2026 FIFA World Cup? (`will-argentina-win-the-2026-fifa-world-cup-245`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 459103.451525 | 891301.88576 | 13.374832 |
+| 13 | Will Qatar win the 2026 FIFA World Cup? (`will-qatar-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 183639.701 | 8791820.56022 | 13.305647 |
+| 14 | Will New Zealand win the 2026 FIFA World Cup? (`will-new-zealand-win-the-2026-fifa-world-cup-635`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 186722.44 | 8257003.74867 | 13.301611 |
+| 15 | Will LeBron James win the 2028 US Presidential Election? (`will-lebron-james-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, us-presidential-election, elections` | 266666.425263 | 2055758.34057 | 13.290934 |
+| 16 | Will Turkiye win the 2026 FIFA World Cup? (`will-turkiye-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 250232.123714 | 3020146.56314 | 13.255107 |
+| 17 | Will Haiti win the 2026 FIFA World Cup? (`will-haiti-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 169289.818 | 8721985.10766 | 13.2467 |
+| 18 | Will Cape Verde win the 2026 FIFA World Cup? (`will-cape-verde-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 164564.275 | 8674059.58467 | 13.225505 |
+| 19 | Will Saudi Arabia win the 2026 FIFA World Cup? (`will-saudi-arabia-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 162854.554 | 8214621.32071 | 13.204589 |
+| 20 | Will Jordan win the 2026 FIFA World Cup? (`will-jordan-win-the-2026-fifa-world-cup-233`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 158287.964 | 8695225.31297 | 13.198894 |
+| 21 | Will Iran win the 2026 FIFA World Cup? (`will-iran-win-the-2026-fifa-world-cup-788`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 157009.499 | 7864691.64355 | 13.16812 |
+| 22 | Will Vivek Ramaswamy win the 2028 US Presidential Election? (`will-vivek-ramaswamy-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, us-presidential-election, elections` | 319784.714271 | 730081.45837 | 13.159278 |
+| 23 | Will Czechia win the 2026 FIFA World Cup? (`will-czechia-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 164794.182831 | 6390074.79011 | 13.150084 |
+| 24 | Will China invade Taiwan by end of 2026? (`will-china-invade-taiwan-before-2027`) | `2026-12-31T00:00:00Z` | `foreign-policy, china, politics, world` | 335460.332166 | 979680.53133 | 13.133395 |
+| 25 | Will Curaçao win the 2026 FIFA World Cup? (`will-curaao-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 139639.897 | 8333645.2558 | 13.100532 |
+| 26 | Will Byron Donalds win the 2028 Republican presidential nomination? (`will-byron-donalds-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 257647.092196 | 1491923.96198 | 13.094383 |
+| 27 | Will Iraq win the 2026 FIFA World Cup? (`will-iraq-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 128868.208 | 8985962.1509 | 13.06318 |
+| 28 | Will Bosnia-Herzegovina win the 2026 FIFA World Cup? (`will-bosnia-herzegovina-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 124364.133831 | 8631882.67585 | 13.028226 |
+| 29 | Will Switzerland win the 2026 FIFA World Cup? (`will-switzerland-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 212826.428603 | 1570103.65451 | 12.978228 |
+| 30 | Will the New York Knicks win the 2026 NBA Finals? (`will-the-new-york-knicks-win-the-2026-nba-finals`) | `2026-07-01T00:00:00Z` | `sports, nba, nba-finals, basketball` | 453945.749076 | 215509.67834 | 12.974001 |
+| 31 | Will Hillary Clinton win the 2028 Democratic presidential nomination? (`will-hillary-clinton-win-the-2028-democratic-presidential-nomination`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 180870.660481 | 2394561.29116 | 12.973664 |
+| 32 | Will Australia win the 2026 FIFA World Cup? (`will-australia-win-the-2026-fifa-world-cup-816`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 115258.930832 | 7857973.30905 | 12.95152 |
+| 33 | Will Panama win the 2026 FIFA World Cup? (`will-team-z-win-the-2026-fifa-world-cup-316`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 110322.13 | 8836099.76223 | 12.950206 |
+| 34 | Will Germany win the 2026 FIFA World Cup? (`will-germany-win-the-2026-fifa-world-cup-467`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 243365.140122 | 919970.67535 | 12.938449 |
+| 35 | Will Portugal win the 2026 FIFA World Cup? (`will-portugal-win-the-2026-fifa-world-cup-912`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 353859.057398 | 262775.50555 | 12.887223 |
+| 36 | Will South Korea win the 2026 FIFA World Cup? (`will-south-korea-win-the-2026-fifa-world-cup-485`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 113618.932588 | 5988122.84887 | 12.873551 |
+| 37 | Will Thomas Massie win the 2028 Republican presidential nomination? (`will-thomas-massie-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `politics, us-presidential-election, elections, world-elections` | 344027.783849 | 260761.23592 | 12.860722 |
+| 38 | Will Tunisia win the 2026 FIFA World Cup? (`will-tunisia-win-the-2026-fifa-world-cup-165`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 97223.236 | 8554456.02731 | 12.853632 |
+| 39 | Will Senegal win the 2026 FIFA World Cup? (`will-senegal-win-the-2026-fifa-world-cup`) | `2026-07-20T00:00:00Z` | `soccer, sports, fifa-world-cup, 2026-fifa-world-cup` | 133042.43166 | 3289421.09019 | 12.834256 |
+| 40 | Will Chris Murphy win the 2028 Democratic presidential nomination? (`will-chris-murphy-win-the-2028-democratic-presidential-nomination`) | `2028-11-07T00:00:00Z` | `world-elections, global-elections, elections, politics` | 170093.907125 | 1618799.25798 | 12.832783 |
