@@ -1,7 +1,7 @@
 # Polymarket Backtest (Heuristic Mean-Reversion)
 
-- Generated UTC: `2026-05-20T03:17:42.450097+00:00`
-- Period: `2026-02-14` → `2026-05-20` (days=97)
+- Generated UTC: `2026-05-21T03:18:28.919321+00:00`
+- Period: `2026-02-14` → `2026-05-21` (days=98)
 
 ## Params
 - Lookback days: `7`
@@ -11,12 +11,12 @@
 - Top K per day: `5`
 
 ## Results
-- Trades: `232`
-- Win rate: `0.357759`
-- Avg return per trade: `0.010685`
+- Trades: `237`
+- Win rate: `0.362869`
+- Avg return per trade: `0.011857`
 - Median return per trade: `0.0`
 - Skipped (no next-day price): `12`
-- Equity: `1.0` → `0.720841`
+- Equity: `1.0` → `0.780529`
 - Max drawdown: `0.708688`
 
 ## Best/Worst Day
