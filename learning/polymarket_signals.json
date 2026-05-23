@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-05-22",
-  "generated_at_utc": "2026-05-22T03:18:26.587781+00:00",
+  "date": "2026-05-23",
+  "generated_at_utc": "2026-05-23T03:15:22.995837+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,16 +11,115 @@
   },
   "signals": [
     {
+      "token_id": "58534831224432332845742394199681128700782343287162911891204466367752298448751",
+      "market_slug": "will-the-vegas-golden-knights-win-the-2026-nhl-stanley-cup",
+      "question": "Will the Vegas Golden Knights win the 2026 NHL Stanley Cup?",
+      "outcome": "No",
+      "price": 0.661,
+      "fair": 0.814643,
+      "edge": 0.153643,
+      "z": -1.8709,
+      "liquidity": 57510.55032,
+      "volume24h": 48280.710879,
+      "tag_slugs": [
+        "sports",
+        "hockey",
+        "nhl",
+        "stanley-cup",
+        "2026-nhl-playoffs"
+      ],
+      "end_date": "2026-06-30T00:00:00Z"
+    },
+    {
+      "token_id": "101738487887518832481587379955535423775326921556438741919099866785354159699479",
+      "market_slug": "will-the-colorado-avalanche-win-the-2026-nhl-stanley-cup",
+      "question": "Will the Colorado Avalanche win the 2026 NHL Stanley Cup?",
+      "outcome": "Yes",
+      "price": 0.197,
+      "fair": 0.3415,
+      "edge": 0.1445,
+      "z": -1.8807,
+      "liquidity": 40624.50633,
+      "volume24h": 75372.486192,
+      "tag_slugs": [
+        "sports",
+        "hockey",
+        "nhl",
+        "stanley-cup",
+        "2026-nhl-playoffs"
+      ],
+      "end_date": "2026-06-30T00:00:00Z"
+    },
+    {
+      "token_id": "99090575764168515106846034355559221659446459726226331415265571662541577404217",
+      "market_slug": "will-the-oklahoma-city-thunder-win-the-nba-western-conference-finals",
+      "question": "Will the Oklahoma City Thunder win the NBA Western Conference Finals?",
+      "outcome": "No",
+      "price": 0.245,
+      "fair": 0.374286,
+      "edge": 0.129286,
+      "z": -1.5059,
+      "liquidity": 84177.887,
+      "volume24h": 90178.807055,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "hide-from-new",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-06-16T00:00:00Z"
+    },
+    {
+      "token_id": "6842047670820419171425914468337077680927367717837404858652329372722501774629",
+      "market_slug": "will-the-san-antonio-spurs-win-the-nba-western-conference-finals",
+      "question": "Will the San Antonio Spurs win the NBA Western Conference Finals?",
+      "outcome": "Yes",
+      "price": 0.2555,
+      "fair": 0.376429,
+      "edge": 0.120929,
+      "z": -1.5225,
+      "liquidity": 80256.51729,
+      "volume24h": 51346.696369,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "hide-from-new",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-06-16T00:00:00Z"
+    },
+    {
+      "token_id": "102227184035967850089766981958743064457339118173548431660886438726896222843254",
+      "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
+      "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
+      "outcome": "Yes",
+      "price": 0.163,
+      "fair": 0.277929,
+      "edge": 0.114929,
+      "z": -1.6255,
+      "liquidity": 162180.22919,
+      "volume24h": 438771.720184,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
+    },
+    {
       "token_id": "76633639806751295595699993448608387906622374020066717378577586177644656154703",
       "market_slug": "will-the-new-york-knicks-win-the-nba-eastern-conference-finals",
       "question": "Will the New York Knicks win the NBA Eastern Conference Finals?",
       "outcome": "No",
-      "price": 0.135,
-      "fair": 0.262143,
-      "edge": 0.127143,
-      "z": -1.616,
-      "liquidity": 121119.8852,
-      "volume24h": 54570.473588,
+      "price": 0.125,
+      "fair": 0.229286,
+      "edge": 0.104286,
+      "z": -1.2809,
+      "liquidity": 117386.2809,
+      "volume24h": 30520.075645,
       "tag_slugs": [
         "sports",
         "nba",
@@ -30,16 +129,37 @@
       "end_date": "2026-06-13T00:00:00Z"
     },
     {
+      "token_id": "44914465637297319816681463234953032477919413063019359633128421605039733545953",
+      "market_slug": "will-the-oklahoma-city-thunder-win-the-2026-nba-finals",
+      "question": "Will the Oklahoma City Thunder win the 2026 NBA Finals?",
+      "outcome": "No",
+      "price": 0.38,
+      "fair": 0.472143,
+      "edge": 0.092143,
+      "z": -1.2862,
+      "liquidity": 141212.6888,
+      "volume24h": 215457.571261,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
+    },
+    {
       "token_id": "85705323099460694144578384076010167420188174879039498210125410497783582291911",
       "market_slug": "will-the-montreal-canadiens-win-the-2026-nhl-stanley-cup",
       "question": "Will the Montreal Canadiens win the 2026 NHL Stanley Cup?",
       "outcome": "No",
-      "price": 0.818,
-      "fair": 0.900571,
-      "edge": 0.082571,
-      "z": -2.0011,
-      "liquidity": 66249.66872,
-      "volume24h": 149739.000594,
+      "price": 0.806,
+      "fair": 0.886071,
+      "edge": 0.080071,
+      "z": -1.4768,
+      "liquidity": 68430.945,
+      "volume24h": 34753.019021,
       "tag_slugs": [
         "sports",
         "hockey",
@@ -54,12 +174,12 @@
       "market_slug": "will-the-cleveland-cavaliers-win-the-nba-eastern-conference-finals",
       "question": "Will the Cleveland Cavaliers win the NBA Eastern Conference Finals?",
       "outcome": "Yes",
-      "price": 0.13,
-      "fair": 0.199286,
-      "edge": 0.069286,
-      "z": -0.8192,
-      "liquidity": 125986.6945,
-      "volume24h": 36429.973747,
+      "price": 0.125,
+      "fair": 0.201429,
+      "edge": 0.076429,
+      "z": -0.931,
+      "liquidity": 132442.1787,
+      "volume24h": 27386.121816,
       "tag_slugs": [
         "sports",
         "nba",
@@ -73,12 +193,12 @@
       "market_slug": "will-the-carolina-hurricanes-win-the-2026-nhl-stanley-cup",
       "question": "Will the Carolina Hurricanes win the 2026 NHL Stanley Cup?",
       "outcome": "Yes",
-      "price": 0.3,
-      "fair": 0.365714,
-      "edge": 0.065714,
-      "z": -2.2493,
-      "liquidity": 60701.5453,
-      "volume24h": 36698.712036,
+      "price": 0.29,
+      "fair": 0.353571,
+      "edge": 0.063571,
+      "z": -1.5782,
+      "liquidity": 54426.6909,
+      "volume24h": 24682.470441,
       "tag_slugs": [
         "sports",
         "hockey",
@@ -87,103 +207,6 @@
         "2026-nhl-playoffs"
       ],
       "end_date": "2026-06-30T00:00:00Z"
-    },
-    {
-      "token_id": "58534831224432332845742394199681128700782343287162911891204466367752298448751",
-      "market_slug": "will-the-vegas-golden-knights-win-the-2026-nhl-stanley-cup",
-      "question": "Will the Vegas Golden Knights win the 2026 NHL Stanley Cup?",
-      "outcome": "No",
-      "price": 0.7905,
-      "fair": 0.845357,
-      "edge": 0.054857,
-      "z": -1.1349,
-      "liquidity": 54612.24086,
-      "volume24h": 43465.561173,
-      "tag_slugs": [
-        "sports",
-        "hockey",
-        "nhl",
-        "stanley-cup",
-        "2026-nhl-playoffs"
-      ],
-      "end_date": "2026-06-30T00:00:00Z"
-    },
-    {
-      "token_id": "71124028131591496501073922956291101767490018601228017162042153640131229778896",
-      "market_slug": "will-wolves-finish-in-last-place-in-the-2025-26-english-premier-league",
-      "question": "Will Wolves finish in last place in the 2025-26 English Premier League?",
-      "outcome": "No",
-      "price": 0.337,
-      "fair": 0.391071,
-      "edge": 0.054071,
-      "z": -0.5737,
-      "liquidity": 666.34803,
-      "volume24h": 82.069774,
-      "tag_slugs": [
-        "soccer",
-        "sports",
-        "epl"
-      ],
-      "end_date": "2026-05-27T00:00:00Z"
-    },
-    {
-      "token_id": "101738487887518832481587379955535423775326921556438741919099866785354159699479",
-      "market_slug": "will-the-colorado-avalanche-win-the-2026-nhl-stanley-cup",
-      "question": "Will the Colorado Avalanche win the 2026 NHL Stanley Cup?",
-      "outcome": "Yes",
-      "price": 0.318,
-      "fair": 0.37,
-      "edge": 0.052,
-      "z": -1.1687,
-      "liquidity": 40659.15545,
-      "volume24h": 64941.199116,
-      "tag_slugs": [
-        "sports",
-        "hockey",
-        "nhl",
-        "stanley-cup",
-        "2026-nhl-playoffs"
-      ],
-      "end_date": "2026-06-30T00:00:00Z"
-    },
-    {
-      "token_id": "1770840559776249239623005379825945674336282130390798724203946923853499387834",
-      "market_slug": "will-the-new-york-knicks-win-the-2026-nba-finals",
-      "question": "Will the New York Knicks win the 2026 NBA Finals?",
-      "outcome": "No",
-      "price": 0.8005,
-      "fair": 0.841071,
-      "edge": 0.040571,
-      "z": -1.5563,
-      "liquidity": 195704.85211,
-      "volume24h": 362520.185384,
-      "tag_slugs": [
-        "sports",
-        "nba",
-        "nba-finals",
-        "basketball",
-        "nba-champion",
-        "2026-nba-playoffs"
-      ],
-      "end_date": "2026-07-01T00:00:00Z"
-    },
-    {
-      "token_id": "91120885899126885515852202682357546652544305953593660618778514157513430201648",
-      "market_slug": "will-kylian-mbappe-be-the-top-goal-scorer-in-the-202526-la-liga-season",
-      "question": "Will Kylian Mbappe be the top goal scorer in the 2025\u201326 La Liga season?",
-      "outcome": "No",
-      "price": 0.025,
-      "fair": 0.059786,
-      "edge": 0.034786,
-      "z": -0.8421,
-      "liquidity": 589.42502,
-      "volume24h": 63.1,
-      "tag_slugs": [
-        "sports",
-        "la-liga",
-        "soccer"
-      ],
-      "end_date": "2026-05-30T00:00:00Z"
     }
   ]
 }
