@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-06-01",
-  "generated_at_utc": "2026-06-01T03:21:06.831667+00:00",
+  "date": "2026-06-02",
+  "generated_at_utc": "2026-06-02T03:20:58.766091+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -15,12 +15,12 @@
       "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
       "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
       "outcome": "No",
-      "price": 0.36,
-      "fair": 0.666643,
-      "edge": 0.306643,
-      "z": -1.4339,
-      "liquidity": 363454.31037,
-      "volume24h": 818247.585918,
+      "price": 0.3575,
+      "fair": 0.6115,
+      "edge": 0.254,
+      "z": -1.0627,
+      "liquidity": 334428.13875,
+      "volume24h": 256840.274088,
       "tag_slugs": [
         "sports",
         "nba",
@@ -32,24 +32,22 @@
       "end_date": "2026-07-01T00:00:00Z"
     },
     {
-      "token_id": "40473977441010332007887229299980126707900816205713676157646215720073415416624",
-      "market_slug": "will-the-carolina-hurricanes-win-the-2026-nhl-stanley-cup",
-      "question": "Will the Carolina Hurricanes win the 2026 NHL Stanley Cup?",
-      "outcome": "No",
-      "price": 0.415,
-      "fair": 0.467857,
-      "edge": 0.052857,
-      "z": -0.6414,
-      "liquidity": 249034.012,
-      "volume24h": 8814.709055,
+      "token_id": "43189282757237035928728983357191721227271350782993575202022336640911924467379",
+      "market_slug": "will-any-2026-fifa-world-cup-game-scheduled-in-the-us-be-relocated-abroad",
+      "question": "Will any World Cup game scheduled in the U.S. be relocated abroad?",
+      "outcome": "Yes",
+      "price": 0.0345,
+      "fair": 0.088929,
+      "edge": 0.054429,
+      "z": -1.8702,
+      "liquidity": 485.01729,
+      "volume24h": 1264.723979,
       "tag_slugs": [
         "sports",
-        "hockey",
-        "nhl",
-        "stanley-cup",
-        "2026-nhl-playoffs"
+        "pop-culture",
+        "soccer"
       ],
-      "end_date": "2026-06-30T00:00:00Z"
+      "end_date": "2026-06-10T00:00:00Z"
     },
     {
       "token_id": "1770840559776249239623005379825945674336282130390798724203946923853499387834",
@@ -57,11 +55,11 @@
       "question": "Will the New York Knicks win the 2026 NBA Finals?",
       "outcome": "No",
       "price": 0.6425,
-      "fair": 0.687571,
-      "edge": 0.045071,
-      "z": -1.2532,
-      "liquidity": 543338.11719,
-      "volume24h": 942176.458182,
+      "fair": 0.676286,
+      "edge": 0.033786,
+      "z": -0.9401,
+      "liquidity": 448571.25974,
+      "volume24h": 365573.712425,
       "tag_slugs": [
         "sports",
         "nba",
