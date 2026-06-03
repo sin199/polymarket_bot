@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-06-02",
-  "generated_at_utc": "2026-06-02T03:20:58.766091+00:00",
+  "date": "2026-06-03",
+  "generated_at_utc": "2026-06-03T03:20:51.626571+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -15,12 +15,12 @@
       "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
       "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
       "outcome": "No",
-      "price": 0.3575,
-      "fair": 0.6115,
-      "edge": 0.254,
-      "z": -1.0627,
-      "liquidity": 334428.13875,
-      "volume24h": 256840.274088,
+      "price": 0.3555,
+      "fair": 0.539,
+      "edge": 0.1835,
+      "z": -0.8096,
+      "liquidity": 378293.40986,
+      "volume24h": 329167.719019,
       "tag_slugs": [
         "sports",
         "nba",
@@ -32,43 +32,44 @@
       "end_date": "2026-07-01T00:00:00Z"
     },
     {
-      "token_id": "43189282757237035928728983357191721227271350782993575202022336640911924467379",
-      "market_slug": "will-any-2026-fifa-world-cup-game-scheduled-in-the-us-be-relocated-abroad",
-      "question": "Will any World Cup game scheduled in the U.S. be relocated abroad?",
-      "outcome": "Yes",
-      "price": 0.0345,
-      "fair": 0.088929,
-      "edge": 0.054429,
-      "z": -1.8702,
-      "liquidity": 485.01729,
-      "volume24h": 1264.723979,
-      "tag_slugs": [
-        "sports",
-        "pop-culture",
-        "soccer"
-      ],
-      "end_date": "2026-06-10T00:00:00Z"
-    },
-    {
-      "token_id": "1770840559776249239623005379825945674336282130390798724203946923853499387834",
-      "market_slug": "will-the-new-york-knicks-win-the-2026-nba-finals",
-      "question": "Will the New York Knicks win the 2026 NBA Finals?",
+      "token_id": "58534831224432332845742394199681128700782343287162911891204466367752298448751",
+      "market_slug": "will-the-vegas-golden-knights-win-the-2026-nhl-stanley-cup",
+      "question": "Will the Vegas Golden Knights win the 2026 NHL Stanley Cup?",
       "outcome": "No",
-      "price": 0.6425,
-      "fair": 0.676286,
-      "edge": 0.033786,
-      "z": -0.9401,
-      "liquidity": 448571.25974,
-      "volume24h": 365573.712425,
+      "price": 0.414,
+      "fair": 0.557214,
+      "edge": 0.143214,
+      "z": -2.2435,
+      "liquidity": 81334.85445,
+      "volume24h": 136955.464956,
       "tag_slugs": [
         "sports",
-        "nba",
-        "nba-finals",
-        "basketball",
-        "nba-champion",
-        "2026-nba-playoffs"
+        "hockey",
+        "nhl",
+        "stanley-cup",
+        "2026-nhl-playoffs"
       ],
-      "end_date": "2026-07-01T00:00:00Z"
+      "end_date": "2026-06-30T00:00:00Z"
+    },
+    {
+      "token_id": "79397003434468715775480922117285203652110865791390656395657957066470661722480",
+      "market_slug": "will-the-carolina-hurricanes-win-the-2026-nhl-stanley-cup",
+      "question": "Will the Carolina Hurricanes win the 2026 NHL Stanley Cup?",
+      "outcome": "Yes",
+      "price": 0.415,
+      "fair": 0.553571,
+      "edge": 0.138571,
+      "z": -2.1962,
+      "liquidity": 66939.4397,
+      "volume24h": 42274.273891,
+      "tag_slugs": [
+        "sports",
+        "hockey",
+        "nhl",
+        "stanley-cup",
+        "2026-nhl-playoffs"
+      ],
+      "end_date": "2026-06-30T00:00:00Z"
     }
   ]
 }
