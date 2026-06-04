@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-06-03",
-  "generated_at_utc": "2026-06-03T03:20:51.626571+00:00",
+  "date": "2026-06-04",
+  "generated_at_utc": "2026-06-04T03:20:25.114469+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,16 +11,16 @@
   },
   "signals": [
     {
-      "token_id": "12636035070565821048178968461063687179393834041535317885287743395873720755118",
-      "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
-      "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
+      "token_id": "1770840559776249239623005379825945674336282130390798724203946923853499387834",
+      "market_slug": "will-the-new-york-knicks-win-the-2026-nba-finals",
+      "question": "Will the New York Knicks win the 2026 NBA Finals?",
       "outcome": "No",
-      "price": 0.3555,
-      "fair": 0.539,
-      "edge": 0.1835,
-      "z": -0.8096,
-      "liquidity": 378293.40986,
-      "volume24h": 329167.719019,
+      "price": 0.4455,
+      "fair": 0.627143,
+      "edge": 0.181643,
+      "z": -2.1841,
+      "liquidity": 124624.31641,
+      "volume24h": 1271188.739437,
       "tag_slugs": [
         "sports",
         "nba",
@@ -32,16 +32,16 @@
       "end_date": "2026-07-01T00:00:00Z"
     },
     {
-      "token_id": "58534831224432332845742394199681128700782343287162911891204466367752298448751",
-      "market_slug": "will-the-vegas-golden-knights-win-the-2026-nhl-stanley-cup",
-      "question": "Will the Vegas Golden Knights win the 2026 NHL Stanley Cup?",
-      "outcome": "No",
-      "price": 0.414,
-      "fair": 0.557214,
-      "edge": 0.143214,
-      "z": -2.2435,
-      "liquidity": 81334.85445,
-      "volume24h": 136955.464956,
+      "token_id": "79397003434468715775480922117285203652110865791390656395657957066470661722480",
+      "market_slug": "will-the-carolina-hurricanes-win-the-2026-nhl-stanley-cup",
+      "question": "Will the Carolina Hurricanes win the 2026 NHL Stanley Cup?",
+      "outcome": "Yes",
+      "price": 0.405,
+      "fair": 0.532143,
+      "edge": 0.127143,
+      "z": -1.5064,
+      "liquidity": 201807.742,
+      "volume24h": 90056.909309,
       "tag_slugs": [
         "sports",
         "hockey",
@@ -52,16 +52,16 @@
       "end_date": "2026-06-30T00:00:00Z"
     },
     {
-      "token_id": "79397003434468715775480922117285203652110865791390656395657957066470661722480",
-      "market_slug": "will-the-carolina-hurricanes-win-the-2026-nhl-stanley-cup",
-      "question": "Will the Carolina Hurricanes win the 2026 NHL Stanley Cup?",
-      "outcome": "Yes",
-      "price": 0.415,
-      "fair": 0.553571,
-      "edge": 0.138571,
-      "z": -2.1962,
-      "liquidity": 66939.4397,
-      "volume24h": 42274.273891,
+      "token_id": "58534831224432332845742394199681128700782343287162911891204466367752298448751",
+      "market_slug": "will-the-vegas-golden-knights-win-the-2026-nhl-stanley-cup",
+      "question": "Will the Vegas Golden Knights win the 2026 NHL Stanley Cup?",
+      "outcome": "No",
+      "price": 0.412,
+      "fair": 0.535714,
+      "edge": 0.123714,
+      "z": -1.4739,
+      "liquidity": 223431.2504,
+      "volume24h": 28216.916273,
       "tag_slugs": [
         "sports",
         "hockey",
@@ -70,6 +70,45 @@
         "2026-nhl-playoffs"
       ],
       "end_date": "2026-06-30T00:00:00Z"
+    },
+    {
+      "token_id": "102227184035967850089766981958743064457339118173548431660886438726896222843254",
+      "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
+      "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
+      "outcome": "Yes",
+      "price": 0.4195,
+      "fair": 0.500071,
+      "edge": 0.080571,
+      "z": -0.4412,
+      "liquidity": 148984.11341,
+      "volume24h": 752474.253918,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
+    },
+    {
+      "token_id": "43189282757237035928728983357191721227271350782993575202022336640911924467379",
+      "market_slug": "will-any-2026-fifa-world-cup-game-scheduled-in-the-us-be-relocated-abroad",
+      "question": "Will any World Cup game scheduled in the U.S. be relocated abroad?",
+      "outcome": "Yes",
+      "price": 0.0395,
+      "fair": 0.082286,
+      "edge": 0.042786,
+      "z": -1.216,
+      "liquidity": 691.04846,
+      "volume24h": 155.986633,
+      "tag_slugs": [
+        "sports",
+        "pop-culture",
+        "soccer"
+      ],
+      "end_date": "2026-06-10T00:00:00Z"
     }
   ]
 }
