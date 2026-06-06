@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-06-05",
-  "generated_at_utc": "2026-06-05T03:19:13.867005+00:00",
+  "date": "2026-06-06",
+  "generated_at_utc": "2026-06-06T03:15:55.860643+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,36 +11,16 @@
   },
   "signals": [
     {
-      "token_id": "79397003434468715775480922117285203652110865791390656395657957066470661722480",
-      "market_slug": "will-the-carolina-hurricanes-win-the-2026-nhl-stanley-cup",
-      "question": "Will the Carolina Hurricanes win the 2026 NHL Stanley Cup?",
-      "outcome": "Yes",
-      "price": 0.365,
-      "fair": 0.505,
-      "edge": 0.14,
-      "z": -1.3451,
-      "liquidity": 47683.2318,
-      "volume24h": 196208.591529,
-      "tag_slugs": [
-        "sports",
-        "hockey",
-        "nhl",
-        "stanley-cup",
-        "2026-nhl-playoffs"
-      ],
-      "end_date": "2026-06-30T00:00:00Z"
-    },
-    {
       "token_id": "1770840559776249239623005379825945674336282130390798724203946923853499387834",
       "market_slug": "will-the-new-york-knicks-win-the-2026-nba-finals",
       "question": "Will the New York Knicks win the 2026 NBA Finals?",
       "outcome": "No",
-      "price": 0.4665,
-      "fair": 0.594429,
-      "edge": 0.127929,
-      "z": -1.3344,
-      "liquidity": 277649.63258,
-      "volume24h": 448786.630894,
+      "price": 0.2655,
+      "fair": 0.535071,
+      "edge": 0.269571,
+      "z": -1.8231,
+      "liquidity": 178267.97471,
+      "volume24h": 705979.386829,
       "tag_slugs": [
         "sports",
         "nba",
@@ -50,38 +30,18 @@
         "2026-nba-playoffs"
       ],
       "end_date": "2026-07-01T00:00:00Z"
-    },
-    {
-      "token_id": "58534831224432332845742394199681128700782343287162911891204466367752298448751",
-      "market_slug": "will-the-vegas-golden-knights-win-the-2026-nhl-stanley-cup",
-      "question": "Will the Vegas Golden Knights win the 2026 NHL Stanley Cup?",
-      "outcome": "No",
-      "price": 0.401,
-      "fair": 0.510714,
-      "edge": 0.109714,
-      "z": -1.152,
-      "liquidity": 52294.73018,
-      "volume24h": 224749.095793,
-      "tag_slugs": [
-        "sports",
-        "hockey",
-        "nhl",
-        "stanley-cup",
-        "2026-nhl-playoffs"
-      ],
-      "end_date": "2026-06-30T00:00:00Z"
     },
     {
       "token_id": "102227184035967850089766981958743064457339118173548431660886438726896222843254",
       "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
       "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
       "outcome": "Yes",
-      "price": 0.466,
-      "fair": 0.529786,
-      "edge": 0.063786,
-      "z": -0.423,
-      "liquidity": 245129.02127,
-      "volume24h": 476396.728552,
+      "price": 0.275,
+      "fair": 0.531571,
+      "edge": 0.256571,
+      "z": -1.7438,
+      "liquidity": 247050.26679,
+      "volume24h": 849419.37382,
       "tag_slugs": [
         "sports",
         "nba",
@@ -91,6 +51,46 @@
         "2026-nba-playoffs"
       ],
       "end_date": "2026-07-01T00:00:00Z"
+    },
+    {
+      "token_id": "40473977441010332007887229299980126707900816205713676157646215720073415416624",
+      "market_slug": "will-the-carolina-hurricanes-win-the-2026-nhl-stanley-cup",
+      "question": "Will the Carolina Hurricanes win the 2026 NHL Stanley Cup?",
+      "outcome": "No",
+      "price": 0.445,
+      "fair": 0.500714,
+      "edge": 0.055714,
+      "z": -0.561,
+      "liquidity": 158093.1498,
+      "volume24h": 20660.851217,
+      "tag_slugs": [
+        "sports",
+        "hockey",
+        "nhl",
+        "stanley-cup",
+        "2026-nhl-playoffs"
+      ],
+      "end_date": "2026-06-30T00:00:00Z"
+    },
+    {
+      "token_id": "68803485030073596962715540294172682212192134248970512695855620898253368033218",
+      "market_slug": "will-the-vegas-golden-knights-win-the-2026-nhl-stanley-cup",
+      "question": "Will the Vegas Golden Knights win the 2026 NHL Stanley Cup?",
+      "outcome": "Yes",
+      "price": 0.4465,
+      "fair": 0.494429,
+      "edge": 0.047929,
+      "z": -0.5258,
+      "liquidity": 121089.27791,
+      "volume24h": 14945.553695,
+      "tag_slugs": [
+        "sports",
+        "hockey",
+        "nhl",
+        "stanley-cup",
+        "2026-nhl-playoffs"
+      ],
+      "end_date": "2026-06-30T00:00:00Z"
     }
   ]
 }
