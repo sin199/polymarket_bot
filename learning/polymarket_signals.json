@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-06-11",
-  "generated_at_utc": "2026-06-11T03:17:03.153645+00:00",
+  "date": "2026-06-12",
+  "generated_at_utc": "2026-06-12T03:19:42.540209+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -11,58 +11,16 @@
   },
   "signals": [
     {
-      "token_id": "20257190540739490630509657713144742134547949967093643458458133445357169845406",
-      "market_slug": "will-the-new-york-knicks-win-the-2026-nba-finals",
-      "question": "Will the New York Knicks win the 2026 NBA Finals?",
-      "outcome": "Yes",
-      "price": 0.381,
-      "fair": 0.638929,
-      "edge": 0.257929,
-      "z": -1.7765,
-      "liquidity": 202359.46633,
-      "volume24h": 565841.603249,
-      "tag_slugs": [
-        "sports",
-        "nba",
-        "nba-finals",
-        "basketball",
-        "nba-champion",
-        "2026-nba-playoffs"
-      ],
-      "end_date": "2026-07-01T00:00:00Z"
-    },
-    {
-      "token_id": "12636035070565821048178968461063687179393834041535317885287743395873720755118",
-      "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
-      "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
-      "outcome": "No",
-      "price": 0.3965,
-      "fair": 0.643143,
-      "edge": 0.246643,
-      "z": -1.7503,
-      "liquidity": 237633.57828,
-      "volume24h": 469729.289791,
-      "tag_slugs": [
-        "sports",
-        "nba",
-        "nba-finals",
-        "basketball",
-        "nba-champion",
-        "2026-nba-playoffs"
-      ],
-      "end_date": "2026-07-01T00:00:00Z"
-    },
-    {
       "token_id": "68803485030073596962715540294172682212192134248970512695855620898253368033218",
       "market_slug": "will-the-vegas-golden-knights-win-the-2026-nhl-stanley-cup",
       "question": "Will the Vegas Golden Knights win the 2026 NHL Stanley Cup?",
       "outcome": "Yes",
-      "price": 0.417,
-      "fair": 0.526286,
-      "edge": 0.109286,
-      "z": -1.2003,
-      "liquidity": 214050.93862,
-      "volume24h": 49285.910751,
+      "price": 0.2095,
+      "fair": 0.470643,
+      "edge": 0.261143,
+      "z": -1.8229,
+      "liquidity": 121132.5859,
+      "volume24h": 67486.035661,
       "tag_slugs": [
         "sports",
         "hockey",
@@ -77,12 +35,12 @@
       "market_slug": "will-the-carolina-hurricanes-win-the-2026-nhl-stanley-cup",
       "question": "Will the Carolina Hurricanes win the 2026 NHL Stanley Cup?",
       "outcome": "No",
-      "price": 0.425,
-      "fair": 0.533571,
-      "edge": 0.108571,
-      "z": -1.119,
-      "liquidity": 256950.5155,
-      "volume24h": 123180.006171,
+      "price": 0.215,
+      "fair": 0.473571,
+      "edge": 0.258571,
+      "z": -1.8097,
+      "liquidity": 42706.2811,
+      "volume24h": 27570.372986,
       "tag_slugs": [
         "sports",
         "hockey",
@@ -91,6 +49,48 @@
         "2026-nhl-playoffs"
       ],
       "end_date": "2026-06-30T00:00:00Z"
+    },
+    {
+      "token_id": "1770840559776249239623005379825945674336282130390798724203946923853499387834",
+      "market_slug": "will-the-new-york-knicks-win-the-2026-nba-finals",
+      "question": "Will the New York Knicks win the 2026 NBA Finals?",
+      "outcome": "No",
+      "price": 0.201,
+      "fair": 0.323143,
+      "edge": 0.122143,
+      "z": -0.8269,
+      "liquidity": 425273.054,
+      "volume24h": 1408701.556304,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
+    },
+    {
+      "token_id": "102227184035967850089766981958743064457339118173548431660886438726896222843254",
+      "market_slug": "will-the-san-antonio-spurs-win-the-2026-nba-finals",
+      "question": "Will the San Antonio Spurs win the 2026 NBA Finals?",
+      "outcome": "Yes",
+      "price": 0.2005,
+      "fair": 0.318929,
+      "edge": 0.118429,
+      "z": -0.8319,
+      "liquidity": 461260.14091,
+      "volume24h": 1124715.476412,
+      "tag_slugs": [
+        "sports",
+        "nba",
+        "nba-finals",
+        "basketball",
+        "nba-champion",
+        "2026-nba-playoffs"
+      ],
+      "end_date": "2026-07-01T00:00:00Z"
     }
   ]
 }
