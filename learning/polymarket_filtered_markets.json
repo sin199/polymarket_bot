@@ -1,6 +1,6 @@
 {
-  "snapshot_time_utc": "2026-07-04T05:50:39.625340+00:00",
-  "date": "2026-07-04",
+  "snapshot_time_utc": "2026-07-05T06:10:06.855963+00:00",
+  "date": "2026-07-05",
   "source_snapshot": "/home/runner/work/polymarket_bot/polymarket_bot/learning/polymarket_daily_market_snapshot.json",
   "params": {
     "allowed_tags": [
@@ -15,16 +15,16 @@
     "intraday_max_hours": 24
   },
   "summary": {
-    "tokens": 34,
-    "markets": 17
+    "tokens": 28,
+    "markets": 14
   },
   "tokens": [
     {
-      "token_id": "30499731947464516579580181356221397335865912996104577000510883912653418218808",
-      "market_slug": "will-egypt-win-the-2026-fifa-world-cup",
-      "question": "Will Egypt win the 2026 FIFA World Cup?",
+      "token_id": "69910730841487615802736046038473620030754616421912831175284551372639933569112",
+      "market_slug": "will-morocco-win-the-2026-fifa-world-cup-464",
+      "question": "Will Morocco win the 2026 FIFA World Cup?",
       "outcome": "Yes",
-      "price": 0.0025,
+      "price": 0.0285,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -35,19 +35,65 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 14478774.011512,
-      "liquidity": 12465385.27257,
-      "open_interest": 67421934.825758,
+      "volume24h": 7947116.639436,
+      "liquidity": 1840739.66311,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 16.527677
+      "score": 15.629277
+    },
+    {
+      "token_id": "64291832879722161879651094688874074984529456778901604558632306686248535158725",
+      "market_slug": "will-morocco-win-the-2026-fifa-world-cup-464",
+      "question": "Will Morocco win the 2026 FIFA World Cup?",
+      "outcome": "No",
+      "price": 0.9715,
+      "end_date": "2026-07-20T00:00:00Z",
+      "end_ts": 1784505600,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "fifa-world-cup",
+        "2026-fifa-world-cup",
+        "hide-from-new",
+        "wc-tournament-futures"
+      ],
+      "volume24h": 7947116.639436,
+      "liquidity": 1840739.66311,
+      "open_interest": 67031834.827246,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 15.629277
+    },
+    {
+      "token_id": "30499731947464516579580181356221397335865912996104577000510883912653418218808",
+      "market_slug": "will-egypt-win-the-2026-fifa-world-cup",
+      "question": "Will Egypt win the 2026 FIFA World Cup?",
+      "outcome": "Yes",
+      "price": 0.0015,
+      "end_date": "2026-07-20T00:00:00Z",
+      "end_ts": 1784505600,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "fifa-world-cup",
+        "2026-fifa-world-cup",
+        "hide-from-new",
+        "wc-tournament-futures"
+      ],
+      "volume24h": 4113414.188315,
+      "liquidity": 10255634.6888,
+      "open_interest": 67031834.827246,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 15.597703
     },
     {
       "token_id": "65652065262666433168143828460188123377751865571317729312655170081534213236077",
       "market_slug": "will-egypt-win-the-2026-fifa-world-cup",
       "question": "Will Egypt win the 2026 FIFA World Cup?",
       "outcome": "No",
-      "price": 0.9975,
+      "price": 0.9985,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -58,65 +104,19 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 14478774.011512,
-      "liquidity": 12465385.27257,
-      "open_interest": 67421934.825758,
+      "volume24h": 4113414.188315,
+      "liquidity": 10255634.6888,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 16.527677
-    },
-    {
-      "token_id": "18812649149814341758733697580460697418474693998558159483117100240528657629879",
-      "market_slug": "will-argentina-win-the-2026-fifa-world-cup-245",
-      "question": "Will Argentina win the 2026 FIFA World Cup?",
-      "outcome": "Yes",
-      "price": 0.1725,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 5439109.9136,
-      "liquidity": 5756221.9867,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 15.64916
-    },
-    {
-      "token_id": "115428153746996892211798999366308897078723117634059783423375188043903703749062",
-      "market_slug": "will-argentina-win-the-2026-fifa-world-cup-245",
-      "question": "Will Argentina win the 2026 FIFA World Cup?",
-      "outcome": "No",
-      "price": 0.8275,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 5439109.9136,
-      "liquidity": 5756221.9867,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 15.64916
+      "score": 15.597703
     },
     {
       "token_id": "62131913648515148266463816694306031394539656598501514114816028349608560215534",
       "market_slug": "will-switzerland-win-the-2026-fifa-world-cup",
       "question": "Will Switzerland win the 2026 FIFA World Cup?",
       "outcome": "Yes",
-      "price": 0.0095,
+      "price": 0.0085,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -127,19 +127,19 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 5823547.611432,
-      "liquidity": 3302951.77503,
-      "open_interest": 67421934.825758,
+      "volume24h": 2548232.958881,
+      "liquidity": 9383552.35528,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.5581
+      "score": 15.240289
     },
     {
       "token_id": "45315272750116791836504013666029583517532908319286234834610455739871173419179",
       "market_slug": "will-switzerland-win-the-2026-fifa-world-cup",
       "question": "Will Switzerland win the 2026 FIFA World Cup?",
       "outcome": "No",
-      "price": 0.9905,
+      "price": 0.9915,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -150,19 +150,19 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 5823547.611432,
-      "liquidity": 3302951.77503,
-      "open_interest": 67421934.825758,
+      "volume24h": 2548232.958881,
+      "liquidity": 9383552.35528,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.5581
+      "score": 15.240289
     },
     {
-      "token_id": "4394372887385518214471608448209527405727552777602031099972143344338178308080",
-      "market_slug": "will-spain-win-the-2026-fifa-world-cup-963",
-      "question": "Will Spain win the 2026 FIFA World Cup?",
+      "token_id": "108233603819467706476318984012158651931658302669301887462181073562758483842092",
+      "market_slug": "will-france-win-the-2026-fifa-world-cup-924",
+      "question": "Will France win the 2026 FIFA World Cup?",
       "outcome": "Yes",
-      "price": 0.1235,
+      "price": 0.3575,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -173,19 +173,19 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 3054489.743308,
-      "liquidity": 8257475.42314,
-      "open_interest": 67421934.825758,
+      "volume24h": 2164426.734646,
+      "liquidity": 4281806.25788,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.335468
+      "score": 14.929872
     },
     {
-      "token_id": "112680630004798425069810935278212000865453267506345451433803052322987302357330",
-      "market_slug": "will-spain-win-the-2026-fifa-world-cup-963",
-      "question": "Will Spain win the 2026 FIFA World Cup?",
+      "token_id": "32270411694523539495262303868629477861017829722282576458031815333486368239544",
+      "market_slug": "will-france-win-the-2026-fifa-world-cup-924",
+      "question": "Will France win the 2026 FIFA World Cup?",
       "outcome": "No",
-      "price": 0.8765,
+      "price": 0.6425,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -196,19 +196,19 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 3054489.743308,
-      "liquidity": 8257475.42314,
-      "open_interest": 67421934.825758,
+      "volume24h": 2164426.734646,
+      "liquidity": 4281806.25788,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.335468
+      "score": 14.929872
     },
     {
-      "token_id": "30815807067456631524510535002617106205417832891402132396713720656146245200000",
-      "market_slug": "will-belgium-win-the-2026-fifa-world-cup-358",
-      "question": "Will Belgium win the 2026 FIFA World Cup?",
+      "token_id": "18812649149814341758733697580460697418474693998558159483117100240528657629879",
+      "market_slug": "will-argentina-win-the-2026-fifa-world-cup-245",
+      "question": "Will Argentina win the 2026 FIFA World Cup?",
       "outcome": "Yes",
-      "price": 0.0115,
+      "price": 0.1675,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -219,19 +219,19 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 3828449.191932,
-      "liquidity": 3866281.50167,
-      "open_interest": 67421934.825758,
+      "volume24h": 2013435.712455,
+      "liquidity": 4538968.29474,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.303854
+      "score": 14.893834
     },
     {
-      "token_id": "71145888994888153292442623019750517622535407476309461406574461229898137896934",
-      "market_slug": "will-belgium-win-the-2026-fifa-world-cup-358",
-      "question": "Will Belgium win the 2026 FIFA World Cup?",
+      "token_id": "115428153746996892211798999366308897078723117634059783423375188043903703749062",
+      "market_slug": "will-argentina-win-the-2026-fifa-world-cup-245",
+      "question": "Will Argentina win the 2026 FIFA World Cup?",
       "outcome": "No",
-      "price": 0.9885,
+      "price": 0.8325,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -242,19 +242,19 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 3828449.191932,
-      "liquidity": 3866281.50167,
-      "open_interest": 67421934.825758,
+      "volume24h": 2013435.712455,
+      "liquidity": 4538968.29474,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.303854
+      "score": 14.893834
     },
     {
-      "token_id": "45415751658241142530386585138386640503488308219341470020075667342738719018629",
-      "market_slug": "will-portugal-win-the-2026-fifa-world-cup-912",
-      "question": "Will Portugal win the 2026 FIFA World Cup?",
+      "token_id": "94603648636330087039501304492699481091005420017442244191603206509188088089447",
+      "market_slug": "will-usa-win-the-2026-fifa-world-cup-467",
+      "question": "Will USA win the 2026 FIFA World Cup?",
       "outcome": "Yes",
-      "price": 0.0615,
+      "price": 0.0255,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -265,19 +265,19 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 3134286.052284,
-      "liquidity": 4330724.03881,
-      "open_interest": 67421934.825758,
+      "volume24h": 2331075.105211,
+      "liquidity": 2682006.19402,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.192174
+      "score": 14.864841
     },
     {
-      "token_id": "31940783580344558651011323787577288681658737625185216525249046282994042503801",
-      "market_slug": "will-portugal-win-the-2026-fifa-world-cup-912",
-      "question": "Will Portugal win the 2026 FIFA World Cup?",
+      "token_id": "45270201343463663182019040935560267543606888663369415494551943549463253748361",
+      "market_slug": "will-usa-win-the-2026-fifa-world-cup-467",
+      "question": "Will USA win the 2026 FIFA World Cup?",
       "outcome": "No",
-      "price": 0.9385,
+      "price": 0.9745,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -288,12 +288,104 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 3134286.052284,
-      "liquidity": 4330724.03881,
-      "open_interest": 67421934.825758,
+      "volume24h": 2331075.105211,
+      "liquidity": 2682006.19402,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.192174
+      "score": 14.864841
+    },
+    {
+      "token_id": "22587775301869146748237913050505932485648958481571808324285560650057390882036",
+      "market_slug": "will-mexico-win-the-2026-fifa-world-cup-529",
+      "question": "Will Mexico win the 2026 FIFA World Cup?",
+      "outcome": "Yes",
+      "price": 0.0345,
+      "end_date": "2026-07-20T00:00:00Z",
+      "end_ts": 1784505600,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "fifa-world-cup",
+        "2026-fifa-world-cup",
+        "hide-from-new",
+        "wc-tournament-futures"
+      ],
+      "volume24h": 2320716.74922,
+      "liquidity": 1333346.3999,
+      "open_interest": 67031834.827246,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 14.687006
+    },
+    {
+      "token_id": "89041006475364789358805026139650677807087698981377208157664917554760333198878",
+      "market_slug": "will-mexico-win-the-2026-fifa-world-cup-529",
+      "question": "Will Mexico win the 2026 FIFA World Cup?",
+      "outcome": "No",
+      "price": 0.9655,
+      "end_date": "2026-07-20T00:00:00Z",
+      "end_ts": 1784505600,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "fifa-world-cup",
+        "2026-fifa-world-cup",
+        "hide-from-new",
+        "wc-tournament-futures"
+      ],
+      "volume24h": 2320716.74922,
+      "liquidity": 1333346.3999,
+      "open_interest": 67031834.827246,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 14.687006
+    },
+    {
+      "token_id": "115556263888245616435851357148058235707004733438163639091106356867234218207169",
+      "market_slug": "will-england-win-the-2026-fifa-world-cup-937",
+      "question": "Will England win the 2026 FIFA World Cup?",
+      "outcome": "Yes",
+      "price": 0.0675,
+      "end_date": "2026-07-20T00:00:00Z",
+      "end_ts": 1784505600,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "fifa-world-cup",
+        "2026-fifa-world-cup",
+        "hide-from-new",
+        "wc-tournament-futures"
+      ],
+      "volume24h": 2030099.570292,
+      "liquidity": 1866303.21306,
+      "open_interest": 67031834.827246,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 14.677419
+    },
+    {
+      "token_id": "77121637225348873006259930776623502125079210522997384841464684944292365296940",
+      "market_slug": "will-england-win-the-2026-fifa-world-cup-937",
+      "question": "Will England win the 2026 FIFA World Cup?",
+      "outcome": "No",
+      "price": 0.9325,
+      "end_date": "2026-07-20T00:00:00Z",
+      "end_ts": 1784505600,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "fifa-world-cup",
+        "2026-fifa-world-cup",
+        "hide-from-new",
+        "wc-tournament-futures"
+      ],
+      "volume24h": 2030099.570292,
+      "liquidity": 1866303.21306,
+      "open_interest": 67031834.827246,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 14.677419
     },
     {
       "token_id": "98803390175521456712653678280474920637934596234667490983228578374641217211132",
@@ -311,12 +403,12 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 4401146.961577,
-      "liquidity": 1516965.52746,
-      "open_interest": 67421934.825758,
+      "volume24h": 1800521.34153,
+      "liquidity": 1692543.76487,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.167543
+      "score": 14.568981
     },
     {
       "token_id": "66826965351166675155887515167306086307412332225034738589879767944935462342380",
@@ -334,19 +426,19 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 4401146.961577,
-      "liquidity": 1516965.52746,
-      "open_interest": 67421934.825758,
+      "volume24h": 1800521.34153,
+      "liquidity": 1692543.76487,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.167543
+      "score": 14.568981
     },
     {
-      "token_id": "108233603819467706476318984012158651931658302669301887462181073562758483842092",
-      "market_slug": "will-france-win-the-2026-fifa-world-cup-924",
-      "question": "Will France win the 2026 FIFA World Cup?",
+      "token_id": "30815807067456631524510535002617106205417832891402132396713720656146245200000",
+      "market_slug": "will-belgium-win-the-2026-fifa-world-cup-358",
+      "question": "Will Belgium win the 2026 FIFA World Cup?",
       "outcome": "Yes",
-      "price": 0.3435,
+      "price": 0.0125,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -357,19 +449,19 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 2434831.784834,
-      "liquidity": 7555108.96216,
-      "open_interest": 67421934.825758,
+      "volume24h": 1437422.528016,
+      "liquidity": 3122767.30114,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.15453
+      "score": 14.564446
     },
     {
-      "token_id": "32270411694523539495262303868629477861017829722282576458031815333486368239544",
-      "market_slug": "will-france-win-the-2026-fifa-world-cup-924",
-      "question": "Will France win the 2026 FIFA World Cup?",
+      "token_id": "71145888994888153292442623019750517622535407476309461406574461229898137896934",
+      "market_slug": "will-belgium-win-the-2026-fifa-world-cup-358",
+      "question": "Will Belgium win the 2026 FIFA World Cup?",
       "outcome": "No",
-      "price": 0.6565,
+      "price": 0.9875,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -380,19 +472,19 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 2434831.784834,
-      "liquidity": 7555108.96216,
-      "open_interest": 67421934.825758,
+      "volume24h": 1437422.528016,
+      "liquidity": 3122767.30114,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.15453
+      "score": 14.564446
     },
     {
-      "token_id": "43907673646206657865778036957293730446366626078011238443367990170655175896145",
-      "market_slug": "will-ghana-win-the-2026-fifa-world-cup",
-      "question": "Will Ghana win the 2026 FIFA World Cup?",
+      "token_id": "4394372887385518214471608448209527405727552777602031099972143344338178308080",
+      "market_slug": "will-spain-win-the-2026-fifa-world-cup-963",
+      "question": "Will Spain win the 2026 FIFA World Cup?",
       "outcome": "Yes",
-      "price": 0.0005,
+      "price": 0.1245,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -403,19 +495,19 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 2113425.53,
-      "liquidity": 10823770.86367,
-      "open_interest": 67421934.825758,
+      "volume24h": 1260544.463126,
+      "liquidity": 4187153.11959,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.145313
+      "score": 14.545855
     },
     {
-      "token_id": "10398766811303655595339782235864350348828881761515262235130136230008770201075",
-      "market_slug": "will-ghana-win-the-2026-fifa-world-cup",
-      "question": "Will Ghana win the 2026 FIFA World Cup?",
+      "token_id": "112680630004798425069810935278212000865453267506345451433803052322987302357330",
+      "market_slug": "will-spain-win-the-2026-fifa-world-cup-963",
+      "question": "Will Spain win the 2026 FIFA World Cup?",
       "outcome": "No",
-      "price": 0.9995,
+      "price": 0.8755,
       "end_date": "2026-07-20T00:00:00Z",
       "end_ts": 1784505600,
       "tag_slugs": [
@@ -426,334 +518,12 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 2113425.53,
-      "liquidity": 10823770.86367,
-      "open_interest": 67421934.825758,
+      "volume24h": 1260544.463126,
+      "liquidity": 4187153.11959,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 15.145313
-    },
-    {
-      "token_id": "115556263888245616435851357148058235707004733438163639091106356867234218207169",
-      "market_slug": "will-england-win-the-2026-fifa-world-cup-937",
-      "question": "Will England win the 2026 FIFA World Cup?",
-      "outcome": "Yes",
-      "price": 0.0695,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 2629500.255687,
-      "liquidity": 4681812.68083,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 15.088736
-    },
-    {
-      "token_id": "77121637225348873006259930776623502125079210522997384841464684944292365296940",
-      "market_slug": "will-england-win-the-2026-fifa-world-cup-937",
-      "question": "Will England win the 2026 FIFA World Cup?",
-      "outcome": "No",
-      "price": 0.9305,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 2629500.255687,
-      "liquidity": 4681812.68083,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 15.088736
-    },
-    {
-      "token_id": "22587775301869146748237913050505932485648958481571808324285560650057390882036",
-      "market_slug": "will-mexico-win-the-2026-fifa-world-cup-529",
-      "question": "Will Mexico win the 2026 FIFA World Cup?",
-      "outcome": "Yes",
-      "price": 0.0335,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 3600648.130286,
-      "liquidity": 1256798.72277,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 14.979981
-    },
-    {
-      "token_id": "89041006475364789358805026139650677807087698981377208157664917554760333198878",
-      "market_slug": "will-mexico-win-the-2026-fifa-world-cup-529",
-      "question": "Will Mexico win the 2026 FIFA World Cup?",
-      "outcome": "No",
-      "price": 0.9665,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 3600648.130286,
-      "liquidity": 1256798.72277,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 14.979981
-    },
-    {
-      "token_id": "27576533317283401577758999384642760405921738493660383550832555714312627457443",
-      "market_slug": "will-brazil-win-the-2026-fifa-world-cup-183",
-      "question": "Will Brazil win the 2026 FIFA World Cup?",
-      "outcome": "Yes",
-      "price": 0.0625,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 2109748.703203,
-      "liquidity": 3942480.23563,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 14.89161
-    },
-    {
-      "token_id": "52986718774908357330412653486471347449818893503063830313445318937088822580057",
-      "market_slug": "will-brazil-win-the-2026-fifa-world-cup-183",
-      "question": "Will Brazil win the 2026 FIFA World Cup?",
-      "outcome": "No",
-      "price": 0.9375,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 2109748.703203,
-      "liquidity": 3942480.23563,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 14.89161
-    },
-    {
-      "token_id": "94603648636330087039501304492699481091005420017442244191603206509188088089447",
-      "market_slug": "will-usa-win-the-2026-fifa-world-cup-467",
-      "question": "Will USA win the 2026 FIFA World Cup?",
-      "outcome": "Yes",
-      "price": 0.0245,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 2101174.287448,
-      "liquidity": 3203032.55752,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 14.836831
-    },
-    {
-      "token_id": "45270201343463663182019040935560267543606888663369415494551943549463253748361",
-      "market_slug": "will-usa-win-the-2026-fifa-world-cup-467",
-      "question": "Will USA win the 2026 FIFA World Cup?",
-      "outcome": "No",
-      "price": 0.9755,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 2101174.287448,
-      "liquidity": 3203032.55752,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 14.836831
-    },
-    {
-      "token_id": "93165696161088512376930999170413968261015485018106746563527821398897374023845",
-      "market_slug": "will-paraguay-win-the-2026-fifa-world-cup-967",
-      "question": "Will Paraguay win the 2026 FIFA World Cup?",
-      "outcome": "Yes",
-      "price": 0.0015,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 1330765.12,
-      "liquidity": 10842033.58832,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 14.821945
-    },
-    {
-      "token_id": "64564930076241670294516403352804569921660004975706088367725793399153499601932",
-      "market_slug": "will-paraguay-win-the-2026-fifa-world-cup-967",
-      "question": "Will Paraguay win the 2026 FIFA World Cup?",
-      "outcome": "No",
-      "price": 0.9985,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 1330765.12,
-      "liquidity": 10842033.58832,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 14.821945
-    },
-    {
-      "token_id": "99303605181956827630838461879484468077121754034387765735989859308848389894408",
-      "market_slug": "will-canada-win-the-2026-fifa-world-cup-755",
-      "question": "Will Canada win the 2026 FIFA World Cup?",
-      "outcome": "Yes",
-      "price": 0.0025,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 1368423.640472,
-      "liquidity": 9565146.70281,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 14.810153
-    },
-    {
-      "token_id": "69727421603231227453181655442677441322028725849495647325726292556190704508348",
-      "market_slug": "will-canada-win-the-2026-fifa-world-cup-755",
-      "question": "Will Canada win the 2026 FIFA World Cup?",
-      "outcome": "No",
-      "price": 0.9975,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 1368423.640472,
-      "liquidity": 9565146.70281,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 14.810153
-    },
-    {
-      "token_id": "69910730841487615802736046038473620030754616421912831175284551372639933569112",
-      "market_slug": "will-morocco-win-the-2026-fifa-world-cup-464",
-      "question": "Will Morocco win the 2026 FIFA World Cup?",
-      "outcome": "Yes",
-      "price": 0.0255,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 2108262.21394,
-      "liquidity": 1965161.32965,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 14.717058
-    },
-    {
-      "token_id": "64291832879722161879651094688874074984529456778901604558632306686248535158725",
-      "market_slug": "will-morocco-win-the-2026-fifa-world-cup-464",
-      "question": "Will Morocco win the 2026 FIFA World Cup?",
-      "outcome": "No",
-      "price": 0.9745,
-      "end_date": "2026-07-20T00:00:00Z",
-      "end_ts": 1784505600,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "volume24h": 2108262.21394,
-      "liquidity": 1965161.32965,
-      "open_interest": 67421934.825758,
-      "tick_size": 0.001,
-      "min_size": 5.0,
-      "score": 14.717058
+      "score": 14.545855
     },
     {
       "token_id": "60447443643099453130956385288904175887233107411078568881602330835010340506057",
@@ -771,12 +541,12 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 1657395.762547,
-      "liquidity": 3506042.11368,
-      "open_interest": 67421934.825758,
+      "volume24h": 1286276.665598,
+      "liquidity": 3209618.53613,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 14.693355
+      "score": 14.493534
     },
     {
       "token_id": "111538579557239934343870815626480092245052857494675784434731223739153238373070",
@@ -794,12 +564,104 @@
         "hide-from-new",
         "wc-tournament-futures"
       ],
-      "volume24h": 1657395.762547,
-      "liquidity": 3506042.11368,
-      "open_interest": 67421934.825758,
+      "volume24h": 1286276.665598,
+      "liquidity": 3209618.53613,
+      "open_interest": 67031834.827246,
       "tick_size": 0.001,
       "min_size": 5.0,
-      "score": 14.693355
+      "score": 14.493534
+    },
+    {
+      "token_id": "45415751658241142530386585138386640503488308219341470020075667342738719018629",
+      "market_slug": "will-portugal-win-the-2026-fifa-world-cup-912",
+      "question": "Will Portugal win the 2026 FIFA World Cup?",
+      "outcome": "Yes",
+      "price": 0.0595,
+      "end_date": "2026-07-20T00:00:00Z",
+      "end_ts": 1784505600,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "fifa-world-cup",
+        "2026-fifa-world-cup",
+        "hide-from-new",
+        "wc-tournament-futures"
+      ],
+      "volume24h": 1590340.755414,
+      "liquidity": 1488587.20514,
+      "open_interest": 67031834.827246,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 14.44999
+    },
+    {
+      "token_id": "31940783580344558651011323787577288681658737625185216525249046282994042503801",
+      "market_slug": "will-portugal-win-the-2026-fifa-world-cup-912",
+      "question": "Will Portugal win the 2026 FIFA World Cup?",
+      "outcome": "No",
+      "price": 0.9405,
+      "end_date": "2026-07-20T00:00:00Z",
+      "end_ts": 1784505600,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "fifa-world-cup",
+        "2026-fifa-world-cup",
+        "hide-from-new",
+        "wc-tournament-futures"
+      ],
+      "volume24h": 1590340.755414,
+      "liquidity": 1488587.20514,
+      "open_interest": 67031834.827246,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 14.44999
+    },
+    {
+      "token_id": "27576533317283401577758999384642760405921738493660383550832555714312627457443",
+      "market_slug": "will-brazil-win-the-2026-fifa-world-cup-183",
+      "question": "Will Brazil win the 2026 FIFA World Cup?",
+      "outcome": "Yes",
+      "price": 0.0665,
+      "end_date": "2026-07-20T00:00:00Z",
+      "end_ts": 1784505600,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "fifa-world-cup",
+        "2026-fifa-world-cup",
+        "hide-from-new",
+        "wc-tournament-futures"
+      ],
+      "volume24h": 1105439.233346,
+      "liquidity": 969773.86047,
+      "open_interest": 67031834.827246,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 14.088267
+    },
+    {
+      "token_id": "52986718774908357330412653486471347449818893503063830313445318937088822580057",
+      "market_slug": "will-brazil-win-the-2026-fifa-world-cup-183",
+      "question": "Will Brazil win the 2026 FIFA World Cup?",
+      "outcome": "No",
+      "price": 0.9335,
+      "end_date": "2026-07-20T00:00:00Z",
+      "end_ts": 1784505600,
+      "tag_slugs": [
+        "sports",
+        "soccer",
+        "fifa-world-cup",
+        "2026-fifa-world-cup",
+        "hide-from-new",
+        "wc-tournament-futures"
+      ],
+      "volume24h": 1105439.233346,
+      "liquidity": 969773.86047,
+      "open_interest": 67031834.827246,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 14.088267
     }
   ]
 }

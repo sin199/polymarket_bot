@@ -1,5 +1,5 @@
 {
-  "snapshot_time_utc": "2026-07-04T05:50:39.234281+00:00",
+  "snapshot_time_utc": "2026-07-05T06:10:06.449803+00:00",
   "source": {
     "website": "https://polymarket.com",
     "gamma_api": "https://gamma-api.polymarket.com/events"
@@ -7,1519 +7,1499 @@
   "summary": {
     "active_events_scanned": 100,
     "tradable_events": 100,
-    "tradable_markets": 409,
-    "tradable_categories": 166
+    "tradable_markets": 407,
+    "tradable_categories": 167
   },
   "categories": [
     {
       "slug": "soccer",
       "label": "Soccer",
       "tradable_events": 2,
-      "tradable_markets": 42,
-      "volume24h_sum": 89023436.3352,
-      "liquidity_sum": 97743746.3703,
-      "open_interest_sum": 67699902.804,
-      "learning_score": 17.564212
+      "tradable_markets": 39,
+      "volume24h_sum": 42450292.5706,
+      "liquidity_sum": 52814612.3053,
+      "open_interest_sum": 67310548.0495,
+      "learning_score": 17.00478
     },
     {
       "slug": "sports",
       "label": "Sports",
       "tradable_events": 1,
-      "tradable_markets": 17,
-      "volume24h_sum": 88990200.2399,
-      "liquidity_sum": 96858117.8525,
-      "open_interest_sum": 67421934.8258,
-      "learning_score": 17.517136
+      "tradable_markets": 14,
+      "volume24h_sum": 42401147.2484,
+      "liquidity_sum": 51932956.7895,
+      "open_interest_sum": 67031834.8272,
+      "learning_score": 16.949486
     },
     {
       "slug": "fifa-world-cup",
       "label": "FIFA World Cup",
       "tradable_events": 1,
-      "tradable_markets": 17,
-      "volume24h_sum": 88990200.2399,
-      "liquidity_sum": 96858117.8525,
-      "open_interest_sum": 67421934.8258,
-      "learning_score": 17.517136
+      "tradable_markets": 14,
+      "volume24h_sum": 42401147.2484,
+      "liquidity_sum": 51932956.7895,
+      "open_interest_sum": 67031834.8272,
+      "learning_score": 16.949486
     },
     {
       "slug": "2026-fifa-world-cup",
       "label": "2026 FIFA World Cup",
       "tradable_events": 1,
-      "tradable_markets": 17,
-      "volume24h_sum": 88990200.2399,
-      "liquidity_sum": 96858117.8525,
-      "open_interest_sum": 67421934.8258,
-      "learning_score": 17.517136
+      "tradable_markets": 14,
+      "volume24h_sum": 42401147.2484,
+      "liquidity_sum": 51932956.7895,
+      "open_interest_sum": 67031834.8272,
+      "learning_score": 16.949486
     },
     {
       "slug": "hide-from-new",
       "label": "Hide From New",
       "tradable_events": 1,
-      "tradable_markets": 17,
-      "volume24h_sum": 88990200.2399,
-      "liquidity_sum": 96858117.8525,
-      "open_interest_sum": 67421934.8258,
-      "learning_score": 17.517136
+      "tradable_markets": 14,
+      "volume24h_sum": 42401147.2484,
+      "liquidity_sum": 51932956.7895,
+      "open_interest_sum": 67031834.8272,
+      "learning_score": 16.949486
     },
     {
       "slug": "wc-tournament-futures",
       "label": "Tournament Futures",
       "tradable_events": 1,
-      "tradable_markets": 17,
-      "volume24h_sum": 88990200.2399,
-      "liquidity_sum": 96858117.8525,
-      "open_interest_sum": 67421934.8258,
-      "learning_score": 17.517136
+      "tradable_markets": 14,
+      "volume24h_sum": 42401147.2484,
+      "liquidity_sum": 51932956.7895,
+      "open_interest_sum": 67031834.8272,
+      "learning_score": 16.949486
     },
     {
       "slug": "politics",
       "label": "Politics",
-      "tradable_events": 65,
-      "tradable_markets": 288,
-      "volume24h_sum": 4120173.0925,
-      "liquidity_sum": 173050743.3417,
-      "open_interest_sum": 109339051.9894,
-      "learning_score": 16.366248
+      "tradable_events": 66,
+      "tradable_markets": 290,
+      "volume24h_sum": 2191459.7286,
+      "liquidity_sum": 174537287.5446,
+      "open_interest_sum": 107953961.5033,
+      "learning_score": 16.051583
     },
     {
       "slug": "earn-4",
       "label": "Earn 4%",
       "tradable_events": 15,
       "tradable_markets": 137,
-      "volume24h_sum": 3334870.1836,
-      "liquidity_sum": 154357358.7718,
-      "open_interest_sum": 104739225.6989,
-      "learning_score": 16.182817
+      "volume24h_sum": 1937548.6178,
+      "liquidity_sum": 155087370.3342,
+      "open_interest_sum": 103298290.4671,
+      "learning_score": 15.910649
     },
     {
       "slug": "world-elections",
       "label": "World Elections",
       "tradable_events": 6,
       "tradable_markets": 138,
-      "volume24h_sum": 2590262.7457,
-      "liquidity_sum": 158916676.5231,
-      "open_interest_sum": 86719929.2434,
-      "learning_score": 16.037255
+      "volume24h_sum": 1492238.0373,
+      "liquidity_sum": 159222461.8567,
+      "open_interest_sum": 84862981.6426,
+      "learning_score": 15.758844
     },
     {
       "slug": "elections",
       "label": "Elections",
-      "tradable_events": 28,
-      "tradable_markets": 206,
-      "volume24h_sum": 2146170.0815,
-      "liquidity_sum": 158107543.5431,
-      "open_interest_sum": 86936460.1901,
-      "learning_score": 15.961973
+      "tradable_events": 29,
+      "tradable_markets": 208,
+      "volume24h_sum": 1401692.9033,
+      "liquidity_sum": 159323641.859,
+      "open_interest_sum": 85435758.5562,
+      "learning_score": 15.749138
     },
     {
       "slug": "us-presidential-election",
       "label": "US Election",
-      "tradable_events": 27,
-      "tradable_markets": 205,
-      "volume24h_sum": 2146020.0815,
-      "liquidity_sum": 158100236.8283,
-      "open_interest_sum": 86932786.305,
-      "learning_score": 15.961676
+      "tradable_events": 28,
+      "tradable_markets": 207,
+      "volume24h_sum": 1401692.9033,
+      "liquidity_sum": 159308893.7819,
+      "open_interest_sum": 85432134.9339,
+      "learning_score": 15.748865
     },
     {
       "slug": "united-states",
       "label": "United States",
       "tradable_events": 6,
       "tradable_markets": 126,
-      "volume24h_sum": 2123791.8255,
-      "liquidity_sum": 150195297.9435,
-      "open_interest_sum": 84801373.6749,
-      "learning_score": 15.913174
+      "volume24h_sum": 1388919.5628,
+      "liquidity_sum": 150679067.8667,
+      "open_interest_sum": 82924617.5216,
+      "learning_score": 15.698443
     },
     {
       "slug": "global-elections",
       "label": "Global Elections",
       "tradable_events": 10,
       "tradable_markets": 107,
-      "volume24h_sum": 1960042.3074,
-      "liquidity_sum": 95389479.886,
-      "open_interest_sum": 76880319.0588,
-      "learning_score": 15.714053
+      "volume24h_sum": 935018.9094,
+      "liquidity_sum": 95554735.3997,
+      "open_interest_sum": 75368019.0207,
+      "learning_score": 15.341515
     },
     {
       "slug": "primaries",
       "label": "Primaries",
       "tradable_events": 3,
       "tradable_markets": 89,
-      "volume24h_sum": 1342430.4556,
-      "liquidity_sum": 111422047.9343,
-      "open_interest_sum": 20078176.6571,
-      "learning_score": 15.360909
+      "volume24h_sum": 919079.0936,
+      "liquidity_sum": 111879857.9633,
+      "open_interest_sum": 19649469.5005,
+      "learning_score": 15.16947
     },
     {
       "slug": "main-election",
       "label": "Main Election",
       "tradable_events": 5,
       "tradable_markets": 63,
-      "volume24h_sum": 1257116.6846,
-      "liquidity_sum": 48486276.9693,
-      "open_interest_sum": 68397642.0507,
-      "learning_score": 15.245275
-    },
-    {
-      "slug": "world",
-      "label": "World",
-      "tradable_events": 33,
-      "tradable_markets": 63,
-      "volume24h_sum": 2081638.3475,
-      "liquidity_sum": 14435848.1943,
-      "open_interest_sum": 24763143.8793,
-      "learning_score": 14.981575
+      "volume24h_sum": 585513.6932,
+      "liquidity_sum": 48486738.134,
+      "open_interest_sum": 66953839.6857,
+      "learning_score": 14.860035
     },
     {
       "slug": "president",
       "label": "President",
       "tradable_events": 1,
       "tradable_markets": 37,
-      "volume24h_sum": 763146.2919,
-      "liquidity_sum": 36988164.7177,
-      "open_interest_sum": 58685658.2215,
-      "learning_score": 14.865471
+      "volume24h_sum": 417880.6381,
+      "liquidity_sum": 37110243.469,
+      "open_interest_sum": 57243037.0735,
+      "learning_score": 14.5616
+    },
+    {
+      "slug": "world",
+      "label": "World",
+      "tradable_events": 33,
+      "tradable_markets": 63,
+      "volume24h_sum": 808186.5707,
+      "liquidity_sum": 14684330.7297,
+      "open_interest_sum": 24880893.665,
+      "learning_score": 14.514348
     },
     {
       "slug": "geopolitics",
       "label": "Geopolitics",
       "tradable_events": 26,
       "tradable_markets": 31,
-      "volume24h_sum": 1592406.0815,
-      "liquidity_sum": 4684574.0924,
-      "open_interest_sum": 20989526.8881,
-      "learning_score": 14.450531
+      "volume24h_sum": 691693.5497,
+      "liquidity_sum": 4985143.6838,
+      "open_interest_sum": 21106885.4718,
+      "learning_score": 14.053095
     },
     {
       "slug": "ukraine",
       "label": "Ukraine",
       "tradable_events": 13,
       "tradable_markets": 18,
-      "volume24h_sum": 1380683.6429,
-      "liquidity_sum": 3308647.204,
-      "open_interest_sum": 11178542.6906,
-      "learning_score": 14.154308
+      "volume24h_sum": 640482.2484,
+      "liquidity_sum": 3351980.6727,
+      "open_interest_sum": 11336123.8046,
+      "learning_score": 13.776256
     },
     {
       "slug": "russia",
       "label": "Russia",
       "tradable_events": 4,
       "tradable_markets": 4,
-      "volume24h_sum": 1200320.8399,
-      "liquidity_sum": 2827359.7959,
-      "open_interest_sum": 9924673.4012,
-      "learning_score": 13.952558
-    },
-    {
-      "slug": "brazil",
-      "label": "Brazil",
-      "tradable_events": 3,
-      "tradable_markets": 27,
-      "volume24h_sum": 476951.2531,
-      "liquidity_sum": 9708718.5753,
-      "open_interest_sum": 3717901.1269,
-      "learning_score": 13.800057
+      "volume24h_sum": 525466.6468,
+      "liquidity_sum": 2744798.8891,
+      "open_interest_sum": 10046963.8412,
+      "learning_score": 13.532477
     },
     {
       "slug": "putin",
       "label": "putin",
       "tradable_events": 3,
       "tradable_markets": 3,
-      "volume24h_sum": 994078.1529,
-      "liquidity_sum": 2353984.3415,
-      "open_interest_sum": 8697389.6429,
-      "learning_score": 13.772367
+      "volume24h_sum": 488908.3111,
+      "liquidity_sum": 2317489.6932,
+      "open_interest_sum": 8796496.9847,
+      "learning_score": 13.414559
+    },
+    {
+      "slug": "brazil",
+      "label": "Brazil",
+      "tradable_events": 3,
+      "tradable_markets": 27,
+      "volume24h_sum": 112431.8961,
+      "liquidity_sum": 9623863.9127,
+      "open_interest_sum": 3719278.7965,
+      "learning_score": 13.074949
     },
     {
       "slug": "macro-election-2",
       "label": "Macro Election 2",
       "tradable_events": 1,
       "tradable_markets": 17,
-      "volume24h_sum": 474885.1211,
-      "liquidity_sum": 9589431.0093,
-      "open_interest_sum": 3597368.1502,
-      "learning_score": 13.767142
+      "volume24h_sum": 112139.9686,
+      "liquidity_sum": 9423338.1676,
+      "open_interest_sum": 3598827.7225,
+      "learning_score": 13.040302
     },
     {
       "slug": "finance",
       "label": "Finance",
       "tradable_events": 4,
       "tradable_markets": 23,
-      "volume24h_sum": 162990.6115,
-      "liquidity_sum": 3538363.0871,
-      "open_interest_sum": 1639350.8556,
-      "learning_score": 12.829854
+      "volume24h_sum": 114734.5362,
+      "liquidity_sum": 3325485.9811,
+      "open_interest_sum": 1649812.0789,
+      "learning_score": 12.636659
     },
     {
       "slug": "business",
       "label": "Business",
       "tradable_events": 3,
       "tradable_markets": 15,
-      "volume24h_sum": 159593.2049,
-      "liquidity_sum": 3430519.2409,
-      "open_interest_sum": 1827892.0749,
-      "learning_score": 12.806092
+      "volume24h_sum": 115492.9062,
+      "liquidity_sum": 3216658.2406,
+      "open_interest_sum": 1839700.7224,
+      "learning_score": 12.626039
     },
     {
       "slug": "economy",
       "label": "Economy",
       "tradable_events": 2,
       "tradable_markets": 14,
-      "volume24h_sum": 159548.5677,
-      "liquidity_sum": 3426220.6728,
-      "open_interest_sum": 1778410.3809,
-      "learning_score": 12.798233
+      "volume24h_sum": 115472.3062,
+      "liquidity_sum": 3212803.5622,
+      "open_interest_sum": 1790234.5784,
+      "learning_score": 12.618275
     },
     {
       "slug": "economic-policy",
       "label": "Economic Policy",
       "tradable_events": 2,
       "tradable_markets": 14,
-      "volume24h_sum": 159548.5677,
-      "liquidity_sum": 3426220.6728,
-      "open_interest_sum": 1778410.3809,
-      "learning_score": 12.798233
+      "volume24h_sum": 115472.3062,
+      "liquidity_sum": 3212803.5622,
+      "open_interest_sum": 1790234.5784,
+      "learning_score": 12.618275
     },
     {
       "slug": "rewards-200-4pt5-50",
       "label": "Rewards 200, 4.5, 50 Deprec",
       "tradable_events": 1,
       "tradable_markets": 13,
-      "volume24h_sum": 159146.9559,
-      "liquidity_sum": 3389922.2573,
-      "open_interest_sum": 1510237.3821,
-      "learning_score": 12.76581
+      "volume24h_sum": 113819.9662,
+      "liquidity_sum": 3176486.2557,
+      "open_interest_sum": 1520653.9597,
+      "learning_score": 12.579728
     },
     {
       "slug": "fed-rates",
       "label": "Fed Rates",
       "tradable_events": 1,
       "tradable_markets": 13,
-      "volume24h_sum": 159146.9559,
-      "liquidity_sum": 3389922.2573,
-      "open_interest_sum": 1510237.3821,
-      "learning_score": 12.76581
+      "volume24h_sum": 113819.9662,
+      "liquidity_sum": 3176486.2557,
+      "open_interest_sum": 1520653.9597,
+      "learning_score": 12.579728
     },
     {
       "slug": "fed",
       "label": "Fed",
       "tradable_events": 1,
       "tradable_markets": 13,
-      "volume24h_sum": 159146.9559,
-      "liquidity_sum": 3389922.2573,
-      "open_interest_sum": 1510237.3821,
-      "learning_score": 12.76581
+      "volume24h_sum": 113819.9662,
+      "liquidity_sum": 3176486.2557,
+      "open_interest_sum": 1520653.9597,
+      "learning_score": 12.579728
     },
     {
       "slug": "jerome-powell",
       "label": "Jerome Powell",
       "tradable_events": 1,
       "tradable_markets": 13,
-      "volume24h_sum": 159146.9559,
-      "liquidity_sum": 3389922.2573,
-      "open_interest_sum": 1510237.3821,
-      "learning_score": 12.76581
+      "volume24h_sum": 113819.9662,
+      "liquidity_sum": 3176486.2557,
+      "open_interest_sum": 1520653.9597,
+      "learning_score": 12.579728
     },
     {
-      "slug": "foreign-policy",
-      "label": "Foreign Policy",
-      "tradable_events": 6,
-      "tradable_markets": 8,
-      "volume24h_sum": 213706.4571,
-      "liquidity_sum": 836663.1087,
-      "open_interest_sum": 5854177.3826,
-      "learning_score": 12.674596
-    },
-    {
-      "slug": "china",
-      "label": "China",
-      "tradable_events": 2,
-      "tradable_markets": 2,
-      "volume24h_sum": 186057.336,
-      "liquidity_sum": 750119.0779,
-      "open_interest_sum": 5771489.9922,
-      "learning_score": 12.515501
+      "slug": "midterms",
+      "label": "Midterms",
+      "tradable_events": 21,
+      "tradable_markets": 46,
+      "volume24h_sum": 56570.7208,
+      "liquidity_sum": 2451167.187,
+      "open_interest_sum": 6220173.893,
+      "learning_score": 12.424259
     },
     {
       "slug": "ukraine-map",
       "label": "Ukraine Map",
       "tradable_events": 4,
       "tradable_markets": 7,
-      "volume24h_sum": 227582.3796,
-      "liquidity_sum": 711540.2892,
-      "open_interest_sum": 1504710.0658,
-      "learning_score": 12.447781
-    },
-    {
-      "slug": "trump",
-      "label": "Trump",
-      "tradable_events": 12,
-      "tradable_markets": 13,
-      "volume24h_sum": 119390.0558,
-      "liquidity_sum": 421549.4998,
-      "open_interest_sum": 862906.9934,
-      "learning_score": 11.912751
-    },
-    {
-      "slug": "trump-presidency",
-      "label": "Trump Presidency",
-      "tradable_events": 12,
-      "tradable_markets": 13,
-      "volume24h_sum": 117837.9251,
-      "liquidity_sum": 431716.4411,
-      "open_interest_sum": 776519.8198,
-      "learning_score": 11.897535
-    },
-    {
-      "slug": "midterms",
-      "label": "Midterms",
-      "tradable_events": 20,
-      "tradable_markets": 44,
-      "volume24h_sum": 20370.9065,
-      "liquidity_sum": 2166160.4267,
-      "open_interest_sum": 6219539.5767,
-      "learning_score": 11.87431
-    },
-    {
-      "slug": "governor-midterms",
-      "label": "Governor midterms",
-      "tradable_events": 18,
-      "tradable_markets": 58,
-      "volume24h_sum": 14293.443,
-      "liquidity_sum": 6842559.932,
-      "open_interest_sum": 878368.4134,
-      "learning_score": 11.762165
-    },
-    {
-      "slug": "russia-capture",
-      "label": "Russia Capture",
-      "tradable_events": 3,
-      "tradable_markets": 6,
-      "volume24h_sum": 141630.2128,
-      "liquidity_sum": 276183.3847,
-      "open_interest_sum": 486366.1873,
-      "learning_score": 11.750642
-    },
-    {
-      "slug": "california-midterm",
-      "label": "California Midterm",
-      "tradable_events": 1,
-      "tradable_markets": 23,
-      "volume24h_sum": 13007.8082,
-      "liquidity_sum": 6585080.7476,
-      "open_interest_sum": 773444.5158,
-      "learning_score": 11.63948
-    },
-    {
-      "slug": "california-governor",
-      "label": "California Governor",
-      "tradable_events": 1,
-      "tradable_markets": 23,
-      "volume24h_sum": 13007.8082,
-      "liquidity_sum": 6585080.7476,
-      "open_interest_sum": 773444.5158,
-      "learning_score": 11.63948
-    },
-    {
-      "slug": "nato",
-      "label": "NATO",
-      "tradable_events": 4,
-      "tradable_markets": 4,
-      "volume24h_sum": 130841.6773,
-      "liquidity_sum": 180668.4657,
-      "open_interest_sum": 423980.537,
-      "learning_score": 11.546291
+      "volume24h_sum": 108320.1182,
+      "liquidity_sum": 647695.8052,
+      "open_interest_sum": 1533888.6803,
+      "learning_score": 12.051251
     },
     {
       "slug": "parent-for-derivative",
       "label": "Parent For Derivative",
       "tradable_events": 2,
       "tradable_markets": 4,
-      "volume24h_sum": 10671.0708,
-      "liquidity_sum": 1040628.8126,
-      "open_interest_sum": 4435803.0973,
-      "learning_score": 11.170549
+      "volume24h_sum": 46671.5924,
+      "liquidity_sum": 1073212.3198,
+      "open_interest_sum": 4451511.2881,
+      "learning_score": 11.918092
+    },
+    {
+      "slug": "foreign-policy",
+      "label": "Foreign Policy",
+      "tradable_events": 6,
+      "tradable_markets": 8,
+      "volume24h_sum": 28058.4634,
+      "liquidity_sum": 1041150.8138,
+      "open_interest_sum": 5829990.14,
+      "learning_score": 11.724432
+    },
+    {
+      "slug": "russia-capture",
+      "label": "Russia Capture",
+      "tradable_events": 3,
+      "tradable_markets": 6,
+      "volume24h_sum": 102783.2338,
+      "liquidity_sum": 308361.831,
+      "open_interest_sum": 512301.284,
+      "learning_score": 11.631199
+    },
+    {
+      "slug": "china",
+      "label": "China",
+      "tradable_events": 2,
+      "tradable_markets": 2,
+      "volume24h_sum": 26075.3994,
+      "liquidity_sum": 910578.6473,
+      "open_interest_sum": 5745189.0281,
+      "learning_score": 11.590456
+    },
+    {
+      "slug": "governor-midterms",
+      "label": "Governor midterms",
+      "tradable_events": 19,
+      "tradable_markets": 60,
+      "volume24h_sum": 7776.672,
+      "liquidity_sum": 7294581.5896,
+      "open_interest_sum": 886746.6954,
+      "learning_score": 11.48014
+    },
+    {
+      "slug": "trump",
+      "label": "Trump",
+      "tradable_events": 12,
+      "tradable_markets": 13,
+      "volume24h_sum": 34482.0332,
+      "liquidity_sum": 540512.5663,
+      "open_interest_sum": 885408.7472,
+      "learning_score": 11.370218
+    },
+    {
+      "slug": "trump-presidency",
+      "label": "Trump Presidency",
+      "tradable_events": 12,
+      "tradable_markets": 13,
+      "volume24h_sum": 33644.6032,
+      "liquidity_sum": 552223.6043,
+      "open_interest_sum": 798059.1369,
+      "learning_score": 11.348776
+    },
+    {
+      "slug": "california-midterm",
+      "label": "California Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 23,
+      "volume24h_sum": 6699.0377,
+      "liquidity_sum": 6796570.9001,
+      "open_interest_sum": 778547.6921,
+      "learning_score": 11.318194
+    },
+    {
+      "slug": "california-governor",
+      "label": "California Governor",
+      "tradable_events": 1,
+      "tradable_markets": 23,
+      "volume24h_sum": 6699.0377,
+      "liquidity_sum": 6796570.9001,
+      "open_interest_sum": 778547.6921,
+      "learning_score": 11.318194
     },
     {
       "slug": "pop-culture",
       "label": "Culture",
+      "tradable_events": 3,
+      "tradable_markets": 15,
+      "volume24h_sum": 15716.6324,
+      "liquidity_sum": 654600.9662,
+      "open_interest_sum": 814688.2106,
+      "learning_score": 11.029018
+    },
+    {
+      "slug": "nato",
+      "label": "NATO",
       "tradable_events": 4,
-      "tradable_markets": 16,
-      "volume24h_sum": 14317.1953,
-      "liquidity_sum": 714693.0359,
-      "open_interest_sum": 891188.6828,
-      "learning_score": 11.025234
+      "tradable_markets": 4,
+      "volume24h_sum": 36786.6002,
+      "liquidity_sum": 249679.0153,
+      "open_interest_sum": 442598.9098,
+      "learning_score": 11.015374
     },
     {
       "slug": "world-affairs",
       "label": "world affairs",
       "tradable_events": 4,
       "tradable_markets": 5,
-      "volume24h_sum": 14714.2794,
-      "liquidity_sum": 381825.5147,
-      "open_interest_sum": 3369064.7243,
-      "learning_score": 10.998247
-    },
-    {
-      "slug": "all",
-      "label": "All",
-      "tradable_events": 1,
-      "tradable_markets": 8,
-      "volume24h_sum": 14178.0739,
-      "liquidity_sum": 645419.728,
-      "open_interest_sum": 745220.1179,
-      "learning_score": 10.931135
-    },
-    {
-      "slug": "gta-vi",
-      "label": "GTA VI",
-      "tradable_events": 1,
-      "tradable_markets": 8,
-      "volume24h_sum": 14178.0739,
-      "liquidity_sum": 645419.728,
-      "open_interest_sum": 745220.1179,
-      "learning_score": 10.931135
+      "volume24h_sum": 14354.6465,
+      "liquidity_sum": 418022.2288,
+      "open_interest_sum": 3359355.6687,
+      "learning_score": 11.012614
     },
     {
       "slug": "rewards-20-4pt5-50",
       "label": "Rewards 20, 4.5, 50",
       "tradable_events": 1,
       "tradable_markets": 5,
-      "volume24h_sum": 8414.2009,
-      "liquidity_sum": 868052.4297,
-      "open_interest_sum": 1678812.5817,
-      "learning_score": 10.860728
+      "volume24h_sum": 8821.4941,
+      "liquidity_sum": 879944.1776,
+      "open_interest_sum": 1660463.6015,
+      "learning_score": 10.886794
     },
     {
-      "slug": "hfc",
-      "label": "HFC",
+      "slug": "all",
+      "label": "All",
       "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 10823.4142,
-      "liquidity_sum": 316897.6228,
-      "open_interest_sum": 3210668.7326,
-      "learning_score": 10.726637
+      "tradable_markets": 8,
+      "volume24h_sum": 11811.2771,
+      "liquidity_sum": 627893.6257,
+      "open_interest_sum": 750040.3647,
+      "learning_score": 10.832529
     },
     {
-      "slug": "macro-geopolitics",
-      "label": "Macro Geopolitics",
+      "slug": "gta-vi",
+      "label": "GTA VI",
       "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 10823.4142,
-      "liquidity_sum": 316897.6228,
-      "open_interest_sum": 3210668.7326,
-      "learning_score": 10.726637
+      "tradable_markets": 8,
+      "volume24h_sum": 11811.2771,
+      "liquidity_sum": 627893.6257,
+      "open_interest_sum": 750040.3647,
+      "learning_score": 10.832529
     },
     {
       "slug": "middle-east",
       "label": "Middle East",
       "tradable_events": 7,
       "tradable_markets": 9,
-      "volume24h_sum": 19021.7525,
-      "liquidity_sum": 207474.7349,
-      "open_interest_sum": 561113.6744,
-      "learning_score": 10.700308
+      "volume24h_sum": 20213.6322,
+      "liquidity_sum": 273120.1131,
+      "open_interest_sum": 559392.3151,
+      "learning_score": 10.812703
     },
     {
       "slug": "israel",
       "label": "Israel",
       "tradable_events": 7,
       "tradable_markets": 9,
-      "volume24h_sum": 18991.6927,
-      "liquidity_sum": 204560.5225,
-      "open_interest_sum": 569175.1137,
-      "learning_score": 10.697413
+      "volume24h_sum": 20247.624,
+      "liquidity_sum": 268913.3767,
+      "open_interest_sum": 567728.0667,
+      "learning_score": 10.811105
     },
     {
       "slug": "crypto",
       "label": "Crypto",
       "tradable_events": 17,
       "tradable_markets": 37,
-      "volume24h_sum": 8710.6904,
-      "liquidity_sum": 376683.8498,
-      "open_interest_sum": 1220219.5932,
-      "learning_score": 10.67202
+      "volume24h_sum": 7297.0197,
+      "liquidity_sum": 401002.4399,
+      "open_interest_sum": 1217075.3447,
+      "learning_score": 10.60187
     },
     {
-      "slug": "trump-zelenskyy",
-      "label": "Trump-Zelenskyy",
-      "tradable_events": 4,
-      "tradable_markets": 5,
-      "volume24h_sum": 35861.0522,
-      "liquidity_sum": 104759.6359,
-      "open_interest_sum": 76798.9919,
-      "learning_score": 10.488479
-    },
-    {
-      "slug": "la",
-      "label": "LA",
+      "slug": "hfc",
+      "label": "HFC",
       "tradable_events": 1,
-      "tradable_markets": 10,
-      "volume24h_sum": 6118.6981,
-      "liquidity_sum": 568378.9131,
-      "open_interest_sum": 425317.1192,
-      "learning_score": 10.398781
+      "tradable_markets": 1,
+      "volume24h_sum": 8232.4387,
+      "liquidity_sum": 327743.6614,
+      "open_interest_sum": 3199486.8126,
+      "learning_score": 10.599409
     },
     {
-      "slug": "los-angeles-mayoral-election",
-      "label": "Los Angeles Mayoral Election",
+      "slug": "macro-geopolitics",
+      "label": "Macro Geopolitics",
       "tradable_events": 1,
-      "tradable_markets": 10,
-      "volume24h_sum": 6118.6981,
-      "liquidity_sum": 568378.9131,
-      "open_interest_sum": 425317.1192,
-      "learning_score": 10.398781
-    },
-    {
-      "slug": "la-mayor",
-      "label": "LA Mayor",
-      "tradable_events": 1,
-      "tradable_markets": 10,
-      "volume24h_sum": 6118.6981,
-      "liquidity_sum": 568378.9131,
-      "open_interest_sum": 425317.1192,
-      "learning_score": 10.398781
-    },
-    {
-      "slug": "mayor",
-      "label": "mayor",
-      "tradable_events": 1,
-      "tradable_markets": 10,
-      "volume24h_sum": 6118.6981,
-      "liquidity_sum": 568378.9131,
-      "open_interest_sum": 425317.1192,
-      "learning_score": 10.398781
-    },
-    {
-      "slug": "los-angeles",
-      "label": "Los Angeles",
-      "tradable_events": 1,
-      "tradable_markets": 10,
-      "volume24h_sum": 6118.6981,
-      "liquidity_sum": 568378.9131,
-      "open_interest_sum": 425317.1192,
-      "learning_score": 10.398781
-    },
-    {
-      "slug": "mayoral-elections",
-      "label": "Mayoral Elections",
-      "tradable_events": 1,
-      "tradable_markets": 10,
-      "volume24h_sum": 6118.6981,
-      "liquidity_sum": 568378.9131,
-      "open_interest_sum": 425317.1192,
-      "learning_score": 10.398781
-    },
-    {
-      "slug": "pre-market",
-      "label": "Pre-Market",
-      "tradable_events": 11,
-      "tradable_markets": 31,
-      "volume24h_sum": 6806.6644,
-      "liquidity_sum": 241734.4085,
-      "open_interest_sum": 856334.6219,
-      "learning_score": 10.353931
-    },
-    {
-      "slug": "international-election-props",
-      "label": "International Election Props",
-      "tradable_events": 5,
-      "tradable_markets": 14,
-      "volume24h_sum": 14404.1503,
-      "liquidity_sum": 152943.5914,
-      "open_interest_sum": 177045.007,
-      "learning_score": 10.317047
+      "tradable_markets": 1,
+      "volume24h_sum": 8232.4387,
+      "liquidity_sum": 327743.6614,
+      "open_interest_sum": 3199486.8126,
+      "learning_score": 10.599409
     },
     {
       "slug": "congress",
       "label": "Congress",
       "tradable_events": 3,
       "tradable_markets": 5,
-      "volume24h_sum": 2683.3781,
-      "liquidity_sum": 420372.4845,
-      "open_interest_sum": 1683714.0757,
-      "learning_score": 10.072337
+      "volume24h_sum": 5935.0978,
+      "liquidity_sum": 461513.1806,
+      "open_interest_sum": 1683654.568,
+      "learning_score": 10.497144
     },
     {
       "slug": "senate-elections",
       "label": "Senate",
       "tradable_events": 2,
       "tradable_markets": 3,
-      "volume24h_sum": 2683.3781,
-      "liquidity_sum": 399787.6112,
-      "open_interest_sum": 1682280.1279,
-      "learning_score": 10.036873
+      "volume24h_sum": 5935.0978,
+      "liquidity_sum": 427425.6584,
+      "open_interest_sum": 1682220.6203,
+      "learning_score": 10.453724
     },
     {
-      "slug": "token-launch",
-      "label": "token launch",
-      "tradable_events": 7,
-      "tradable_markets": 18,
-      "volume24h_sum": 4025.198,
-      "liquidity_sum": 77317.368,
-      "open_interest_sum": 332349.2093,
-      "learning_score": 9.581309
+      "slug": "pre-market",
+      "label": "Pre-Market",
+      "tradable_events": 11,
+      "tradable_markets": 31,
+      "volume24h_sum": 6091.0813,
+      "liquidity_sum": 260995.1236,
+      "open_interest_sum": 854938.17,
+      "learning_score": 10.321155
     },
     {
-      "slug": "big-tech",
-      "label": "Big Tech",
+      "slug": "trump-zelenskyy",
+      "label": "Trump-Zelenskyy",
       "tradable_events": 4,
-      "tradable_markets": 12,
-      "volume24h_sum": 3725.5977,
-      "liquidity_sum": 119417.1842,
-      "open_interest_sum": 131137.6595,
-      "learning_score": 9.514591
+      "tradable_markets": 5,
+      "volume24h_sum": 9477.4991,
+      "liquidity_sum": 166065.6639,
+      "open_interest_sum": 73800.8438,
+      "learning_score": 9.955393
     },
     {
-      "slug": "openai",
-      "label": "OpenAI",
-      "tradable_events": 3,
-      "tradable_markets": 11,
-      "volume24h_sum": 3713.0977,
-      "liquidity_sum": 116175.283,
-      "open_interest_sum": 123327.894,
-      "learning_score": 9.491442
-    },
-    {
-      "slug": "fdv",
-      "label": "FDV",
-      "tradable_events": 1,
-      "tradable_markets": 8,
-      "volume24h_sum": 2057.1764,
-      "liquidity_sum": 153209.3443,
-      "open_interest_sum": 443850.6169,
-      "learning_score": 9.457006
-    },
-    {
-      "slug": "ipos",
-      "label": "IPOs",
-      "tradable_events": 2,
-      "tradable_markets": 8,
-      "volume24h_sum": 3689.5975,
-      "liquidity_sum": 100417.5805,
-      "open_interest_sum": 119981.0343,
-      "learning_score": 9.426028
-    },
-    {
-      "slug": "ipo",
-      "label": "IPO",
-      "tradable_events": 1,
-      "tradable_markets": 7,
-      "volume24h_sum": 3644.9603,
-      "liquidity_sum": 96119.0124,
-      "open_interest_sum": 70499.3404,
-      "learning_score": 9.321171
-    },
-    {
-      "slug": "openai-ipo",
-      "label": "OpenAI IPO",
-      "tradable_events": 1,
-      "tradable_markets": 7,
-      "volume24h_sum": 3644.9603,
-      "liquidity_sum": 96119.0124,
-      "open_interest_sum": 70499.3404,
-      "learning_score": 9.321171
-    },
-    {
-      "slug": "rewards-100-4pt5-100",
-      "label": "rewards 100, 4.5, 100 Deprec",
-      "tradable_events": 1,
-      "tradable_markets": 7,
-      "volume24h_sum": 3644.9603,
-      "liquidity_sum": 96119.0124,
-      "open_interest_sum": 70499.3404,
-      "learning_score": 9.321171
-    },
-    {
-      "slug": "base",
-      "label": "Base",
-      "tradable_events": 1,
-      "tradable_markets": 4,
-      "volume24h_sum": 3843.5363,
-      "liquidity_sum": 48270.2694,
-      "open_interest_sum": 135626.7711,
-      "learning_score": 9.215704
-    },
-    {
-      "slug": "crypto-prices",
-      "label": "Crypto Prices",
-      "tradable_events": 3,
-      "tradable_markets": 3,
-      "volume24h_sum": 1704.0658,
-      "liquidity_sum": 125037.7487,
-      "open_interest_sum": 305650.8871,
-      "learning_score": 9.205438
-    },
-    {
-      "slug": "price-milestone",
-      "label": "Price Milestone",
-      "tradable_events": 2,
-      "tradable_markets": 2,
-      "volume24h_sum": 1704.0658,
-      "liquidity_sum": 124678.7885,
-      "open_interest_sum": 292053.4222,
-      "learning_score": 9.183366
-    },
-    {
-      "slug": "bitcoin",
-      "label": "Bitcoin",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 1700.9358,
-      "liquidity_sum": 122300.5361,
-      "open_interest_sum": 270064.7569,
-      "learning_score": 9.144655
-    },
-    {
-      "slug": "eu",
-      "label": "eu",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 8280.0,
-      "liquidity_sum": 28434.3833,
-      "open_interest_sum": 7128.9412,
-      "learning_score": 8.952942
-    },
-    {
-      "slug": "security-guarantee",
-      "label": "Security Guarantee",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 8280.0,
-      "liquidity_sum": 28434.3833,
-      "open_interest_sum": 7128.9412,
-      "learning_score": 8.952942
-    },
-    {
-      "slug": "epstein",
-      "label": "Epstein",
-      "tradable_events": 2,
-      "tradable_markets": 2,
-      "volume24h_sum": 1713.6777,
-      "liquidity_sum": 50694.4974,
-      "open_interest_sum": 148690.3427,
-      "learning_score": 8.814943
+      "slug": "international-election-props",
+      "label": "International Election Props",
+      "tradable_events": 5,
+      "tradable_markets": 14,
+      "volume24h_sum": 4950.7623,
+      "liquidity_sum": 268621.8984,
+      "open_interest_sum": 177114.4969,
+      "learning_score": 9.952155
     },
     {
       "slug": "primary-elections",
       "label": "primary elections",
       "tradable_events": 1,
       "tradable_markets": 9,
-      "volume24h_sum": 870.1936,
-      "liquidity_sum": 123595.9508,
-      "open_interest_sum": 77076.8828,
-      "learning_score": 8.705381
+      "volume24h_sum": 3533.2554,
+      "liquidity_sum": 264190.0629,
+      "open_interest_sum": 79863.9421,
+      "learning_score": 9.6388
     },
     {
       "slug": "senate-primary",
       "label": "Senate Primary",
       "tradable_events": 1,
       "tradable_markets": 9,
-      "volume24h_sum": 870.1936,
-      "liquidity_sum": 123595.9508,
-      "open_interest_sum": 77076.8828,
-      "learning_score": 8.705381
+      "volume24h_sum": 3533.2554,
+      "liquidity_sum": 264190.0629,
+      "open_interest_sum": 79863.9421,
+      "learning_score": 9.6388
     },
     {
       "slug": "democratic-primary",
       "label": "Democratic Primary",
       "tradable_events": 1,
       "tradable_markets": 9,
-      "volume24h_sum": 870.1936,
-      "liquidity_sum": 123595.9508,
-      "open_interest_sum": 77076.8828,
-      "learning_score": 8.705381
+      "volume24h_sum": 3533.2554,
+      "liquidity_sum": 264190.0629,
+      "open_interest_sum": 79863.9421,
+      "learning_score": 9.6388
     },
     {
       "slug": "michigan-primary",
       "label": "Michigan Primary",
       "tradable_events": 1,
       "tradable_markets": 9,
-      "volume24h_sum": 870.1936,
-      "liquidity_sum": 123595.9508,
-      "open_interest_sum": 77076.8828,
-      "learning_score": 8.705381
+      "volume24h_sum": 3533.2554,
+      "liquidity_sum": 264190.0629,
+      "open_interest_sum": 79863.9421,
+      "learning_score": 9.6388
     },
     {
       "slug": "august-4-primaries",
       "label": "August 4 Primaries",
       "tradable_events": 1,
       "tradable_markets": 9,
-      "volume24h_sum": 870.1936,
-      "liquidity_sum": 123595.9508,
-      "open_interest_sum": 77076.8828,
-      "learning_score": 8.705381
+      "volume24h_sum": 3533.2554,
+      "liquidity_sum": 264190.0629,
+      "open_interest_sum": 79863.9421,
+      "learning_score": 9.6388
     },
     {
-      "slug": "maxwell",
-      "label": "Maxwell",
+      "slug": "la",
+      "label": "LA",
       "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 1554.2333,
-      "liquidity_sum": 32699.6799,
-      "open_interest_sum": 136358.6767,
-      "learning_score": 8.601351
+      "tradable_markets": 10,
+      "volume24h_sum": 1175.7323,
+      "liquidity_sum": 663754.5918,
+      "open_interest_sum": 424022.8283,
+      "learning_score": 9.620476
     },
     {
-      "slug": "ghislaine-maxwell",
-      "label": "Ghislaine Maxwell",
+      "slug": "los-angeles-mayoral-election",
+      "label": "Los Angeles Mayoral Election",
       "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 1554.2333,
-      "liquidity_sum": 32699.6799,
-      "open_interest_sum": 136358.6767,
-      "learning_score": 8.601351
+      "tradable_markets": 10,
+      "volume24h_sum": 1175.7323,
+      "liquidity_sum": 663754.5918,
+      "open_interest_sum": 424022.8283,
+      "learning_score": 9.620476
     },
     {
-      "slug": "poland",
-      "label": "Poland",
+      "slug": "la-mayor",
+      "label": "LA Mayor",
       "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 1112.433,
-      "liquidity_sum": 32345.0951,
-      "open_interest_sum": 39002.1712,
-      "learning_score": 8.243243
+      "tradable_markets": 10,
+      "volume24h_sum": 1175.7323,
+      "liquidity_sum": 663754.5918,
+      "open_interest_sum": 424022.8283,
+      "learning_score": 9.620476
     },
     {
-      "slug": "macro-graph",
-      "label": "Macro Graph",
+      "slug": "mayor",
+      "label": "mayor",
       "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 401.6118,
-      "liquidity_sum": 36298.4155,
-      "open_interest_sum": 268172.9988,
-      "learning_score": 8.05842
+      "tradable_markets": 10,
+      "volume24h_sum": 1175.7323,
+      "liquidity_sum": 663754.5918,
+      "open_interest_sum": 424022.8283,
+      "learning_score": 9.620476
     },
     {
-      "slug": "turkey",
-      "label": "Turkey",
+      "slug": "los-angeles",
+      "label": "Los Angeles",
       "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 410.6432,
-      "liquidity_sum": 37180.4988,
-      "open_interest_sum": 166021.4228,
-      "learning_score": 8.004787
+      "tradable_markets": 10,
+      "volume24h_sum": 1175.7323,
+      "liquidity_sum": 663754.5918,
+      "open_interest_sum": 424022.8283,
+      "learning_score": 9.620476
     },
     {
-      "slug": "airdrops",
-      "label": "Airdrops",
-      "tradable_events": 3,
-      "tradable_markets": 5,
-      "volume24h_sum": 724.29,
-      "liquidity_sum": 11207.6962,
-      "open_interest_sum": 80134.7958,
-      "learning_score": 7.873929
+      "slug": "mayoral-elections",
+      "label": "Mayoral Elections",
+      "tradable_events": 1,
+      "tradable_markets": 10,
+      "volume24h_sum": 1175.7323,
+      "liquidity_sum": 663754.5918,
+      "open_interest_sum": 424022.8283,
+      "learning_score": 9.620476
     },
     {
-      "slug": "tech",
-      "label": "Tech",
-      "tradable_events": 4,
-      "tradable_markets": 7,
-      "volume24h_sum": 234.6955,
-      "liquidity_sum": 71321.4212,
-      "open_interest_sum": 69770.7581,
-      "learning_score": 7.86068
+      "slug": "token-launch",
+      "label": "token launch",
+      "tradable_events": 7,
+      "tradable_markets": 18,
+      "volume24h_sum": 3900.4017,
+      "liquidity_sum": 78637.2969,
+      "open_interest_sum": 331631.1676,
+      "learning_score": 9.570319
+    },
+    {
+      "slug": "fdv",
+      "label": "FDV",
+      "tradable_events": 1,
+      "tradable_markets": 8,
+      "volume24h_sum": 1264.623,
+      "liquidity_sum": 167221.9293,
+      "open_interest_sum": 443370.0131,
+      "learning_score": 9.23997
     },
     {
       "slug": "courts",
       "label": "Courts",
       "tradable_events": 2,
       "tradable_markets": 8,
-      "volume24h_sum": 168.0281,
-      "liquidity_sum": 68747.838,
-      "open_interest_sum": 67311.7593,
-      "learning_score": 7.683924
+      "volume24h_sum": 3352.0998,
+      "liquidity_sum": 79762.1833,
+      "open_interest_sum": 68198.9906,
+      "learning_score": 9.224257
     },
     {
-      "slug": "georgia-midterm",
-      "label": "Georgia Midterm",
+      "slug": "base",
+      "label": "Base",
       "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 439.73,
-      "liquidity_sum": 31563.0774,
-      "open_interest_sum": 8032.6233,
-      "learning_score": 7.555788
+      "tradable_markets": 4,
+      "volume24h_sum": 3712.89,
+      "liquidity_sum": 48852.8583,
+      "open_interest_sum": 137543.0579,
+      "learning_score": 9.204121
     },
     {
-      "slug": "music",
-      "label": "Music",
-      "tradable_events": 2,
-      "tradable_markets": 2,
-      "volume24h_sum": 125.1514,
-      "liquidity_sum": 48548.7193,
-      "open_interest_sum": 87789.2447,
-      "learning_score": 7.418181
+      "slug": "big-tech",
+      "label": "Big Tech",
+      "tradable_events": 4,
+      "tradable_markets": 12,
+      "volume24h_sum": 1812.647,
+      "liquidity_sum": 109551.0394,
+      "open_interest_sum": 130308.0489,
+      "learning_score": 9.127691
     },
     {
-      "slug": "celebrities",
-      "label": "Celebrities",
-      "tradable_events": 2,
-      "tradable_markets": 2,
-      "volume24h_sum": 125.1514,
-      "liquidity_sum": 48548.7193,
-      "open_interest_sum": 87789.2447,
-      "learning_score": 7.418181
+      "slug": "openai",
+      "label": "OpenAI",
+      "tradable_events": 3,
+      "tradable_markets": 11,
+      "volume24h_sum": 1726.68,
+      "liquidity_sum": 106365.0402,
+      "open_interest_sum": 122497.1964,
+      "learning_score": 9.081283
     },
     {
-      "slug": "taylor-swift",
-      "label": "Taylor Swift",
-      "tradable_events": 2,
-      "tradable_markets": 2,
-      "volume24h_sum": 125.1514,
-      "liquidity_sum": 48548.7193,
-      "open_interest_sum": 87789.2447,
-      "learning_score": 7.418181
-    },
-    {
-      "slug": "bernie-sanders",
-      "label": "bernie sanders",
-      "tradable_events": 1,
-      "tradable_markets": 6,
-      "volume24h_sum": 301.8293,
-      "liquidity_sum": 24772.1143,
-      "open_interest_sum": 8352.0222,
-      "learning_score": 7.343691
-    },
-    {
-      "slug": "uk",
-      "label": "UK",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 636.3553,
-      "liquidity_sum": 8435.5002,
-      "open_interest_sum": 7754.3614,
-      "learning_score": 7.339112
-    },
-    {
-      "slug": "pedophile",
-      "label": "pedophile",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 636.3553,
-      "liquidity_sum": 8435.5002,
-      "open_interest_sum": 7754.3614,
-      "learning_score": 7.339112
-    },
-    {
-      "slug": "starmer",
-      "label": "Starmer",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 636.3553,
-      "liquidity_sum": 8435.5002,
-      "open_interest_sum": 7754.3614,
-      "learning_score": 7.339112
-    },
-    {
-      "slug": "england",
-      "label": "England",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 636.3553,
-      "liquidity_sum": 8435.5002,
-      "open_interest_sum": 7754.3614,
-      "learning_score": 7.339112
-    },
-    {
-      "slug": "uk-labour-leadership",
-      "label": "UK Labour Leadership",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 636.3553,
-      "liquidity_sum": 8435.5002,
-      "open_interest_sum": 7754.3614,
-      "learning_score": 7.339112
-    },
-    {
-      "slug": "gaza",
-      "label": "Gaza",
+      "slug": "crypto-prices",
+      "label": "Crypto Prices",
       "tradable_events": 3,
       "tradable_markets": 3,
-      "volume24h_sum": 252.9834,
-      "liquidity_sum": 14069.3249,
-      "open_interest_sum": 27409.4297,
-      "learning_score": 7.236298
+      "volume24h_sum": 1185.3383,
+      "liquidity_sum": 125088.4162,
+      "open_interest_sum": 303918.6405,
+      "learning_score": 9.023341
     },
     {
-      "slug": "supreme-court",
-      "label": "Supreme Court",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 154.0581,
-      "liquidity_sum": 48023.2493,
-      "open_interest_sum": 9132.4391,
-      "learning_score": 7.178624
-    },
-    {
-      "slug": "prediction-markets",
-      "label": "Prediction Markets",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 154.0581,
-      "liquidity_sum": 48023.2493,
-      "open_interest_sum": 9132.4391,
-      "learning_score": 7.178624
-    },
-    {
-      "slug": "legal",
-      "label": "legal",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 154.0581,
-      "liquidity_sum": 48023.2493,
-      "open_interest_sum": 9132.4391,
-      "learning_score": 7.178624
-    },
-    {
-      "slug": "2025-predictions",
-      "label": "2025 Predictions",
+      "slug": "price-milestone",
+      "label": "Price Milestone",
       "tradable_events": 2,
       "tradable_markets": 2,
-      "volume24h_sum": 125.5334,
-      "liquidity_sum": 20619.0709,
-      "open_interest_sum": 72060.3902,
-      "learning_score": 7.133181
+      "volume24h_sum": 1185.3383,
+      "liquidity_sum": 124724.4811,
+      "open_interest_sum": 290321.1757,
+      "learning_score": 9.001217
     },
     {
-      "slug": "florida-midterm",
-      "label": "Florida Midterm",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 194.3723,
-      "liquidity_sum": 15544.9613,
-      "open_interest_sum": 12314.2082,
-      "learning_score": 7.000639
-    },
-    {
-      "slug": "pumpptfun",
-      "label": "Pump.Fun",
+      "slug": "bitcoin",
+      "label": "Bitcoin",
       "tradable_events": 1,
       "tradable_markets": 1,
-      "volume24h_sum": 406.1,
-      "liquidity_sum": 2901.9869,
-      "open_interest_sum": 22205.4607,
-      "learning_score": 6.932456
+      "volume24h_sum": 1185.3383,
+      "liquidity_sum": 122358.0656,
+      "open_interest_sum": 268332.5103,
+      "learning_score": 8.963383
     },
     {
-      "slug": "abstract",
-      "label": "Abstract",
-      "tradable_events": 1,
-      "tradable_markets": 6,
-      "volume24h_sum": 120.3896,
-      "liquidity_sum": 8875.6872,
-      "open_interest_sum": 51106.5365,
-      "learning_score": 6.850406
-    },
-    {
-      "slug": "france",
-      "label": "France",
-      "tradable_events": 2,
-      "tradable_markets": 2,
-      "volume24h_sum": 91.2463,
-      "liquidity_sum": 22256.843,
-      "open_interest_sum": 25020.0456,
-      "learning_score": 6.839417
-    },
-    {
-      "slug": "sam-altman",
-      "label": "sam altman",
-      "tradable_events": 2,
-      "tradable_markets": 4,
-      "volume24h_sum": 68.1374,
-      "liquidity_sum": 20056.2707,
-      "open_interest_sum": 52828.5536,
-      "learning_score": 6.801648
-    },
-    {
-      "slug": "ai",
-      "label": "AI",
-      "tradable_events": 2,
-      "tradable_markets": 4,
-      "volume24h_sum": 68.1374,
-      "liquidity_sum": 20056.2707,
-      "open_interest_sum": 52828.5536,
-      "learning_score": 6.801648
-    },
-    {
-      "slug": "gpt-5",
-      "label": "GPT-5",
-      "tradable_events": 2,
-      "tradable_markets": 4,
-      "volume24h_sum": 68.1374,
-      "liquidity_sum": 20056.2707,
-      "open_interest_sum": 52828.5536,
-      "learning_score": 6.801648
-    },
-    {
-      "slug": "hawaii-midterm",
-      "label": "Hawaii Midterm",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 183.42,
-      "liquidity_sum": 23038.7225,
-      "open_interest_sum": 1643.618,
-      "learning_score": 6.787821
-    },
-    {
-      "slug": "military-action",
-      "label": "Military Actions",
+      "slug": "eu",
+      "label": "eu",
       "tradable_events": 1,
       "tradable_markets": 1,
-      "volume24h_sum": 111.5764,
-      "liquidity_sum": 17320.0046,
-      "open_interest_sum": 15716.4357,
-      "learning_score": 6.773755
+      "volume24h_sum": 7426.087,
+      "liquidity_sum": 49819.2277,
+      "open_interest_sum": 2387.7138,
+      "learning_score": 8.902731
     },
     {
-      "slug": "us-iran",
-      "label": "US-Iran",
+      "slug": "security-guarantee",
+      "label": "Security Guarantee",
       "tradable_events": 1,
       "tradable_markets": 1,
-      "volume24h_sum": 111.5764,
-      "liquidity_sum": 17320.0046,
-      "open_interest_sum": 15716.4357,
-      "learning_score": 6.773755
+      "volume24h_sum": 7426.087,
+      "liquidity_sum": 49819.2277,
+      "open_interest_sum": 2387.7138,
+      "learning_score": 8.902731
     },
     {
-      "slug": "global",
-      "label": "Global",
+      "slug": "macro-graph",
+      "label": "Macro Graph",
       "tradable_events": 1,
       "tradable_markets": 1,
-      "volume24h_sum": 137.9016,
-      "liquidity_sum": 8168.9382,
-      "open_interest_sum": 23741.8978,
-      "learning_score": 6.715261
-    },
-    {
-      "slug": "macron",
-      "label": "Macron",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 80.8963,
-      "liquidity_sum": 16320.5028,
-      "open_interest_sum": 22578.6962,
-      "learning_score": 6.651177
-    },
-    {
-      "slug": "resign",
-      "label": "resign",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 80.8963,
-      "liquidity_sum": 16320.5028,
-      "open_interest_sum": 22578.6962,
-      "learning_score": 6.651177
-    },
-    {
-      "slug": "megaeth",
-      "label": "MegaETH",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 318.19,
-      "liquidity_sum": 2454.3615,
-      "open_interest_sum": 9110.1504,
-      "learning_score": 6.626948
-    },
-    {
-      "slug": "iowa-midterm",
-      "label": "Iowa Midterm",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 102.3225,
-      "liquidity_sum": 11037.6616,
-      "open_interest_sum": 12263.5558,
-      "learning_score": 6.578776
-    },
-    {
-      "slug": "massachusetts-midterm",
-      "label": "Massachusetts Midterm",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 86.16,
-      "liquidity_sum": 12825.2544,
-      "open_interest_sum": 14988.5475,
-      "learning_score": 6.568844
-    },
-    {
-      "slug": "connecticut-midterm",
-      "label": "Connecticut Midterm",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 179.63,
-      "liquidity_sum": 11593.7695,
-      "open_interest_sum": 1223.5879,
-      "learning_score": 6.527203
-    },
-    {
-      "slug": "featured",
-      "label": "Featured",
-      "tradable_events": 2,
-      "tradable_markets": 4,
-      "volume24h_sum": 44.6372,
-      "liquidity_sum": 10149.9159,
-      "open_interest_sum": 98300.8786,
-      "learning_score": 6.482799
-    },
-    {
-      "slug": "taxes",
-      "label": "Taxes",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 155.323,
-      "liquidity_sum": 4865.1879,
-      "open_interest_sum": 8385.3548,
-      "learning_score": 6.462794
-    },
-    {
-      "slug": "other",
-      "label": "Other",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 155.323,
-      "liquidity_sum": 4865.1879,
-      "open_interest_sum": 8385.3548,
-      "learning_score": 6.462794
-    },
-    {
-      "slug": "fiscal",
-      "label": "Fiscal",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 155.323,
-      "liquidity_sum": 4865.1879,
-      "open_interest_sum": 8385.3548,
-      "learning_score": 6.462794
-    },
-    {
-      "slug": "crypto-legal",
-      "label": "Crypto Legal",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 155.323,
-      "liquidity_sum": 4865.1879,
-      "open_interest_sum": 8385.3548,
-      "learning_score": 6.462794
-    },
-    {
-      "slug": "trump-putin",
-      "label": "Trump-Putin",
-      "tradable_events": 2,
-      "tradable_markets": 3,
-      "volume24h_sum": 26.66,
-      "liquidity_sum": 31840.1255,
-      "open_interest_sum": 31428.2439,
-      "learning_score": 6.393187
-    },
-    {
-      "slug": "india",
-      "label": "India",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 79.8327,
-      "liquidity_sum": 8453.648,
-      "open_interest_sum": 13381.6337,
-      "learning_score": 6.368847
-    },
-    {
-      "slug": "maine-midterm",
-      "label": "Maine Midterm",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 50.0,
-      "liquidity_sum": 11920.7717,
-      "open_interest_sum": 4911.3662,
-      "learning_score": 6.111607
-    },
-    {
-      "slug": "trump-netanyahu",
-      "label": "Trump-Netanyahu",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 115.0818,
-      "liquidity_sum": 4630.767,
-      "open_interest_sum": 2357.7154,
-      "learning_score": 6.108894
+      "volume24h_sum": 1652.34,
+      "liquidity_sum": 36317.3065,
+      "open_interest_sum": 269580.6188,
+      "learning_score": 8.765651
     },
     {
       "slug": "movies",
       "label": "Movies",
       "tradable_events": 1,
       "tradable_markets": 6,
-      "volume24h_sum": 13.97,
-      "liquidity_sum": 20724.5886,
-      "open_interest_sum": 58179.3202,
-      "learning_score": 6.077752
+      "volume24h_sum": 3209.8498,
+      "liquidity_sum": 20101.782,
+      "open_interest_sum": 59150.6181,
+      "learning_score": 8.755204
     },
     {
-      "slug": "exchange",
-      "label": "exchange",
+      "slug": "tech",
+      "label": "Tech",
+      "tradable_events": 4,
+      "tradable_markets": 7,
+      "volume24h_sum": 1203.177,
+      "liquidity_sum": 83726.7951,
+      "open_interest_sum": 68712.8185,
+      "learning_score": 8.722002
+    },
+    {
+      "slug": "poland",
+      "label": "Poland",
       "tradable_events": 1,
       "tradable_markets": 1,
-      "volume24h_sum": 44.6372,
-      "liquidity_sum": 4298.5681,
-      "open_interest_sum": 49481.6939,
-      "learning_score": 6.076306
+      "volume24h_sum": 2279.4579,
+      "liquidity_sum": 40640.4892,
+      "open_interest_sum": 40092.3415,
+      "learning_score": 8.674331
     },
     {
-      "slug": "crypto-listings",
-      "label": "Crypto Listings",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 44.6372,
-      "liquidity_sum": 4298.5681,
-      "open_interest_sum": 49481.6939,
-      "learning_score": 6.076306
-    },
-    {
-      "slug": "zelensky",
-      "label": "zelensky",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 16.66,
-      "liquidity_sum": 21336.6374,
-      "open_interest_sum": 28771.1683,
-      "learning_score": 6.000851
-    },
-    {
-      "slug": "metamask",
-      "label": "Metamask",
-      "tradable_events": 1,
+      "slug": "epstein",
+      "label": "Epstein",
+      "tradable_events": 2,
       "tradable_markets": 2,
-      "volume24h_sum": 13.88,
-      "liquidity_sum": 10252.1817,
-      "open_interest_sum": 88977.2635,
-      "learning_score": 5.884965
+      "volume24h_sum": 1062.82,
+      "liquidity_sum": 56665.3416,
+      "open_interest_sum": 149626.3097,
+      "learning_score": 8.610607
     },
     {
-      "slug": "syria",
-      "label": "Syria",
+      "slug": "ipos",
+      "label": "IPOs",
+      "tradable_events": 2,
+      "tradable_markets": 8,
+      "volume24h_sum": 772.32,
+      "liquidity_sum": 89339.324,
+      "open_interest_sum": 120109.7468,
+      "learning_score": 8.609696
+    },
+    {
+      "slug": "ipo",
+      "label": "IPO",
+      "tradable_events": 1,
+      "tradable_markets": 7,
+      "volume24h_sum": 751.72,
+      "liquidity_sum": 85484.6456,
+      "open_interest_sum": 70643.6029,
+      "learning_score": 8.497462
+    },
+    {
+      "slug": "openai-ipo",
+      "label": "OpenAI IPO",
+      "tradable_events": 1,
+      "tradable_markets": 7,
+      "volume24h_sum": 751.72,
+      "liquidity_sum": 85484.6456,
+      "open_interest_sum": 70643.6029,
+      "learning_score": 8.497462
+    },
+    {
+      "slug": "rewards-100-4pt5-100",
+      "label": "rewards 100, 4.5, 100 Deprec",
+      "tradable_events": 1,
+      "tradable_markets": 7,
+      "volume24h_sum": 751.72,
+      "liquidity_sum": 85484.6456,
+      "open_interest_sum": 70643.6029,
+      "learning_score": 8.497462
+    },
+    {
+      "slug": "maxwell",
+      "label": "Maxwell",
       "tradable_events": 1,
       "tradable_markets": 1,
-      "volume24h_sum": 25.0899,
-      "liquidity_sum": 8044.0612,
-      "open_interest_sum": 13403.6718,
-      "learning_score": 5.788779
+      "volume24h_sum": 1062.82,
+      "liquidity_sum": 39381.3936,
+      "open_interest_sum": 137294.6767,
+      "learning_score": 8.468274
     },
     {
-      "slug": "trump-x-al-sharaa",
-      "label": "Trump x al-Sharaa",
+      "slug": "ghislaine-maxwell",
+      "label": "Ghislaine Maxwell",
       "tradable_events": 1,
       "tradable_markets": 1,
-      "volume24h_sum": 25.0899,
-      "liquidity_sum": 8044.0612,
-      "open_interest_sum": 13403.6718,
-      "learning_score": 5.788779
+      "volume24h_sum": 1062.82,
+      "liquidity_sum": 39381.3936,
+      "open_interest_sum": 137294.6767,
+      "learning_score": 8.468274
     },
     {
-      "slug": "kansas-midterm",
-      "label": "Kansas Midterm",
+      "slug": "gaza",
+      "label": "Gaza",
+      "tradable_events": 3,
+      "tradable_markets": 3,
+      "volume24h_sum": 1251.5726,
+      "liquidity_sum": 28458.4618,
+      "open_interest_sum": 27778.2797,
+      "learning_score": 8.24747
+    },
+    {
+      "slug": "sam-altman",
+      "label": "sam altman",
+      "tradable_events": 2,
+      "tradable_markets": 4,
+      "volume24h_sum": 974.96,
+      "liquidity_sum": 20880.3946,
+      "open_interest_sum": 51853.5936,
+      "learning_score": 8.134597
+    },
+    {
+      "slug": "ai",
+      "label": "AI",
+      "tradable_events": 2,
+      "tradable_markets": 4,
+      "volume24h_sum": 974.96,
+      "liquidity_sum": 20880.3946,
+      "open_interest_sum": 51853.5936,
+      "learning_score": 8.134597
+    },
+    {
+      "slug": "gpt-5",
+      "label": "GPT-5",
+      "tradable_events": 2,
+      "tradable_markets": 4,
+      "volume24h_sum": 974.96,
+      "liquidity_sum": 20880.3946,
+      "open_interest_sum": 51853.5936,
+      "learning_score": 8.134597
+    },
+    {
+      "slug": "airdrops",
+      "label": "Airdrops",
+      "tradable_events": 3,
+      "tradable_markets": 5,
+      "volume24h_sum": 926.0567,
+      "liquidity_sum": 15135.8974,
+      "open_interest_sum": 79936.9893,
+      "learning_score": 8.086413
+    },
+    {
+      "slug": "featured",
+      "label": "Featured",
+      "tradable_events": 2,
+      "tradable_markets": 4,
+      "volume24h_sum": 568.77,
+      "liquidity_sum": 12799.299,
+      "open_interest_sum": 98259.0986,
+      "learning_score": 7.814561
+    },
+    {
+      "slug": "trump-putin",
+      "label": "Trump-Putin",
+      "tradable_events": 2,
+      "tradable_markets": 3,
+      "volume24h_sum": 312.4512,
+      "liquidity_sum": 49413.7233,
+      "open_interest_sum": 31726.41,
+      "learning_score": 7.740278
+    },
+    {
+      "slug": "global",
+      "label": "Global",
       "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 50.0,
-      "liquidity_sum": 7081.0656,
-      "open_interest_sum": 1247.8316,
-      "learning_score": 5.749934
+      "tradable_markets": 1,
+      "volume24h_sum": 600.5,
+      "liquidity_sum": 16418.0914,
+      "open_interest_sum": 24001.2102,
+      "learning_score": 7.659116
+    },
+    {
+      "slug": "india",
+      "label": "India",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 668.8482,
+      "liquidity_sum": 16947.3158,
+      "open_interest_sum": 13270.3037,
+      "learning_score": 7.633564
     },
     {
       "slug": "venezuela",
       "label": "Venezuela",
       "tradable_events": 1,
       "tradable_markets": 1,
-      "volume24h_sum": 2.1026,
-      "liquidity_sum": 42866.6212,
-      "open_interest_sum": 49971.5031,
-      "learning_score": 5.423427
+      "volume24h_sum": 225.39,
+      "liquidity_sum": 51092.4316,
+      "open_interest_sum": 49945.0665,
+      "learning_score": 7.621015
     },
     {
-      "slug": "felix",
-      "label": "Felix",
+      "slug": "zelensky",
+      "label": "zelensky",
       "tradable_events": 1,
       "tradable_markets": 1,
-      "volume24h_sum": 37.0,
-      "liquidity_sum": 615.2438,
-      "open_interest_sum": 31071.1625,
-      "learning_score": 5.332153
-    },
-    {
-      "slug": "ostium",
-      "label": "Ostium",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 10.3922,
-      "liquidity_sum": 5043.92,
-      "open_interest_sum": 8990.0781,
-      "learning_score": 5.174559
-    },
-    {
-      "slug": "humanoid",
-      "label": "humanoid",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 12.5,
-      "liquidity_sum": 3241.9012,
-      "open_interest_sum": 7809.7655,
-      "learning_score": 5.105758
-    },
-    {
-      "slug": "tesla",
-      "label": "Tesla",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 12.5,
-      "liquidity_sum": 3241.9012,
-      "open_interest_sum": 7809.7655,
-      "learning_score": 5.105758
-    },
-    {
-      "slug": "optimus",
-      "label": "Optimus",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 12.5,
-      "liquidity_sum": 3241.9012,
-      "open_interest_sum": 7809.7655,
-      "learning_score": 5.105758
-    },
-    {
-      "slug": "robot",
-      "label": "Robot",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 12.5,
-      "liquidity_sum": 3241.9012,
-      "open_interest_sum": 7809.7655,
-      "learning_score": 5.105758
-    },
-    {
-      "slug": "stablecoins",
-      "label": "Stablecoins",
-      "tradable_events": 2,
-      "tradable_markets": 2,
-      "volume24h_sum": 3.13,
-      "liquidity_sum": 2737.2126,
-      "open_interest_sum": 35586.1302,
-      "learning_score": 4.710548
-    },
-    {
-      "slug": "usdt",
-      "label": "usdt",
-      "tradable_events": 1,
-      "tradable_markets": 1,
-      "volume24h_sum": 3.13,
-      "liquidity_sum": 2378.2524,
-      "open_interest_sum": 21988.6654,
-      "learning_score": 4.575908
+      "volume24h_sum": 312.4512,
+      "liquidity_sum": 34558.7687,
+      "open_interest_sum": 29069.3344,
+      "learning_score": 7.585234
     },
     {
       "slug": "michigan-midterm",
       "label": "Michigan Midterm",
       "tradable_events": 1,
       "tradable_markets": 3,
+      "volume24h_sum": 295.14,
+      "liquidity_sum": 42305.2577,
+      "open_interest_sum": 16441.7732,
+      "learning_score": 7.566684
+    },
+    {
+      "slug": "bernie-sanders",
+      "label": "bernie sanders",
+      "tradable_events": 1,
+      "tradable_markets": 6,
+      "volume24h_sum": 297.8207,
+      "liquidity_sum": 40521.3097,
+      "open_interest_sum": 8430.4744,
+      "learning_score": 7.486059
+    },
+    {
+      "slug": "florida-midterm",
+      "label": "Florida Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 262.4467,
+      "liquidity_sum": 27469.689,
+      "open_interest_sum": 12410.1464,
+      "learning_score": 7.322071
+    },
+    {
+      "slug": "music",
+      "label": "Music",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 695.5056,
+      "liquidity_sum": 6605.5585,
+      "open_interest_sum": 5497.2278,
+      "learning_score": 7.238268
+    },
+    {
+      "slug": "celebrities",
+      "label": "Celebrities",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 695.5056,
+      "liquidity_sum": 6605.5585,
+      "open_interest_sum": 5497.2278,
+      "learning_score": 7.238268
+    },
+    {
+      "slug": "taylor-swift",
+      "label": "Taylor Swift",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 695.5056,
+      "liquidity_sum": 6605.5585,
+      "open_interest_sum": 5497.2278,
+      "learning_score": 7.238268
+    },
+    {
+      "slug": "supreme-court",
+      "label": "Supreme Court",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 142.25,
+      "liquidity_sum": 59660.4013,
+      "open_interest_sum": 9048.3725,
+      "learning_score": 7.202726
+    },
+    {
+      "slug": "prediction-markets",
+      "label": "Prediction Markets",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 142.25,
+      "liquidity_sum": 59660.4013,
+      "open_interest_sum": 9048.3725,
+      "learning_score": 7.202726
+    },
+    {
+      "slug": "legal",
+      "label": "legal",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 142.25,
+      "liquidity_sum": 59660.4013,
+      "open_interest_sum": 9048.3725,
+      "learning_score": 7.202726
+    },
+    {
+      "slug": "trump-netanyahu",
+      "label": "Trump-Netanyahu",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 522.6895,
+      "liquidity_sum": 10710.1799,
+      "open_interest_sum": 2374.4854,
+      "learning_score": 7.114763
+    },
+    {
+      "slug": "military-action",
+      "label": "Military Actions",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 146.9747,
+      "liquidity_sum": 30624.6595,
+      "open_interest_sum": 14474.8624,
+      "learning_score": 7.069092
+    },
+    {
+      "slug": "us-iran",
+      "label": "US-Iran",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 146.9747,
+      "liquidity_sum": 30624.6595,
+      "open_interest_sum": 14474.8624,
+      "learning_score": 7.069092
+    },
+    {
+      "slug": "hawaii-midterm",
+      "label": "Hawaii Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 200.0,
+      "liquidity_sum": 35032.6056,
+      "open_interest_sum": 1844.7524,
+      "learning_score": 6.973898
+    },
+    {
+      "slug": "metamask",
+      "label": "Metamask",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 108.33,
+      "liquidity_sum": 11247.4165,
+      "open_interest_sum": 86376.0432,
+      "learning_score": 6.905482
+    },
+    {
+      "slug": "pumpptfun",
+      "label": "Pump.Fun",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 256.9641,
+      "liquidity_sum": 3777.9337,
+      "open_interest_sum": 22136.5739,
+      "learning_score": 6.782981
+    },
+    {
+      "slug": "colorado-midterm",
+      "label": "Colorado Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 123.8205,
+      "liquidity_sum": 36204.7352,
+      "open_interest_sum": 2144.4632,
+      "learning_score": 6.768127
+    },
+    {
+      "slug": "abstract",
+      "label": "Abstract",
+      "tradable_events": 1,
+      "tradable_markets": 6,
+      "volume24h_sum": 46.8817,
+      "liquidity_sum": 9146.5541,
+      "open_interest_sum": 51123.4182,
+      "learning_score": 6.394338
+    },
+    {
+      "slug": "2025-predictions",
+      "label": "2025 Predictions",
+      "tradable_events": 2,
+      "tradable_markets": 2,
+      "volume24h_sum": 23.39,
+      "liquidity_sum": 26747.2819,
+      "open_interest_sum": 71166.2925,
+      "learning_score": 6.386203
+    },
+    {
+      "slug": "syria",
+      "label": "Syria",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 48.3238,
+      "liquidity_sum": 14846.4301,
+      "open_interest_sum": 13432.549,
+      "learning_score": 6.291362
+    },
+    {
+      "slug": "trump-x-al-sharaa",
+      "label": "Trump x al-Sharaa",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 48.3238,
+      "liquidity_sum": 14846.4301,
+      "open_interest_sum": 13432.549,
+      "learning_score": 6.291362
+    },
+    {
+      "slug": "uk",
+      "label": "UK",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 116.93,
+      "liquidity_sum": 3945.0888,
+      "open_interest_sum": 7717.4914,
+      "learning_score": 6.266826
+    },
+    {
+      "slug": "pedophile",
+      "label": "pedophile",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 116.93,
+      "liquidity_sum": 3945.0888,
+      "open_interest_sum": 7717.4914,
+      "learning_score": 6.266826
+    },
+    {
+      "slug": "starmer",
+      "label": "Starmer",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 116.93,
+      "liquidity_sum": 3945.0888,
+      "open_interest_sum": 7717.4914,
+      "learning_score": 6.266826
+    },
+    {
+      "slug": "england",
+      "label": "England",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 116.93,
+      "liquidity_sum": 3945.0888,
+      "open_interest_sum": 7717.4914,
+      "learning_score": 6.266826
+    },
+    {
+      "slug": "uk-labour-leadership",
+      "label": "UK Labour Leadership",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 116.93,
+      "liquidity_sum": 3945.0888,
+      "open_interest_sum": 7717.4914,
+      "learning_score": 6.266826
+    },
+    {
+      "slug": "georgia-midterm",
+      "label": "Georgia Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 33.112,
+      "liquidity_sum": 27745.1361,
+      "open_interest_sum": 8032.6233,
+      "learning_score": 6.237719
+    },
+    {
+      "slug": "nebraska-midterm",
+      "label": "Nebraska Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 39.4121,
+      "liquidity_sum": 27201.6848,
+      "open_interest_sum": 3051.1343,
+      "learning_score": 6.171355
+    },
+    {
+      "slug": "megaeth",
+      "label": "MegaETH",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 120.9226,
+      "liquidity_sum": 2413.3431,
+      "open_interest_sum": 9007.4608,
+      "learning_score": 6.138993
+    },
+    {
+      "slug": "humanoid",
+      "label": "humanoid",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 85.9669,
+      "liquidity_sum": 3185.9992,
+      "open_interest_sum": 7810.8524,
+      "learning_score": 6.031982
+    },
+    {
+      "slug": "tesla",
+      "label": "Tesla",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 85.9669,
+      "liquidity_sum": 3185.9992,
+      "open_interest_sum": 7810.8524,
+      "learning_score": 6.031982
+    },
+    {
+      "slug": "optimus",
+      "label": "Optimus",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 85.9669,
+      "liquidity_sum": 3185.9992,
+      "open_interest_sum": 7810.8524,
+      "learning_score": 6.031982
+    },
+    {
+      "slug": "robot",
+      "label": "Robot",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 85.9669,
+      "liquidity_sum": 3185.9992,
+      "open_interest_sum": 7810.8524,
+      "learning_score": 6.031982
+    },
+    {
+      "slug": "kansas-midterm",
+      "label": "Kansas Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 60.0,
+      "liquidity_sum": 7182.2613,
+      "open_interest_sum": 1192.2816,
+      "learning_score": 5.83689
+    },
+    {
+      "slug": "iowa-midterm",
+      "label": "Iowa Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 22.12,
+      "liquidity_sum": 11074.3447,
+      "open_interest_sum": 12203.4286,
+      "learning_score": 5.830456
+    },
+    {
+      "slug": "maine-midterm",
+      "label": "Maine Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 15.7527,
+      "liquidity_sum": 29579.1404,
+      "open_interest_sum": 4927.681,
+      "learning_score": 5.828091
+    },
+    {
+      "slug": "exchange",
+      "label": "exchange",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 20.6,
+      "liquidity_sum": 3854.6784,
+      "open_interest_sum": 49466.1439,
+      "learning_score": 5.669554
+    },
+    {
+      "slug": "crypto-listings",
+      "label": "Crypto Listings",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 20.6,
+      "liquidity_sum": 3854.6784,
+      "open_interest_sum": 49466.1439,
+      "learning_score": 5.669554
+    },
+    {
+      "slug": "axiom",
+      "label": "Axiom",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 32.3,
+      "liquidity_sum": 2568.9583,
+      "open_interest_sum": 14128.8663,
+      "learning_score": 5.59661
+    },
+    {
+      "slug": "france",
+      "label": "France",
+      "tradable_events": 2,
+      "tradable_markets": 2,
+      "volume24h_sum": 4.8713,
+      "liquidity_sum": 33380.129,
+      "open_interest_sum": 24141.4979,
+      "learning_score": 5.57845
+    },
+    {
+      "slug": "idaho-midterm",
+      "label": "Idaho Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 10.3627,
+      "liquidity_sum": 22983.2659,
+      "open_interest_sum": 1102.6803,
+      "learning_score": 5.333828
+    },
+    {
+      "slug": "arkansas-midterm",
+      "label": "Arkansas Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 10.4677,
+      "liquidity_sum": 26810.7994,
+      "open_interest_sum": 672.0341,
+      "learning_score": 5.310448
+    },
+    {
+      "slug": "turkey",
+      "label": "Turkey",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 0.4,
+      "liquidity_sum": 48505.0406,
+      "open_interest_sum": 166601.4228,
+      "learning_score": 5.243231
+    },
+    {
+      "slug": "macron",
+      "label": "Macron",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 2.79,
+      "liquidity_sum": 22892.6035,
+      "open_interest_sum": 21700.1486,
+      "learning_score": 5.210192
+    },
+    {
+      "slug": "resign",
+      "label": "resign",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 2.79,
+      "liquidity_sum": 22892.6035,
+      "open_interest_sum": 21700.1486,
+      "learning_score": 5.210192
+    },
+    {
+      "slug": "illinois-midterm",
+      "label": "Illinois Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 5.0,
+      "liquidity_sum": 32725.7255,
+      "open_interest_sum": 1859.1879,
+      "learning_score": 5.198859
+    },
+    {
+      "slug": "gov-shutdown",
+      "label": "Gov Shutdown",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 12.25,
+      "liquidity_sum": 11037.0467,
+      "open_interest_sum": 1049.9172,
+      "learning_score": 5.163
+    },
+    {
+      "slug": "massachusetts-midterm",
+      "label": "Massachusetts Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
       "volume24h_sum": 0.0,
-      "liquidity_sum": 15715.1226,
-      "open_interest_sum": 16438.4321,
-      "learning_score": 4.424163
+      "liquidity_sum": 28116.4268,
+      "open_interest_sum": 14990.4308,
+      "learning_score": 4.570459
     },
     {
       "slug": "minnesota-midterm",
@@ -1527,9 +1507,9 @@
       "tradable_events": 1,
       "tradable_markets": 2,
       "volume24h_sum": 0.0,
-      "liquidity_sum": 20634.2851,
+      "liquidity_sum": 37601.9499,
       "open_interest_sum": 6804.5785,
-      "learning_score": 4.359183
+      "learning_score": 4.539207
     },
     {
       "slug": "arizona-midterm",
@@ -1537,9 +1517,9 @@
       "tradable_events": 1,
       "tradable_markets": 2,
       "volume24h_sum": 0.0,
-      "liquidity_sum": 13223.0637,
+      "liquidity_sum": 20819.8165,
       "open_interest_sum": 14350.6243,
-      "learning_score": 4.337611
+      "learning_score": 4.473786
     },
     {
       "slug": "maryland-midterm",
@@ -1547,49 +1527,9 @@
       "tradable_events": 1,
       "tradable_markets": 2,
       "volume24h_sum": 0.0,
-      "liquidity_sum": 17959.8998,
-      "open_interest_sum": 2662.5079,
-      "learning_score": 4.176826
-    },
-    {
-      "slug": "colorado-midterm",
-      "label": "Colorado Midterm",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 0.0,
-      "liquidity_sum": 19068.2716,
-      "open_interest_sum": 2146.6261,
-      "learning_score": 4.162498
-    },
-    {
-      "slug": "us-government",
-      "label": "us government",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 0.0,
-      "liquidity_sum": 20584.8733,
-      "open_interest_sum": 1433.9477,
-      "learning_score": 4.124971
-    },
-    {
-      "slug": "house",
-      "label": "house",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 0.0,
-      "liquidity_sum": 20584.8733,
-      "open_interest_sum": 1433.9477,
-      "learning_score": 4.124971
-    },
-    {
-      "slug": "illinois-midterm",
-      "label": "Illinois Midterm",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 0.0,
-      "liquidity_sum": 16720.9276,
-      "open_interest_sum": 1859.1879,
-      "learning_score": 4.101538
+      "liquidity_sum": 32196.1494,
+      "open_interest_sum": 2667.5071,
+      "learning_score": 4.352212
     },
     {
       "slug": "alabama-midterm",
@@ -1597,49 +1537,119 @@
       "tradable_events": 1,
       "tradable_markets": 2,
       "volume24h_sum": 0.0,
-      "liquidity_sum": 13886.9406,
-      "open_interest_sum": 2278.5752,
-      "learning_score": 4.076325
+      "liquidity_sum": 28786.7916,
+      "open_interest_sum": 2280.0885,
+      "learning_score": 4.295104
     },
     {
-      "slug": "axiom",
-      "label": "Axiom",
+      "slug": "us-government",
+      "label": "us government",
       "tradable_events": 1,
       "tradable_markets": 2,
       "volume24h_sum": 0.0,
-      "liquidity_sum": 3214.8728,
-      "open_interest_sum": 14178.8563,
-      "learning_score": 3.911623
+      "liquidity_sum": 34087.5222,
+      "open_interest_sum": 1433.9477,
+      "learning_score": 4.276278
     },
     {
-      "slug": "arkansas-midterm",
-      "label": "Arkansas Midterm",
+      "slug": "house",
+      "label": "house",
       "tradable_events": 1,
       "tradable_markets": 2,
       "volume24h_sum": 0.0,
-      "liquidity_sum": 9111.4151,
-      "open_interest_sum": 665.0276,
-      "learning_score": 3.765348
+      "liquidity_sum": 34087.5222,
+      "open_interest_sum": 1433.9477,
+      "learning_score": 4.276278
     },
     {
-      "slug": "idaho-midterm",
-      "label": "Idaho Midterm",
-      "tradable_events": 1,
-      "tradable_markets": 2,
-      "volume24h_sum": 0.0,
-      "liquidity_sum": 6553.9743,
-      "open_interest_sum": 1092.9996,
-      "learning_score": 3.740964
-    },
-    {
-      "slug": "gov-shutdown",
-      "label": "Gov Shutdown",
+      "slug": "taxes",
+      "label": "Taxes",
       "tradable_events": 1,
       "tradable_markets": 1,
       "volume24h_sum": 0.0,
-      "liquidity_sum": 3500.1201,
-      "open_interest_sum": 1049.9172,
-      "learning_score": 3.526522
+      "liquidity_sum": 10311.7539,
+      "open_interest_sum": 8385.3548,
+      "learning_score": 4.162153
+    },
+    {
+      "slug": "other",
+      "label": "Other",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 0.0,
+      "liquidity_sum": 10311.7539,
+      "open_interest_sum": 8385.3548,
+      "learning_score": 4.162153
+    },
+    {
+      "slug": "fiscal",
+      "label": "Fiscal",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 0.0,
+      "liquidity_sum": 10311.7539,
+      "open_interest_sum": 8385.3548,
+      "learning_score": 4.162153
+    },
+    {
+      "slug": "crypto-legal",
+      "label": "Crypto Legal",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 0.0,
+      "liquidity_sum": 10311.7539,
+      "open_interest_sum": 8385.3548,
+      "learning_score": 4.162153
+    },
+    {
+      "slug": "connecticut-midterm",
+      "label": "Connecticut Midterm",
+      "tradable_events": 1,
+      "tradable_markets": 2,
+      "volume24h_sum": 0.0,
+      "liquidity_sum": 24174.9098,
+      "open_interest_sum": 1223.5879,
+      "learning_score": 4.149418
+    },
+    {
+      "slug": "stablecoins",
+      "label": "Stablecoins",
+      "tradable_events": 2,
+      "tradable_markets": 2,
+      "volume24h_sum": 0.0,
+      "liquidity_sum": 2730.3506,
+      "open_interest_sum": 35586.1302,
+      "learning_score": 4.000657
+    },
+    {
+      "slug": "ostium",
+      "label": "Ostium",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 0.0,
+      "liquidity_sum": 5127.8399,
+      "open_interest_sum": 8990.0781,
+      "learning_score": 3.963046
+    },
+    {
+      "slug": "usdt",
+      "label": "usdt",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 0.0,
+      "liquidity_sum": 2366.4155,
+      "open_interest_sum": 21988.6654,
+      "learning_score": 3.865273
+    },
+    {
+      "slug": "felix",
+      "label": "Felix",
+      "tradable_events": 1,
+      "tradable_markets": 1,
+      "volume24h_sum": 0.0,
+      "liquidity_sum": 622.2758,
+      "open_interest_sum": 31071.1625,
+      "learning_score": 3.516764
     },
     {
       "slug": "unit",
@@ -1647,9 +1657,9 @@
       "tradable_events": 1,
       "tradable_markets": 2,
       "volume24h_sum": 0.0,
-      "liquidity_sum": 1045.1931,
-      "open_interest_sum": 2398.5414,
-      "learning_score": 3.30826
+      "liquidity_sum": 1071.394,
+      "open_interest_sum": 2398.5413,
+      "learning_score": 3.31568
     },
     {
       "slug": "price-comparison",
@@ -1657,9 +1667,9 @@
       "tradable_events": 1,
       "tradable_markets": 1,
       "volume24h_sum": 0.0,
-      "liquidity_sum": 358.9602,
+      "liquidity_sum": 363.9351,
       "open_interest_sum": 13597.4648,
-      "learning_score": 3.228112
+      "learning_score": 3.23223
     },
     {
       "slug": "gov-reserve",
@@ -1667,9 +1677,9 @@
       "tradable_events": 1,
       "tradable_markets": 1,
       "volume24h_sum": 0.0,
-      "liquidity_sum": 747.9366,
+      "liquidity_sum": 752.4678,
       "open_interest_sum": 367.0355,
-      "learning_score": 2.906481
+      "learning_score": 2.90829
     }
   ]
 }
