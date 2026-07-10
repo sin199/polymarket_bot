@@ -1,11 +1,11 @@
 # Polymarket Signals (Heuristic)
 
-- Date: `2026-07-09`
-- Generated UTC: `2026-07-09T06:10:24.811010+00:00`
+- Date: `2026-07-10`
+- Generated UTC: `2026-07-10T06:09:19.936047+00:00`
 - Lookback days: `7`
 - Edge threshold: `0.03`
 
 | # | Market | Outcome | Price | Fair | Edge | z | Liquidity | Vol24h | Tags | End |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 1 | Will England win the 2026 FIFA World Cup? (`will-england-win-the-2026-fifa-world-cup-937`) | `No` | 0.8405 | 0.883786 | 0.043286 | -0.9879 | 6676439.50862 | 1534436.00395 | `sports, soccer, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
-| 2 | Will Spain win the 2026 FIFA World Cup? (`will-spain-win-the-2026-fifa-world-cup-963`) | `No` | 0.8125 | 0.848929 | 0.036429 | -1.1291 | 8443649.61776 | 1033246.974176 | `sports, soccer, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 1 | Will France win the 2026 FIFA World Cup? (`will-france-win-the-2026-fifa-world-cup-924`) | `No` | 0.6145 | 0.6575 | 0.043 | -1.9211 | 6888430.61959 | 5851954.447057 | `sports, soccer, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
+| 2 | Will England win the 2026 FIFA World Cup? (`will-england-win-the-2026-fifa-world-cup-937`) | `No` | 0.8405 | 0.871357 | 0.030857 | -0.7411 | 6313961.1621 | 1791052.376407 | `sports, soccer, fifa-world-cup, 2026-fifa-world-cup` | `2026-07-20T00:00:00Z` |
