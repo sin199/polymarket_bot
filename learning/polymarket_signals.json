@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-07-19",
-  "generated_at_utc": "2026-07-20T05:44:52.624917+00:00",
+  "date": "2026-07-21",
+  "generated_at_utc": "2026-07-21T05:25:19.927141+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,48 +9,5 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": [
-    {
-      "token_id": "112680630004798425069810935278212000865453267506345451433803052322987302357330",
-      "market_slug": "will-spain-win-the-2026-fifa-world-cup-963",
-      "question": "Will Spain win the 2026 FIFA World Cup?",
-      "outcome": "No",
-      "price": 0.4095,
-      "fair": 0.577786,
-      "edge": 0.168286,
-      "z": -0.8337,
-      "liquidity": 7496391.57474,
-      "volume24h": 2230817.251866,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "end_date": "2026-07-20T00:00:00Z"
-    },
-    {
-      "token_id": "115428153746996892211798999366308897078723117634059783423375188043903703749062",
-      "market_slug": "will-argentina-win-the-2026-fifa-world-cup-245",
-      "question": "Will Argentina win the 2026 FIFA World Cup?",
-      "outcome": "No",
-      "price": 0.5905,
-      "fair": 0.717643,
-      "edge": 0.127143,
-      "z": -1.0605,
-      "liquidity": 7945964.6718,
-      "volume24h": 2592188.382282,
-      "tag_slugs": [
-        "sports",
-        "soccer",
-        "fifa-world-cup",
-        "2026-fifa-world-cup",
-        "hide-from-new",
-        "wc-tournament-futures"
-      ],
-      "end_date": "2026-07-20T00:00:00Z"
-    }
-  ]
+  "signals": []
 }
