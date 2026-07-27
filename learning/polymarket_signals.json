@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-07-26",
-  "generated_at_utc": "2026-07-26T05:36:54.680467+00:00",
+  "date": "2026-07-27",
+  "generated_at_utc": "2026-07-27T05:55:33.004535+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,5 +9,24 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": []
+  "signals": [
+    {
+      "token_id": "77740376296468109233042620775325425521895874827413068707200627224591548200577",
+      "market_slug": "will-harry-kane-win-the-2026-ballon-dor",
+      "question": "Will Harry Kane win the 2026 Ballon d'Or?",
+      "outcome": "No",
+      "price": 0.5565,
+      "fair": 0.586786,
+      "edge": 0.030286,
+      "z": -1.7459,
+      "liquidity": 541832.08163,
+      "volume24h": 71244.569498,
+      "tag_slugs": [
+        "soccer",
+        "sports",
+        "awards"
+      ],
+      "end_date": "2026-10-31T00:00:00Z"
+    }
+  ]
 }
