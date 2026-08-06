@@ -1,53 +1,53 @@
 # Polymarket Daily Market Snapshot (Top Tradable Markets)
 
-- Snapshot UTC: `2026-08-05T05:18:53.678531+00:00`
+- Snapshot UTC: `2026-08-06T05:21:15.255317+00:00`
 - Active events scanned: `100`
 - Tradable events: `100`
-- Tradable markets: `418`
-- Top markets stored: `418`
-- Tags in top set: `167`
+- Tradable markets: `411`
+- Top markets stored: `411`
+- Tags in top set: `171`
 
 ## Top Markets (by score)
 
 | # | Market | End | Tags | Vol24h | Liquidity | Score |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Will Eduardo Leite win the 2026 Brazilian presidential election? (`will-eduardo-leite-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 628991.405035 | 1674428.0977 | 13.692572 |
-| 2 | Will Mike Johnson win the 2028 Republican presidential nomination? (`will-mike-johnson-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `united-states, politics, us-presidential-election, elections` | 525048.431249 | 1095948.2792 | 13.502401 |
-| 3 | Will Helder Barbalho win the 2026 Brazilian presidential election? (`will-helder-barbalho-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 628991.405035 | 458288.7245 | 13.368641 |
-| 4 | Will Mike Pence win the 2028 Republican presidential nomination? (`will-mike-pence-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `united-states, politics, us-presidential-election, elections` | 224534.428328 | 2065338.09149 | 13.066198 |
-| 5 | Will Sarah Anthony win the 2026 Michigan Democratic Primary? (`will-sarah-anthony-win-the-2026-michigan-democratic-primary`) | `2026-08-04T00:00:00Z` | `primary-elections, senate-primary, democratic-primary, michigan-primary` | 1099972.061066 | 27787.35305 | 12.976515 |
-| 6 | Will Kristen McDonald Rivet win the 2026 Michigan Democratic Primary? (`will-kristen-mcdonald-rivet-win-the-2026-michigan-democratic-primary`) | `2026-08-04T00:00:00Z` | `primary-elections, senate-primary, democratic-primary, michigan-primary` | 1099972.061066 | 27096.26422 | 12.970219 |
-| 7 | Will Andy Levin win the 2026 Michigan Democratic Primary? (`will-andy-levin-win-the-2026-michigan-democratic-primary`) | `2026-08-04T00:00:00Z` | `primary-elections, senate-primary, democratic-primary, michigan-primary` | 1099972.061066 | 26675.13979 | 12.966303 |
-| 8 | Will Matt Sahr win the 2026 Michigan Democratic Primary? (`will-matt-sahr-win-the-2026-michigan-democratic-primary`) | `2026-08-04T00:00:00Z` | `primary-elections, senate-primary, democratic-primary, michigan-primary` | 1099972.061066 | 25524.46312 | 12.95528 |
-| 9 | Will Haley Stevens win the 2026 Michigan Democratic Primary? (`will-haley-stevens-win-the-2026-michigan-democratic-primary`) | `2026-08-04T00:00:00Z` | `primary-elections, senate-primary, democratic-primary, michigan-primary` | 573987.953072 | 70186.22624 | 12.752851 |
-| 10 | Will Abdul El-Sayed win the 2026 Michigan Democratic Primary? (`will-abdul-el-sayed-win-the-2026-michigan-democratic-primary`) | `2026-08-04T00:00:00Z` | `primary-elections, senate-primary, democratic-primary, michigan-primary` | 514730.31344 | 77452.04922 | 12.701202 |
-| 11 | Will Vinícius Júnior win the 2026 Ballon d'Or? (`will-vincius-jnior-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 205686.049732 | 682517.99257 | 12.653164 |
-| 12 | Will Mohamed Salah win the 2026 Ballon d'Or? (`will-mohamed-salah-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 205686.049732 | 681878.94388 | 12.652929 |
-| 13 | Will Federico Valverde win the 2026 Ballon d'Or? (`will-federico-valverde-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 205686.049732 | 666933.10655 | 12.647389 |
-| 14 | Will Lautaro Martinez win the 2026 Ballon d'Or? (`will-lautaro-martinez-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 205686.049732 | 663669.14709 | 12.646162 |
-| 15 | Will Raphinha win the 2026 Ballon d'Or? (`will-raphinha-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 205686.049732 | 651542.76822 | 12.641552 |
-| 16 | Will Bruno Fernandes win the 2026 Ballon d'Or? (`will-bruno-fernandes-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 205686.049732 | 641655.66713 | 12.637729 |
-| 17 | Will Julian Alvarez win the 2026 Ballon d'Or? (`will-julian-alvarez-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 205686.049732 | 639124.01102 | 12.636741 |
-| 18 | Will Luis Diaz win the 2026 Ballon d'Or? (`will-luis-diaz-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 205686.049732 | 632235.25524 | 12.634032 |
-| 19 | Will Dominik Szoboszlai win the 2026 Ballon d'Or? (`will-dominik-szoboszlai-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 205686.049732 | 526568.5317 | 12.588312 |
-| 20 | Will Bukayo Saka win the 2026 Ballon d'Or? (`will-bukayo-saka-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 205686.049732 | 509948.54168 | 12.580294 |
-| 21 | Will Kim Kardashian win the 2028 Republican presidential nomination? (`will-kim-kardashian-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `united-states, politics, us-presidential-election, elections` | 106751.054662 | 2304529.70325 | 12.573126 |
-| 22 | Will Enzo Fernandez win the 2026 Ballon d'Or? (`will-enzo-fernandez-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 205686.049732 | 416756.64714 | 12.529842 |
-| 23 | Will Rodrygo win the 2026 Ballon d'Or? (`will-rodrygo-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 205686.049732 | 398509.49934 | 12.518649 |
-| 24 | Will Hillary Clinton win the 2028 Democratic presidential nomination? (`will-hillary-clinton-win-the-2028-democratic-presidential-nomination`) | `2028-11-07T00:00:00Z` | `united-states, elections, politics, us-presidential-election` | 59774.918 | 2871501.14907 | 12.228872 |
-| 25 | Will Jasmine Crockett win the 2028 Democratic presidential nomination? (`will-jasmine-crockett-win-the-2028-democratic-presidential-nomination`) | `2028-11-07T00:00:00Z` | `united-states, elections, politics, us-presidential-election` | 52085.580661 | 2087604.94405 | 12.052781 |
-| 26 | Will Tarcisio de Freitas win the 2026 Brazilian presidential election? (`will-tarcisio-de-frietas-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 102043.72 | 383064.83613 | 12.050721 |
-| 27 | Will Ronaldo Caiado win the 2026 Brazilian presidential election? (`will-ronaldo-caiado-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 126968.574784 | 198807.40749 | 12.039731 |
-| 28 | Will Wes Moore win the 2028 US Presidential Election? (`will-wes-moore-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `president, united-states, us-presidential-election, elections` | 82863.623875 | 325401.57484 | 11.998864 |
-| 29 | Putin out as President of Russia by December 31, 2026? (`putin-out-before-2027-346`) | `2026-12-31T18:30:00Z` | `putin, geopolitics, ukraine, politics` | 66345.790269 | 873131.302 | 11.993171 |
-| 30 | Will Romeu Zema win the 2026 Brazilian presidential election? (`will-romeu-zema-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 94660.429503 | 282499.84962 | 11.922017 |
-| 31 | Will China invade Taiwan by end of 2026? (`will-china-invade-taiwan-before-2027`) | `2026-12-31T00:00:00Z` | `politics, world, geopolitics, foreign-policy` | 61782.548351 | 736657.22583 | 11.879582 |
-| 32 | Will Liz Cheney win the 2028 Democratic presidential nomination? (`will-liz-cheney-win-the-2028-democratic-presidential-nomination-551`) | `2028-11-07T00:00:00Z` | `united-states, elections, politics, us-presidential-election` | 31982.060656 | 2456141.07385 | 11.752033 |
-| 33 | Will Vivek Ramaswamy win the 2028 Republican presidential nomination? (`will-vivek-ramaswamy-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `united-states, politics, us-presidential-election, elections` | 48675.523155 | 772918.0861 | 11.750293 |
-| 34 | Will Roy Cooper win the 2028 Democratic presidential nomination? (`will-roy-cooper-win-the-2028-democratic-presidential-nomination-286`) | `2028-11-07T00:00:00Z` | `united-states, elections, politics, us-presidential-election` | 35070.214733 | 1680186.75542 | 11.721634 |
-| 35 | Will Pete Buttigieg win the 2028 US Presidential Election? (`will-pete-buttigieg-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `president, united-states, us-presidential-election, elections` | 46107.74 | 502599.36694 | 11.697203 |
-| 36 | Will the Democratic Party control the House after the 2026 Midterm elections? (`will-the-democratic-party-control-the-house-after-the-2026-midterm-elections`) | `2026-11-03T00:00:00Z` | `parent-for-derivative, united-states, us-presidential-election, politics` | 56466.720633 | 507542.956 | 11.688456 |
-| 37 | Will Flávio Bolsonaro win the 2026 Brazilian presidential election? (`will-flvio-bolsonaro-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 71192.065611 | 219532.40035 | 11.659535 |
-| 38 | Will no Fed rate cuts happen in 2026? (`will-no-fed-rate-cuts-happen-in-2026`) | `2026-12-31T00:00:00Z` | `rewards-200-4pt5-50, fed-rates, economic-policy, fed` | 89674.556453 | 136309.55214 | 11.657053 |
-| 39 | Will Tucker Carlson win the 2028 Republican presidential nomination? (`will-tucker-carlson-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `united-states, politics, us-presidential-election, elections` | 47693.368507 | 342440.83721 | 11.532507 |
-| 40 | Will James Talarico win the 2028 US Presidential Election? (`will-james-talarico-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `president, united-states, us-presidential-election, elections` | 27128.21225 | 1015535.21448 | 11.501774 |
+| 1 | Will Cole Palmer win the 2026 Ballon d'Or? (`will-cole-palmer-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 718257.01603 | 13.675781 |
+| 2 | Will Mohamed Salah win the 2026 Ballon d'Or? (`will-mohamed-salah-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 717764.84485 | 13.67561 |
+| 3 | Will Federico Valverde win the 2026 Ballon d'Or? (`will-federico-valverde-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 705207.51655 | 13.671197 |
+| 4 | Will Lautaro Martinez win the 2026 Ballon d'Or? (`will-lautaro-martinez-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 699411.03168 | 13.669134 |
+| 5 | Will Desire Doue win the 2026 Ballon d'Or? (`will-desire-doue-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 687007.92518 | 13.664661 |
+| 6 | Will Bruno Fernandes win the 2026 Ballon d'Or? (`will-bruno-fernandes-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 680293.20054 | 13.662205 |
+| 7 | Will Julian Alvarez win the 2026 Ballon d'Or? (`will-julian-alvarez-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 677563.12559 | 13.6612 |
+| 8 | Will Luis Diaz win the 2026 Ballon d'Or? (`will-luis-diaz-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 671473.85321 | 13.658943 |
+| 9 | Will Pedri win the 2026 Ballon d'Or? (`will-pedri-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 648486.3603 | 13.650235 |
+| 10 | Will Dominik Szoboszlai win the 2026 Ballon d'Or? (`will-dominik-szoboszlai-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 602055.53648 | 13.631662 |
+| 11 | Will Bukayo Saka win the 2026 Ballon d'Or? (`will-bukayo-saka-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 549092.52265 | 13.608641 |
+| 12 | Will Enzo Fernandez win the 2026 Ballon d'Or? (`will-enzo-fernandez-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 498877.97698 | 13.584665 |
+| 13 | Will Rodrygo win the 2026 Ballon d'Or? (`will-rodrygo-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 866729.336181 | 480959.82218 | 13.57552 |
+| 14 | Will Abigail Spanberger win the 2028 US Presidential Election? (`will-abigail-spanberger-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `president, united-states, us-presidential-election, elections` | 403487.660091 | 1559704.70229 | 13.499978 |
+| 15 | Will Elissa Slotkin win the 2028 Democratic presidential nomination? (`will-elissa-slotkin-win-the-2028-democratic-presidential-nomination`) | `2028-11-07T00:00:00Z` | `united-states, elections, politics, us-presidential-election` | 481951.9595 | 836623.39082 | 13.38193 |
+| 16 | Will Declan Rice win the 2026 Ballon d'Or? (`will-declan-rice-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 214766.93 | 466427.2248 | 12.591231 |
+| 17 | Will Harry Kane win the 2026 Ballon d'Or? (`will-harry-kane-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 181559.377749 | 250514.54348 | 12.318256 |
+| 18 | Will Tucker Carlson win the 2028 Republican presidential nomination? (`will-tucker-carlson-win-the-2028-republican-presidential-nomination`) | `2028-11-07T00:00:00Z` | `united-states, politics, us-presidential-election, elections` | 131097.841695 | 328320.77834 | 12.228814 |
+| 19 | Will Thomas Massie win the 2028 US Presidential Election? (`will-thomas-massie-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `president, united-states, us-presidential-election, elections` | 95559.765671 | 306339.15841 | 12.084818 |
+| 20 | Xi Jinping out before 2027? (`xi-jinping-out-before-2027`) | `2026-12-31T00:00:00Z` | `hfc, geopolitics, world, world-affairs` | 121379.800059 | 217361.87006 | 12.023331 |
+| 21 | Will Ronaldo Caiado win the 2026 Brazilian presidential election? (`will-ronaldo-caiado-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 107669.457286 | 174563.90284 | 11.892508 |
+| 22 | Will Renan Santos win the 2026 Brazilian presidential election? (`will-renan-santos-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 83634.777402 | 301666.90244 | 11.852443 |
+| 23 | Will Tucker Carlson win the 2028 US Presidential Election? (`will-tucker-carlson-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `president, united-states, us-presidential-election, elections` | 65093.220181 | 353180.7628 | 11.851642 |
+| 24 | Will Ousmane Dembélé win the 2026 Ballon d'Or? (`will-ousmane-dembl-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 93948.396189 | 212996.32283 | 11.816514 |
+| 25 | Will Michael Olise win the 2026 Ballon d'Or? (`will-michael-olise-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 73683.2965 | 403920.41169 | 11.806422 |
+| 26 | Will Vitinha win the 2026 Ballon d'Or? (`will-vitinha-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 61310.452 | 593844.80071 | 11.774096 |
+| 27 | Will Pau Cubarsi win the 2026 Ballon d'Or? (`will-pau-cubarsi-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 94658.031333 | 156708.49994 | 11.74506 |
+| 28 | Will Luiz Inácio Lula da Silva win the 2026 Brazilian presidential election? (`will-luiz-incio-lula-da-silva-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 64784.123654 | 371464.678 | 11.725699 |
+| 29 | Will Aldo Rebelo win the 2026 Brazilian presidential election? (`will-aldo-rebelo-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 35000.0 | 1584906.13907 | 11.657415 |
+| 30 | Will Eduardo Bolsonaro win the 2026 Brazilian presidential election? (`will-eduardo-bolsonaro-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 41000.0 | 952167.68543 | 11.640784 |
+| 31 | Will Michelle Bolsonaro win the 2026 Brazilian presidential election? (`will-michelle-bolsonaro-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 67603.360208 | 207545.08859 | 11.60999 |
+| 32 | Will Eduardo Leite win the 2026 Brazilian presidential election? (`will-eduardo-leite-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 30042.04 | 1708209.53735 | 11.569223 |
+| 33 | Will Carlos Roberto Massa Júnior win the 2026 Brazilian presidential election? (`will-carlos-roberto-massa-jnior-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 30079.67 | 1551602.56719 | 11.54606 |
+| 34 | Will Jon Ossoff win the 2028 US Presidential Election? (`will-jon-ossoff-win-the-2028-us-presidential-election`) | `2028-11-07T00:00:00Z` | `president, united-states, us-presidential-election, elections` | 39639.218443 | 414323.44124 | 11.544364 |
+| 35 | Will Tereza Cristina win the 2026 Brazilian presidential election? (`will-tereza-cristina-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 63199.2 | 180635.83644 | 11.528119 |
+| 36 | Will Flávio Bolsonaro win the 2026 Brazilian presidential election? (`will-flvio-bolsonaro-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 56741.980723 | 231033.38359 | 11.514195 |
+| 37 | 2026 Balance of Power: R Senate, R House (`2026-balance-of-power-r-senate-r-house-537`) | `2026-11-03T00:00:00Z` | `united-states, rewards-20-4pt5-50, politics, us-presidential-election` | 52509.944706 | 232627.2594 | 11.513476 |
+| 38 | Will Camilo Santana win the 2026 Brazilian presidential election? (`will-camilo-santana-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 44784.2125 | 342647.37985 | 11.447072 |
+| 39 | Will Jude Bellingham win the 2026 Ballon d'Or? (`will-jude-bellingham-win-the-2026-ballon-dor`) | `2026-10-31T00:00:00Z` | `soccer, sports, awards` | 43638.374165 | 378084.72827 | 11.423216 |
+| 40 | Will Tarcisio de Freitas win the 2026 Brazilian presidential election? (`will-tarcisio-de-frietas-win-the-2026-brazilian-presidential-election`) | `2026-10-04T00:00:00Z` | `politics, macro-election-2, main-election, brazil` | 41126.06 | 381447.32219 | 11.414242 |
