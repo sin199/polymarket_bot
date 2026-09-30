@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-09-29",
-  "generated_at_utc": "2026-09-29T08:11:10.786555+00:00",
+  "date": "2026-09-30",
+  "generated_at_utc": "2026-09-30T08:13:59.217593+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -15,16 +15,17 @@
       "market_slug": "will-lamine-yamal-win-the-2026-ballon-dor",
       "question": "Will Lamine Yamal win the 2026 Ballon d'Or?",
       "outcome": "No",
-      "price": 0.572,
-      "fair": 0.725357,
-      "edge": 0.153357,
-      "z": -1.9074,
-      "liquidity": 77438.93398,
-      "volume24h": 127171.984236,
+      "price": 0.5405,
+      "fair": 0.691214,
+      "edge": 0.150714,
+      "z": -1.4843,
+      "liquidity": 90401.00831,
+      "volume24h": 79085.0639,
       "tag_slugs": [
         "soccer",
         "sports",
-        "awards"
+        "awards",
+        "ballon-dor"
       ],
       "end_date": "2027-01-01T04:59:00Z"
     },
@@ -33,34 +34,17 @@
       "market_slug": "will-harry-kane-win-the-2026-ballon-dor",
       "question": "Will Harry Kane win the 2026 Ballon d'Or?",
       "outcome": "Yes",
-      "price": 0.4485,
-      "fair": 0.549929,
-      "edge": 0.101429,
-      "z": -2.1017,
-      "liquidity": 86820.72024,
-      "volume24h": 115414.303125,
+      "price": 0.443,
+      "fair": 0.530286,
+      "edge": 0.087286,
+      "z": -1.449,
+      "liquidity": 82496.94459,
+      "volume24h": 76129.876589,
       "tag_slugs": [
         "soccer",
         "sports",
-        "awards"
-      ],
-      "end_date": "2027-01-01T04:59:00Z"
-    },
-    {
-      "token_id": "95640549996905293510297955529586737178285694064878854803914367446504739764113",
-      "market_slug": "will-kylian-mbapp-win-the-2026-ballon-dor",
-      "question": "Will Kylian Mbapp\u00e9 win the 2026 Ballon d'Or?",
-      "outcome": "Yes",
-      "price": 0.0305,
-      "fair": 0.070929,
-      "edge": 0.040429,
-      "z": -1.9643,
-      "liquidity": 116765.13212,
-      "volume24h": 108681.467403,
-      "tag_slugs": [
-        "soccer",
-        "sports",
-        "awards"
+        "awards",
+        "ballon-dor"
       ],
       "end_date": "2027-01-01T04:59:00Z"
     }
