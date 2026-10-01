@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-09-30T08:13:59.325237+00:00",
+  "generated_at_utc": "2026-10-01T08:37:01.910901+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -10,21 +10,21 @@
   },
   "period": {
     "days_total": 121,
-    "start": "2026-06-02",
-    "end": "2026-09-30"
+    "start": "2026-06-03",
+    "end": "2026-10-01"
   },
   "trades": {
-    "count": 93,
-    "wins": 38,
+    "count": 91,
+    "wins": 36,
     "losses": 55,
-    "win_rate": 0.408602,
-    "avg_return": -0.002209,
-    "median_return": 0.0,
+    "win_rate": 0.395604,
+    "avg_return": -0.013651,
+    "median_return": -0.001062,
     "skipped_no_exit": 6
   },
   "equity": {
     "start": 1.0,
-    "end": 0.002925,
+    "end": 0.002349,
     "max_drawdown": 0.998182
   },
   "best_day": {
