@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-10-03",
-  "generated_at_utc": "2026-10-03T07:50:36.025504+00:00",
+  "date": "2026-10-04",
+  "generated_at_utc": "2026-10-04T08:13:39.895995+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,25 +9,5 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": [
-    {
-      "token_id": "115364229170068359509280114761107502298430910856477421813089992309112580316620",
-      "market_slug": "will-lamine-yamal-win-the-2026-ballon-dor",
-      "question": "Will Lamine Yamal win the 2026 Ballon d'Or?",
-      "outcome": "No",
-      "price": 0.5395,
-      "fair": 0.577571,
-      "edge": 0.038071,
-      "z": -0.4319,
-      "liquidity": 97603.54726,
-      "volume24h": 127025.039239,
-      "tag_slugs": [
-        "soccer",
-        "sports",
-        "awards",
-        "ballon-dor"
-      ],
-      "end_date": "2027-01-01T04:59:00Z"
-    }
-  ]
+  "signals": []
 }
