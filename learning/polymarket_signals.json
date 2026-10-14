@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-10-13",
-  "generated_at_utc": "2026-10-13T09:09:25.788951+00:00",
+  "date": "2026-10-14",
+  "generated_at_utc": "2026-10-14T07:19:34.116544+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,44 +9,5 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": [
-    {
-      "token_id": "77740376296468109233042620775325425521895874827413068707200627224591548200577",
-      "market_slug": "will-harry-kane-win-the-2026-ballon-dor",
-      "question": "Will Harry Kane win the 2026 Ballon d'Or?",
-      "outcome": "No",
-      "price": 0.3785,
-      "fair": 0.422214,
-      "edge": 0.043714,
-      "z": -0.6257,
-      "liquidity": 86552.39691,
-      "volume24h": 70770.045767,
-      "tag_slugs": [
-        "soccer",
-        "sports",
-        "awards",
-        "ballon-dor"
-      ],
-      "end_date": "2027-01-01T04:59:00Z"
-    },
-    {
-      "token_id": "10466835326554416965099784068156829774726248334728156046559014834812912458273",
-      "market_slug": "will-lamine-yamal-win-the-2026-ballon-dor",
-      "question": "Will Lamine Yamal win the 2026 Ballon d'Or?",
-      "outcome": "Yes",
-      "price": 0.309,
-      "fair": 0.351571,
-      "edge": 0.042571,
-      "z": -0.631,
-      "liquidity": 94227.67994,
-      "volume24h": 67420.248584,
-      "tag_slugs": [
-        "soccer",
-        "sports",
-        "awards",
-        "ballon-dor"
-      ],
-      "end_date": "2027-01-01T04:59:00Z"
-    }
-  ]
+  "signals": []
 }
