@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "date": "2026-10-26",
-  "generated_at_utc": "2026-10-26T07:36:41.273363+00:00",
+  "date": "2026-10-27",
+  "generated_at_utc": "2026-10-27T07:34:24.336198+00:00",
   "params": {
     "lookback_days": 7,
     "edge_threshold": 0.03,
@@ -9,63 +9,5 @@
     "min_volume24h": 50.0,
     "top_n": 50
   },
-  "signals": [
-    {
-      "token_id": "43681720319477188597878188429504394796986333625436226983885469009299707562545",
-      "market_slug": "will-kylian-mbapp-win-the-2026-ballon-dor",
-      "question": "Will Kylian Mbapp\u00e9 win the 2026 Ballon d'Or?",
-      "outcome": "No",
-      "price": 0.785,
-      "fair": 0.908071,
-      "edge": 0.123071,
-      "z": -1.762,
-      "liquidity": 105452.57389,
-      "volume24h": 915015.158475,
-      "tag_slugs": [
-        "soccer",
-        "sports",
-        "awards",
-        "ballon-dor"
-      ],
-      "end_date": "2026-10-27T03:59:00Z"
-    },
-    {
-      "token_id": "10466835326554416965099784068156829774726248334728156046559014834812912458273",
-      "market_slug": "will-lamine-yamal-win-the-2026-ballon-dor",
-      "question": "Will Lamine Yamal win the 2026 Ballon d'Or?",
-      "outcome": "Yes",
-      "price": 0.0925,
-      "fair": 0.153714,
-      "edge": 0.061214,
-      "z": -1.4867,
-      "liquidity": 152845.74911,
-      "volume24h": 671549.268501,
-      "tag_slugs": [
-        "soccer",
-        "sports",
-        "awards",
-        "ballon-dor"
-      ],
-      "end_date": "2026-10-27T03:59:00Z"
-    },
-    {
-      "token_id": "72710166409980712002774407052535905861151156175854323762835102340552522606004",
-      "market_slug": "will-harry-kane-win-the-2026-ballon-dor",
-      "question": "Will Harry Kane win the 2026 Ballon d'Or?",
-      "outcome": "Yes",
-      "price": 0.6795,
-      "fair": 0.737357,
-      "edge": 0.057857,
-      "z": -1.7123,
-      "liquidity": 164479.83803,
-      "volume24h": 667962.219338,
-      "tag_slugs": [
-        "soccer",
-        "sports",
-        "awards",
-        "ballon-dor"
-      ],
-      "end_date": "2026-10-27T03:59:00Z"
-    }
-  ]
+  "signals": []
 }
