@@ -1,7 +1,7 @@
 # Polymarket Signals (Heuristic)
 
 - Date: `2026-10-27`
-- Generated UTC: `2026-12-08T12:58:42.047544+00:00`
+- Generated UTC: `2026-12-09T14:31:30.376120+00:00`
 - Lookback days: `7`
 - Edge threshold: `0.03`
 

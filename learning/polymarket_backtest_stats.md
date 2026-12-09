@@ -1,7 +1,7 @@
 # Polymarket Backtest (Heuristic Mean-Reversion)
 
-- Generated UTC: `2026-12-08T12:58:42.071806+00:00`
-- Period: `2026-08-10` → `2026-10-27` (days=79)
+- Generated UTC: `2026-12-09T14:31:30.408486+00:00`
+- Period: `2026-08-11` → `2026-10-27` (days=78)
 
 ## Params
 - Lookback days: `7`
