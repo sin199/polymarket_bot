@@ -1,6 +1,6 @@
 {
-  "snapshot_time_utc": "2026-12-31T09:06:48.518205+00:00",
-  "date": "2026-12-31",
+  "snapshot_time_utc": "2027-01-01T09:30:18.571227+00:00",
+  "date": "2027-01-01",
   "source_snapshot": "/home/runner/work/polymarket_bot/polymarket_bot/learning/polymarket_daily_market_snapshot.json",
   "params": {
     "allowed_tags": [
@@ -15,8 +15,365 @@
     "intraday_max_hours": 24
   },
   "summary": {
-    "tokens": 0,
-    "markets": 0
+    "tokens": 16,
+    "markets": 8
   },
-  "tokens": []
+  "tokens": [
+    {
+      "token_id": "89122639280139951852974936554756184346358334790398350569653103427135919364268",
+      "market_slug": "will-2026-be-the-fourth-hottest-year-on-record",
+      "question": "Will 2026 be the fourth-hottest year on record?",
+      "outcome": "Yes",
+      "price": 0.0005,
+      "end_date": "2027-03-02T04:59:00Z",
+      "end_ts": 1803963540,
+      "tag_slugs": [
+        "weather-science",
+        "pop-culture",
+        "global-temp",
+        "weather",
+        "climate-science"
+      ],
+      "volume24h": 4409.113077,
+      "liquidity": 64739.73989,
+      "open_interest": 323304.562219,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 9.278013
+    },
+    {
+      "token_id": "2181891582263788303439012738091569324420792649876246118480511957262994389258",
+      "market_slug": "will-2026-be-the-fourth-hottest-year-on-record",
+      "question": "Will 2026 be the fourth-hottest year on record?",
+      "outcome": "No",
+      "price": 0.9995,
+      "end_date": "2027-03-02T04:59:00Z",
+      "end_ts": 1803963540,
+      "tag_slugs": [
+        "weather-science",
+        "pop-culture",
+        "global-temp",
+        "weather",
+        "climate-science"
+      ],
+      "volume24h": 4409.113077,
+      "liquidity": 64739.73989,
+      "open_interest": 323304.562219,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 9.278013
+    },
+    {
+      "token_id": "106675477628507501040585426713979928715996831915977868937330396914038840931958",
+      "market_slug": "will-2026-be-the-third-hottest-year-on-record",
+      "question": "Will 2026 be the third-hottest year on record?",
+      "outcome": "Yes",
+      "price": 0.0005,
+      "end_date": "2027-03-02T04:59:00Z",
+      "end_ts": 1803963540,
+      "tag_slugs": [
+        "weather-science",
+        "pop-culture",
+        "global-temp",
+        "weather",
+        "climate-science"
+      ],
+      "volume24h": 4409.113077,
+      "liquidity": 53907.36801,
+      "open_interest": 323304.562219,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 9.232237
+    },
+    {
+      "token_id": "1931812278439411274621562204498438445306796659080252991795999379234493648897",
+      "market_slug": "will-2026-be-the-third-hottest-year-on-record",
+      "question": "Will 2026 be the third-hottest year on record?",
+      "outcome": "No",
+      "price": 0.9995,
+      "end_date": "2027-03-02T04:59:00Z",
+      "end_ts": 1803963540,
+      "tag_slugs": [
+        "weather-science",
+        "pop-culture",
+        "global-temp",
+        "weather",
+        "climate-science"
+      ],
+      "volume24h": 4409.113077,
+      "liquidity": 53907.36801,
+      "open_interest": 323304.562219,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 9.232237
+    },
+    {
+      "token_id": "36385708241103656881636928091267439785598872725658076323572114247897288109684",
+      "market_slug": "will-2026-be-the-fifth-hottest-year-on-record",
+      "question": "Will 2026 be the fifth-hottest year on record?",
+      "outcome": "Yes",
+      "price": 0.0005,
+      "end_date": "2027-03-02T04:59:00Z",
+      "end_ts": 1803963540,
+      "tag_slugs": [
+        "weather-science",
+        "pop-culture",
+        "global-temp",
+        "weather",
+        "climate-science"
+      ],
+      "volume24h": 4409.113077,
+      "liquidity": 35636.27336,
+      "open_interest": 323304.562219,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 9.128763
+    },
+    {
+      "token_id": "15336383889349013242644173673080732516940253578861664837926820391700365550025",
+      "market_slug": "will-2026-be-the-fifth-hottest-year-on-record",
+      "question": "Will 2026 be the fifth-hottest year on record?",
+      "outcome": "No",
+      "price": 0.9995,
+      "end_date": "2027-03-02T04:59:00Z",
+      "end_ts": 1803963540,
+      "tag_slugs": [
+        "weather-science",
+        "pop-culture",
+        "global-temp",
+        "weather",
+        "climate-science"
+      ],
+      "volume24h": 4409.113077,
+      "liquidity": 35636.27336,
+      "open_interest": 323304.562219,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 9.128763
+    },
+    {
+      "token_id": "100089942478247842028749951289465207065086650624241682127064158051748974066771",
+      "market_slug": "will-2026-rank-as-the-sixth-hottest-year-on-record-or-lower",
+      "question": "Will 2026 rank as the sixth-hottest year on record or lower?",
+      "outcome": "Yes",
+      "price": 0.0005,
+      "end_date": "2026-12-31T00:00:00Z",
+      "end_ts": 1798675200,
+      "tag_slugs": [
+        "weather-science",
+        "pop-culture",
+        "global-temp",
+        "weather",
+        "climate-science"
+      ],
+      "volume24h": 4409.113077,
+      "liquidity": 19000.14021,
+      "open_interest": 323304.562219,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 8.97154
+    },
+    {
+      "token_id": "115397601203343827736128882523157817143467686822353093515494427404337634837177",
+      "market_slug": "will-2026-rank-as-the-sixth-hottest-year-on-record-or-lower",
+      "question": "Will 2026 rank as the sixth-hottest year on record or lower?",
+      "outcome": "No",
+      "price": 0.9995,
+      "end_date": "2026-12-31T00:00:00Z",
+      "end_ts": 1798675200,
+      "tag_slugs": [
+        "weather-science",
+        "pop-culture",
+        "global-temp",
+        "weather",
+        "climate-science"
+      ],
+      "volume24h": 4409.113077,
+      "liquidity": 19000.14021,
+      "open_interest": 323304.562219,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 8.97154
+    },
+    {
+      "token_id": "93766990226491733942214251921024942451432775407674989883724893659074859142435",
+      "market_slug": "will-2026-be-the-second-hottest-year-on-record",
+      "question": "Will 2026 be the second-hottest year on record?",
+      "outcome": "Yes",
+      "price": 0.0125,
+      "end_date": "2027-03-02T04:59:00Z",
+      "end_ts": 1803963540,
+      "tag_slugs": [
+        "weather-science",
+        "pop-culture",
+        "global-temp",
+        "weather",
+        "climate-science"
+      ],
+      "volume24h": 3374.53,
+      "liquidity": 17581.52969,
+      "open_interest": 323304.562219,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 8.764998
+    },
+    {
+      "token_id": "38427187039087275831933800466434320467406541286363861727350171951133298863067",
+      "market_slug": "will-2026-be-the-second-hottest-year-on-record",
+      "question": "Will 2026 be the second-hottest year on record?",
+      "outcome": "No",
+      "price": 0.9875,
+      "end_date": "2027-03-02T04:59:00Z",
+      "end_ts": 1803963540,
+      "tag_slugs": [
+        "weather-science",
+        "pop-culture",
+        "global-temp",
+        "weather",
+        "climate-science"
+      ],
+      "volume24h": 3374.53,
+      "liquidity": 17581.52969,
+      "open_interest": 323304.562219,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 8.764998
+    },
+    {
+      "token_id": "23556429317429021692175226714041757812438092709195093999386854296551945919152",
+      "market_slug": "will-2026-be-the-hottest-year-on-record",
+      "question": "Will 2026 be the hottest year on record?",
+      "outcome": "Yes",
+      "price": 0.9875,
+      "end_date": "2027-03-02T04:59:00Z",
+      "end_ts": 1803963540,
+      "tag_slugs": [
+        "weather-science",
+        "pop-culture",
+        "global-temp",
+        "weather",
+        "climate-science"
+      ],
+      "volume24h": 1034.583077,
+      "liquidity": 17793.827093,
+      "open_interest": 323304.562219,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 7.940887
+    },
+    {
+      "token_id": "107531561888318513792277163301281336651898062064090922046801464380647002668604",
+      "market_slug": "will-2026-be-the-hottest-year-on-record",
+      "question": "Will 2026 be the hottest year on record?",
+      "outcome": "No",
+      "price": 0.0125,
+      "end_date": "2027-03-02T04:59:00Z",
+      "end_ts": 1803963540,
+      "tag_slugs": [
+        "weather-science",
+        "pop-culture",
+        "global-temp",
+        "weather",
+        "climate-science"
+      ],
+      "volume24h": 1034.583077,
+      "liquidity": 17793.827093,
+      "open_interest": 323304.562219,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 7.940887
+    },
+    {
+      "token_id": "22812895764648101937611607427223609714680609990042020918357037515389986407242",
+      "market_slug": "russia-x-ukraine-peace-parlay",
+      "question": "Russia x Ukraine Peace Combo",
+      "outcome": "Yes",
+      "price": 0.0005,
+      "end_date": "2027-01-01T04:59:00Z",
+      "end_ts": 1798779540,
+      "tag_slugs": [
+        "sports",
+        "peace",
+        "geopolitics",
+        "putin",
+        "ukraine",
+        "russia",
+        "zelenskyy",
+        "parlays",
+        "ukraine-peace-deal"
+      ],
+      "volume24h": 46.29,
+      "liquidity": 7844.668923,
+      "open_interest": 184337.718195,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 5.547565
+    },
+    {
+      "token_id": "51164266914155164078894125458599944121164000045642724059217688177813405604759",
+      "market_slug": "russia-x-ukraine-peace-parlay",
+      "question": "Russia x Ukraine Peace Combo",
+      "outcome": "No",
+      "price": 0.9995,
+      "end_date": "2027-01-01T04:59:00Z",
+      "end_ts": 1798779540,
+      "tag_slugs": [
+        "sports",
+        "peace",
+        "geopolitics",
+        "putin",
+        "ukraine",
+        "russia",
+        "zelenskyy",
+        "parlays",
+        "ukraine-peace-deal"
+      ],
+      "volume24h": 46.29,
+      "liquidity": 7844.668923,
+      "open_interest": 184337.718195,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 5.547565
+    },
+    {
+      "token_id": "42852720175063881484174302265260021575155645154215126431629232062310090262081",
+      "market_slug": "new-covid-variant-of-concern-before-2027",
+      "question": "New COVID variant of concern before 2027?",
+      "outcome": "Yes",
+      "price": 0.0005,
+      "end_date": "2027-01-01T04:59:00Z",
+      "end_ts": 1798779540,
+      "tag_slugs": [
+        "climate-science",
+        "pandemics",
+        "world"
+      ],
+      "volume24h": 0.0,
+      "liquidity": 2186.84687,
+      "open_interest": 6579.636194,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 2.362263
+    },
+    {
+      "token_id": "6504540929868662842912462242061866048776561093012060896778122690600675771790",
+      "market_slug": "new-covid-variant-of-concern-before-2027",
+      "question": "New COVID variant of concern before 2027?",
+      "outcome": "No",
+      "price": 0.9995,
+      "end_date": "2027-01-01T04:59:00Z",
+      "end_ts": 1798779540,
+      "tag_slugs": [
+        "climate-science",
+        "pandemics",
+        "world"
+      ],
+      "volume24h": 0.0,
+      "liquidity": 2186.84687,
+      "open_interest": 6579.636194,
+      "tick_size": 0.001,
+      "min_size": 5.0,
+      "score": 2.362263
+    }
+  ]
 }
